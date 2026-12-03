@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Türk Vergi Sistemi Ünite 4</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:9.23pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#064e3b,#1e3a8a);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:17.55pt}
+header p{font-size:9.10pt;opacity:.9}
+header .tag{font-size:8.58pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:11.05pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.58pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:9.49pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.58pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.80pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.97pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.80pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.45pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.58pt;line-height:1.2}
+.lvl b{font-size:9.23pt}
+footer{text-align:center;color:var(--mut);font-size:7.80pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.88pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:8.32pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.45pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.58pt;line-height:1.22}
+.f h4{font-size:9.23pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:13.00pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.58pt;line-height:1.22}
+.pl b.L{font-size:14.30pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:9.62pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:8.58pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+.book{display:grid;grid-template-columns:1fr 1fr;border:1.4px solid #334155;border-radius:1.4mm;overflow:hidden;background:#fff;text-align:center}
+.book div{padding:.8mm 1mm}.book div+div{border-left:1.4px solid #334155}
+.book b{display:block;color:#fff;margin:-.8mm -1mm .6mm;padding:.6mm}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin-top:.8mm}
+.q div{background:#fff;border:1px solid #e3e6ee;border-top:1mm solid var(--c);border-radius:1.2mm;padding:.6mm 1mm;text-align:center;line-height:1.2}
+.q div.off{border-top-color:#94a3b8;color:var(--mut)}
+.xchips{display:flex;flex-wrap:wrap;gap:.8mm}
+.xchips span{background:#fef2f2;border:1px solid #fca5a5;color:#b91c1c;border-radius:8px;padding:.2mm 1.8mm;font-weight:600}
+.flowh{display:flex;align-items:center;gap:1.2mm}
+.flowh>div{flex:1}
+.tree{display:grid;grid-template-columns:1fr 1.5fr;gap:1.6mm}
+.node{border-radius:1.4mm;padding:1mm 1.6mm;color:#fff}
+.node h4{font-size:9.88pt;margin-bottom:.4mm}
+.sub2{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:1mm}
+.sub2 div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:1.2mm;padding:.6mm 1.2mm}
+.big{font-size:13.00pt;font-weight:800}
+td.c,th.c{text-align:center}
+.conv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1mm}
+.conv div{border-radius:1.4mm;padding:.8mm 1.4mm;border:1px solid #e3e6ee;background:#fff;border-left:1.2mm solid var(--k)}
+.conv div b.t{color:var(--k);display:block}
+.viol{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin:.6mm 0}
+.viol div{background:#fff;border:1px dashed var(--c);border-radius:1.2mm;padding:.5mm 1mm;text-align:center}
+.bt{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2mm}
+.bt div{background:#fff;border:1px solid #e3e6ee;border-top:1.4mm solid var(--k);border-radius:1.4mm;padding:.9mm 1.3mm}
+.bt h4{color:var(--k);font-size:9.88pt;margin-bottom:.3mm}
+.fl{display:flex;align-items:stretch;gap:1mm}
+.fl>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.fl>.arr{flex:none}
+
+.p1{font-size:9.09pt}
+.p1 .card h2{font-size:10.88pt}
+.p1 .num{font-size:8.45pt}
+.p1 .box h3{font-size:9.34pt}
+.p1 .st{font-size:8.45pt}
+.p1 .st small{font-size:7.68pt}
+.p1 table{font-size:8.83pt}
+.p1 .g9 b.n{font-size:7.68pt}
+.p1 .chip{font-size:8.32pt}
+.p1 .lvl{font-size:8.45pt}
+.p1 .lvl b{font-size:9.09pt}
+.p1 .nest .lab{font-size:9.73pt}
+.p1 .nest .lab small{font-size:8.19pt}
+.p1 .pill{font-size:8.32pt}
+.p1 .f{font-size:8.45pt}
+.p1 .f h4{font-size:9.09pt}
+.p1 .arr{font-size:12.80pt}
+.p1 .pl div{font-size:8.45pt}
+.p1 .pl b.L{font-size:14.08pt}
+.p1 .lane>b{font-size:8.70pt}
+.p1 .evs div{font-size:8.45pt}
+.p1 .tax h4{font-size:9.47pt}
+.p1 .mini{font-size:8.45pt}
+.p1 .node h4{font-size:9.73pt}
+.p1 .big{font-size:12.80pt}
+.p1 .bt h4{font-size:9.73pt}
+.p2{font-size:8.45pt}
+.p2 .card h2{font-size:10.12pt}
+.p2 .num{font-size:7.85pt}
+.p2 .box h3{font-size:8.69pt}
+.p2 .st{font-size:7.85pt}
+.p2 .st small{font-size:7.14pt}
+.p2 table{font-size:8.21pt}
+.p2 .g9 b.n{font-size:7.14pt}
+.p2 .chip{font-size:7.73pt}
+.p2 .lvl{font-size:7.85pt}
+.p2 .lvl b{font-size:8.45pt}
+.p2 .nest .lab{font-size:9.04pt}
+.p2 .nest .lab small{font-size:7.62pt}
+.p2 .pill{font-size:7.73pt}
+.p2 .f{font-size:7.85pt}
+.p2 .f h4{font-size:8.45pt}
+.p2 .arr{font-size:11.90pt}
+.p2 .pl div{font-size:7.85pt}
+.p2 .pl b.L{font-size:13.09pt}
+.p2 .lane>b{font-size:8.09pt}
+.p2 .evs div{font-size:7.85pt}
+.p2 .tax h4{font-size:8.81pt}
+.p2 .mini{font-size:7.85pt}
+.p2 .node h4{font-size:9.04pt}
+.p2 .big{font-size:11.90pt}
+.p2 .bt h4{font-size:9.04pt}
+</style></head><body>
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Türk Vergi Sistemi</h1><p>4. Ünite · Beyan, Tarh, Stopaj ve Dar Mükellefiyet — Sayfa 1/2</p></div>
+ <div class="tag">Tarh · Beyanname Türleri · Toplama · İndirimler</div>
+</header>
+
+<div class="card" style="--c:#1e3a8a">
+ <h2><span class="num">1</span>Verginin Tarhı ve Beyan Esası</h2>
+ <div class="row" style="grid-template-columns:1fr 1.15fr 1fr">
+  <div class="box"><h3>Tarh nedir?</h3>Verginin <b>matrah</b> (üzerinden vergi hesaplanan değer) ve <b>nispetler</b> (oranlar) üzerinden <b>vergi dairesince</b> hesaplanıp alacak miktarının tespiti.</div>
+  <div class="box"><h3>Beyan esası (kural)</h3>Geliri <b>elde eden mükellef</b> veya ödemeyi yapan <b>vergi sorumlusu</b> beyan eder → idare bu beyan üzerinden <b>tarh</b> eder.<div class="key" style="margin-top:.4mm">"<b>Hilafına hüküm olmadıkça</b>" beyan esası geçerli.</div></div>
+  <div class="box"><h3>İstisnalar</h3><ul><li>Bazı stopajlarda kaynakta kesinti <b>nihai vergi</b> → beyanname <b>verilmez</b></li><li><b>Diğer ücretlerde</b> (basit usul tacir yanında çalışanlar vb.) <b>işveren</b> beyanname verir</li></ul></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">2</span>Beyanname Türleri <span style="font-weight:400;color:var(--mut);font-size:8.70pt">(3 temel + geçici vergi = 4)</span></h2>
+ <div class="bt">
+  <div style="--k:#1e3a8a"><h4>📄 Yıllık Beyanname</h4><b>Tam mükelleflerin</b> bir takvim yılında çeşitli kaynaklardan elde ettiği kazanç ve iratları <b>toplayarak</b> bildirdiği temel beyanname. <b>Dar mükellefler</b> de ticari kazanç, gerçek usul zirai kazanç ve stopajsız MSİ/GMSİ için verir.</div>
+  <div style="--k:#b45309"><h4>🧾 Muhtasar Beyanname</h4><b>İşverenler / vergi sorumluları</b>, çalışanlara, mülk sahiplerine vb. yaptıkları ödemelerden <b>kestikleri vergileri (stopaj)</b> toplu bildirir.</div>
+  <div style="--k:#be185d"><h4>✉ Münferit Beyanname</h4><b>Sadece dar mükelleflere özgü.</b> Yıllık beyana mecbur olmadıkları ve <b>stopajla vergisi alınmamış</b> kazanç ve iratlar için.</div>
+  <div style="--k:#7c3aed"><h4>⏱ Geçici Vergi Beyannamesi</h4><b>Basit usul hariç</b> ticari kazanç sahipleri ve <b>serbest meslek erbabı</b>; <b>3 aylık</b> dönem kazançları, yıllık vergiden <b>mahsup</b> edilmek üzere.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#065f46">
+ <h2><span class="num">3</span>Gelirin Toplanması ve Toplama Yapılmayan Haller</h2>
+ <div class="row" style="grid-template-columns:1fr 1.45fr">
+  <div>
+   <div class="formula">Toplama Kuralı: Farklı kaynaklardan gelirler → <b>tek yıllık beyanname</b></div>
+   <p style="margin-top:.6mm">Gerekçe: gelir vergisinin <b>sübjektif</b> ve <b>artan oranlı</b> yapısı.</p>
+   <div class="key" style="margin-top:.8mm"><b>Ticari</b>, <b>gerçek usul zirai</b> ve <b>serbest meslek</b> kazancı elde edenler <b>kazanç elde etmeseler, hatta zarar etseler bile</b> yıllık beyanname vermek zorunda.</div>
+  </div>
+  <div class="box"><h3>Beyana dahil edilmeyenler (stopaj nihai vergi)</h3><ol>
+   <li>Gerçek usulde vergilendirilmeyen <b>zirai kazançlar</b> (tevkifatlı)</li>
+   <li><b>GVK m. 75/15-16</b>: mevduat faizi, repo, katılım bankası kâr payı, yatırım fonu kâr payları</li>
+   <li><b>İstisna hadleri içinde</b> kalan kısımlar (ör. 33.000 TL mesken istisnası)</li>
+   <li><b>Tek işverenden</b> stopajlı ücret ≤ <b>4. dilim</b> (2024: <b>3.000.000 TL</b>)</li>
+   <li><b>Birden fazla işveren</b>: birinciden sonrakilerin toplamı ≤ <b>2. dilim</b> (<b>230.000 TL</b>)</li>
+   <li><b>Stopajlı MSİ ve GMSİ</b> brüt toplamı ≤ <b>230.000 TL</b></li>
+   <li><b>Stopajsız ve istisnasız</b> MSİ + GMSİ toplamı ≤ <b>13.000 TL</b></li></ol></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b91c1c">
+ <h2><span class="num">4</span>Zararların Kârlara Takas ve Mahsubu</h2>
+ <div class="row" style="grid-template-columns:1.2fr 1fr">
+  <div class="fl" style="--c:#b91c1c">
+   <div class="s"><b>Bir kaynaktan zarar</b>(ör. ticari)</div><div class="arr">→</div>
+   <div class="s"><b>Diğer kaynakların kârından</b> mahsup</div><div class="arr">→</div>
+   <div class="s"><b>Kapanmayan zarar</b> izleyen yıllara: <b>en fazla 5 yıl</b> arka arkaya</div>
+  </div>
+  <ul>
+   <li><b class="bad">Diğer kazanç ve iratlardan</b> doğan zararlar mahsup <b>edilemez</b></li>
+   <li><b>MSİ/GMSİ</b>'de sermayedeki eksilmeler zarar <b>sayılmaz</b></li>
+   <li><b>Yurt dışı zararları</b>: o ülke makamlarınca onaylı rapor ibrazıyla mahsup edilir (Türkiye'de <b>istisna</b> faaliyetlerin zararları hariç)</li></ul>
+ </div>
+</div>
+
+<div class="card" style="--c:#7c3aed">
+ <h2><span class="num">5</span>Yıllık Beyanname Üzerinden İndirimler <span style="font-weight:400;color:var(--mut);font-size:8.70pt">(zararlar düşüldükten sonra kalan pozitif gelirden)</span></h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1.5fr">
+  <div class="box"><h3>🛡 Hayat ve Şahıs Sigortası Primleri</h3>Sınır: beyan edilen gelirin <b>%15</b>'i ve <b>asgari ücretin yıllık tutarı</b>.<br>Hayat sigortasının <b>%50</b>'si; sağlık, kaza, doğum vb. <b>tamamı</b>.</div>
+  <div><div class="box"><h3>🎓🏥 Eğitim ve Sağlık</h3>Gelirin <b>%10</b>'unu aşmamak, <b>Türkiye'de</b> ve <b>belgeli</b>; kendisi, eşi ve küçük çocukları için.</div>
+   <div class="box" style="margin-top:1mm"><h3>♿ Engellilik</h3><b>Serbest meslek</b> veya <b>basit usul</b> erbabı ve bakmakla yükümlü olduğu kişiler.</div></div>
+  <div class="box"><h3>🤝 Bağış ve Yardım</h3><ul>
+   <li><b>Kızılay</b> (iktisadi işletmeleri hariç) ve <b>Yeşilay</b>'a makbuzlu bağış → <b>tamamı</b></li>
+   <li>Kamu idareleri, belediyeler, vakıflar vb. → gelirin <b>%5</b>'i (<b>kalkınmada öncelikli yörelerde %10</b>)</li>
+   <li>Sponsorluk: <b>profesyonel spor %50</b> · <b>amatör spor %100</b></li>
+   <li><b>Okul, sağlık tesisi, öğrenci yurdu, ibadethane</b> yaptırma bağışları → <b>tamamı</b></li></ul></div>
+ </div>
+ <div class="box no" style="margin-top:1.2mm"><b>✘ İndirilemeyecek giderler (GVK m. 90):</b> gelir vergisi ve diğer <b>şahsi vergiler</b> · <b>vergi ve para cezaları</b> · VUK ve AATUHK'ye göre ödenen <b>gecikme faizi ve zamları</b>.</div>
+</div>
+
+<footer>Türk Vergi Sistemi · Ünite 4 Özet · 1/2</footer>
+</div>
+<!-- ============ SAYFA 2 ============ -->
+<div class="page p2">
+<header>
+ <div><h1>Türk Vergi Sistemi</h1><p>4. Ünite · Beyan, Tarh, Stopaj ve Dar Mükellefiyet — Sayfa 2/2</p></div>
+ <div class="tag">Süreler · Muhtasar · Münferit · Dar Mükellef</div>
+</header>
+
+<div class="card" style="--c:#065f46">
+ <h2><span class="num">6</span>Yıllık Beyanname: Yer, Zaman, Ödeme ve Geçici Vergi</h2>
+ <div class="row" style="grid-template-columns:1fr 1.25fr 1fr">
+  <div class="box"><h3>📍 Verileceği yer</h3>Mükellefin <b>ikametgâhının</b> bulunduğu vergi dairesi; <b>ticari/mesleki</b> kazanç sahiplerinde <b>iş yerinin</b> bulunduğu yer.</div>
+  <table>
+   <tr><th></th><th>Beyan</th><th>Ödeme (2 eşit taksit)</th></tr>
+   <tr><td>Genel</td><td><b>Mart</b> sonu</td><td><b>Mart + Temmuz</b></td></tr>
+   <tr><td>Basit usul</td><td><b>Şubat</b> sonu</td><td><b>Şubat + Haziran</b></td></tr>
+   <tr><td>Vergi karnesi</td><td>—</td><td><b>Şubat + Ağustos</b></td></tr>
+  </table>
+  <div class="box"><h3>⏱ Geçici Vergi (peşin vergi)</h3><b>Ticari</b> ve <b>serbest meslek</b> kazancı sahipleri → 3 aylık dönemler, <b>%15</b>, yıllık vergiden <b>mahsup</b>. Dönemi izleyen <b>2. ayın 17'si</b>.<br><b class="bad">Ödemez:</b> basit usul, yıllara yaygın inşaat/onarım, <b>noterler</b>.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">7</span>Muhtasar Beyanname ve Tevkifat (Stopaj) Mantığı</h2>
+ <div class="fl" style="--c:#b45309;margin-bottom:1mm">
+  <div class="s"><b>Ödemeyi yapan</b><br>(işveren / vergi sorumlusu)</div><div class="arr">→</div>
+  <div class="s">Vergi, gelir sahibinin <b>eline geçmeden kesilir</b></div><div class="arr">→</div>
+  <div class="s"><b>Muhtasar</b> ile matrahıyla birlikte <b>toplu bildirilir</b> ve ödenir</div><div class="arr">→</div>
+  <div class="s"><b>Gelir sahibi yıllık beyan veriyor mu?</b><br><span class="good"><b>Evet</b> → hesaplanan vergiden <b>mahsup</b></span><br><span class="bad"><b>Hayır</b> → <b>nihai vergi</b></span></div>
+ </div>
+ <div class="row" style="grid-template-columns:1fr 1.3fr">
+  <div><div class="box"><h3>Eş anlamlılar</h3><b>Tevkifat = Stopaj = Kaynakta kesme</b><br>Kesen: <b>vergi sorumlusu</b> · Gelir sahibi: <b>mükellef</b></div>
+   <div class="key" style="margin-top:1mm">Bazı <b>istisnalar stopaja engel değildir</b> (ör. <b>telif kazancı</b>): kazanç istisna olsa da stopaj kesilir ve <b>nihai vergi</b> olur.</div>
+   <div class="box" style="margin-top:1mm"><h3>GVK m. 94 sonucu</h3>Yıllık beyan zorunluysa (ör. kira/serbest meslek sınırı aşıldı) → kesinti <b>mahsup</b>; değilse → <b>nihai</b>.</div></div>
+  <div class="box"><h3>Stopaj yapmak zorunda olanlar (GVK m. 94)</h3>
+   <div class="chips"><span class="chip">Kamu idare ve müesseseleri</span><span class="chip">İktisadi kamu müesseseleri ve sair kurumlar</span><span class="chip">Ticaret şirketleri, iş ortaklıkları, yatırım fonu yönetenler</span><span class="chip">Dernek, vakıf ve iktisadi işletmeleri, kooperatifler</span><span class="chip">Gerçek gelirini beyana mecbur ticaret ve serbest meslek erbabı</span><span class="chip">Bilanço / zirai işletme hesabı esasındaki çiftçiler</span></div>
+   <p class="sub" style="margin-top:.4mm">Nakden veya hesaben yapılan ödemeler üzerinden.</p></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#1e3a8a">
+ <h2><span class="num">8</span>Muhtasar Beyannamenin Verilme ve Ödeme Süreleri</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr 1fr">
+  <div class="box"><h3>Genel kural (aylık)</h3>Bildirim: <b>ertesi ayın 23'ü</b><br>Ödeme: <b>aynı ayın 26'sı</b><br><span class="sub">Yıl sonu mevduat faizi kesintilerinin bildirimi <b>Ocak</b>'a uzar.</span></div>
+  <div class="box"><h3>3 aylık beyan (istisna)</h3>Hizmet erbabı sayısı <b>10 ve daha az</b> olanlar, vergi dairesine <b>önceden bildirerek</b> → <b>Ocak, Nisan, Temmuz, Ekim</b>'in <b>26'sı</b>.<br><span class="sub">Zirai ürün bedellerinden stopaj yapanlar hariç.</span></div>
+  <div class="box"><h3>Genel bütçeli idareler</h3>Muhtasar <b>vermez</b>; kesintileri ilgili <b>bordrolara işler</b>.</div>
+  <div class="box"><h3>MuhSGK (2016)</h3>Stopajlar + SGK prim ve hizmet dökümleri → tek form: <b>Muhtasar ve Prim Hizmet Beyannamesi</b>.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#be185d">
+ <h2><span class="num">9</span>Münferit Beyanname <span style="font-weight:400;color:var(--mut);font-size:8.09pt">(sadece dar mükellefler)</span></h2>
+ <div class="row" style="grid-template-columns:1fr .7fr 1.3fr">
+  <div><p>Dar mükelleflerin <b>yıllık beyana mecbur olmadıkları</b>, <b>stopajla vergisi alınmamış</b> kazanç ve iratları için.</p>
+   <div class="key" style="margin-top:.6mm">Yıllık beyanname vermeye mecbur dar mükellef <b>ayrıca münferit vermez</b>.</div></div>
+  <div class="box" style="text-align:center;display:flex;flex-direction:column;justify-content:center"><h3>Süre (sık sorulur)</h3><span class="big" style="font-size:19.04pt;color:var(--c)">15 gün</span>kazancın elde edildiği tarihten itibaren</div>
+  <div class="box"><h3>Hangi gelirler? (stopajsız diğer kazanç ve iratlar)</h3><ul>
+   <li><b>Gayrimenkul</b> elden çıkarılmasından değer artışı</li><li><b>Menkul mal ve hakların</b> elden çıkarılması</li><li>Ticari/zirai faaliyetin <b>durdurulması</b> karşılığı alınanlar</li><li><b>Arızi ticari</b> ve <b>arızi serbest meslek</b> kazançları</li></ul></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">10</span>Dar Mükellefiyette Yıllık Beyan, Matrah ve Özel Düzenlemeler</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div>
+   <div class="box ok"><h3>Yıllık beyanname verir <span class="sub">(zarar etse bile)</span></h3><b>Ticari kazanç</b>, <b>gerçek usul zirai kazanç</b> ve <b>stopajsız</b> serbest meslek, GMSİ, MSİ.</div>
+   <div class="box no" style="margin-top:1mm"><h3>Toplama yapılmaz (stopaj nihai)</h3><b>Tamamı Türkiye'de stopajla</b> vergilenmiş ücret, serbest meslek, MSİ ve GMSİ → <b>miktar ne olursa olsun</b> beyan yok.</div>
+   <div class="box" style="margin-top:1mm"><h3>📍 Verileceği yer</h3>Türkiye'de <b>vergi muhatabı</b> varsa onun oturduğu yer; yoksa <b>iş yerinin</b> bulunduğu yer vergi dairesi.</div>
+  </div>
+  <div class="box"><h3>Matrah tespiti ve özel düzenlemeler</h3><ul>
+   <li><b>Muhatap:</b> <b>daimi temsilci</b> (hizmet/vekâlet akdiyle ticari işlem yapmaya yetkili kişi); yoksa kazanç ve iratları yabancıya <b>sağlayanlar</b></li>
+   <li><b>Ulaştırma işleri</b> (Türkiye ↔ yabancı ülke): yabancı ulaştırma kurumlarının kazanç esaslarına, yani <b>ortalama emsal oranlarına</b> göre</li>
+   <li><b>Biletle girilen yerler</b> (sirk, konser vb.): dar mükellef serbest meslek erbabı isterse safi kazanç = (bilet bedelleri − resimler) × <b>½</b></li>
+   <li><b>İndirimler:</b> kural olarak yararlanır; ancak <b class="bad">engellilik indiriminden yararlanamaz</b></li></ul></div>
+ </div>
+</div>
+
+<footer>Türk Vergi Sistemi · Ünite 4 Özet · 2/2</footer>
+</div>
+</body></html>
