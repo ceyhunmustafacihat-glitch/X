@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Türk Vergi Sistemi Ünite 3</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:9.23pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#064e3b,#1e3a8a);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:17.55pt}
+header p{font-size:9.10pt;opacity:.9}
+header .tag{font-size:8.58pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:11.05pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.58pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:9.49pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.58pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.80pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.97pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.80pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.45pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.58pt;line-height:1.2}
+.lvl b{font-size:9.23pt}
+footer{text-align:center;color:var(--mut);font-size:7.80pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.88pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:8.32pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.45pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.58pt;line-height:1.22}
+.f h4{font-size:9.23pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:13.00pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.58pt;line-height:1.22}
+.pl b.L{font-size:14.30pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:9.62pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:8.58pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+.book{display:grid;grid-template-columns:1fr 1fr;border:1.4px solid #334155;border-radius:1.4mm;overflow:hidden;background:#fff;text-align:center}
+.book div{padding:.8mm 1mm}.book div+div{border-left:1.4px solid #334155}
+.book b{display:block;color:#fff;margin:-.8mm -1mm .6mm;padding:.6mm}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin-top:.8mm}
+.q div{background:#fff;border:1px solid #e3e6ee;border-top:1mm solid var(--c);border-radius:1.2mm;padding:.6mm 1mm;text-align:center;line-height:1.2}
+.q div.off{border-top-color:#94a3b8;color:var(--mut)}
+.xchips{display:flex;flex-wrap:wrap;gap:.8mm}
+.xchips span{background:#fef2f2;border:1px solid #fca5a5;color:#b91c1c;border-radius:8px;padding:.2mm 1.8mm;font-weight:600}
+.flowh{display:flex;align-items:center;gap:1.2mm}
+.flowh>div{flex:1}
+.tree{display:grid;grid-template-columns:1fr 1.5fr;gap:1.6mm}
+.node{border-radius:1.4mm;padding:1mm 1.6mm;color:#fff}
+.node h4{font-size:9.88pt;margin-bottom:.4mm}
+.sub2{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:1mm}
+.sub2 div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:1.2mm;padding:.6mm 1.2mm}
+.big{font-size:13.00pt;font-weight:800}
+td.c,th.c{text-align:center}
+.conv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1mm}
+.conv div{border-radius:1.4mm;padding:.8mm 1.4mm;border:1px solid #e3e6ee;background:#fff;border-left:1.2mm solid var(--k)}
+.conv div b.t{color:var(--k);display:block}
+.viol{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin:.6mm 0}
+.viol div{background:#fff;border:1px dashed var(--c);border-radius:1.2mm;padding:.5mm 1mm;text-align:center}
+
+.p1{font-size:10.01pt}
+.p1 .card h2{font-size:11.98pt}
+.p1 .num{font-size:9.31pt}
+.p1 .box h3{font-size:10.29pt}
+.p1 .st{font-size:9.31pt}
+.p1 .st small{font-size:8.46pt}
+.p1 table{font-size:9.73pt}
+.p1 .g9 b.n{font-size:8.46pt}
+.p1 .chip{font-size:9.16pt}
+.p1 .lvl{font-size:9.31pt}
+.p1 .lvl b{font-size:10.01pt}
+.p1 .nest .lab{font-size:10.72pt}
+.p1 .nest .lab small{font-size:9.02pt}
+.p1 .pill{font-size:9.16pt}
+.p1 .f{font-size:9.31pt}
+.p1 .f h4{font-size:10.01pt}
+.p1 .arr{font-size:14.10pt}
+.p1 .pl div{font-size:9.31pt}
+.p1 .pl b.L{font-size:15.51pt}
+.p1 .lane>b{font-size:9.59pt}
+.p1 .evs div{font-size:9.31pt}
+.p1 .tax h4{font-size:10.43pt}
+.p1 .mini{font-size:9.31pt}
+.p1 .node h4{font-size:10.72pt}
+.p1 .big{font-size:14.10pt}
+.p2{font-size:10.40pt}
+.p2 .card h2{font-size:12.45pt}
+.p2 .num{font-size:9.67pt}
+.p2 .box h3{font-size:10.69pt}
+.p2 .st{font-size:9.67pt}
+.p2 .st small{font-size:8.79pt}
+.p2 table{font-size:10.11pt}
+.p2 .g9 b.n{font-size:8.79pt}
+.p2 .chip{font-size:9.52pt}
+.p2 .lvl{font-size:9.67pt}
+.p2 .lvl b{font-size:10.40pt}
+.p2 .nest .lab{font-size:11.13pt}
+.p2 .nest .lab small{font-size:9.38pt}
+.p2 .pill{font-size:9.52pt}
+.p2 .f{font-size:9.67pt}
+.p2 .f h4{font-size:10.40pt}
+.p2 .arr{font-size:14.65pt}
+.p2 .pl div{font-size:9.67pt}
+.p2 .pl b.L{font-size:16.12pt}
+.p2 .lane>b{font-size:9.96pt}
+.p2 .evs div{font-size:9.67pt}
+.p2 .tax h4{font-size:10.84pt}
+.p2 .mini{font-size:9.67pt}
+.p2 .node h4{font-size:11.13pt}
+.p2 .big{font-size:14.65pt}
+.p3{font-size:8.66pt}
+.p3 .card h2{font-size:10.37pt}
+.p3 .num{font-size:8.05pt}
+.p3 .box h3{font-size:8.91pt}
+.p3 .st{font-size:8.05pt}
+.p3 .st small{font-size:7.32pt}
+.p3 table{font-size:8.42pt}
+.p3 .g9 b.n{font-size:7.32pt}
+.p3 .chip{font-size:7.93pt}
+.p3 .lvl{font-size:8.05pt}
+.p3 .lvl b{font-size:8.66pt}
+.p3 .nest .lab{font-size:9.27pt}
+.p3 .nest .lab small{font-size:7.81pt}
+.p3 .pill{font-size:7.93pt}
+.p3 .f{font-size:8.05pt}
+.p3 .f h4{font-size:8.66pt}
+.p3 .arr{font-size:12.20pt}
+.p3 .pl div{font-size:8.05pt}
+.p3 .pl b.L{font-size:13.42pt}
+.p3 .lane>b{font-size:8.30pt}
+.p3 .evs div{font-size:8.05pt}
+.p3 .tax h4{font-size:9.03pt}
+.p3 .mini{font-size:8.05pt}
+.p3 .node h4{font-size:9.27pt}
+.p3 .big{font-size:12.20pt}
+</style></head><body>
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Türk Vergi Sistemi</h1><p>3. Ünite · Ücret, Serbest Meslek, GMSİ, MSİ ve Diğer Kazançlar — Sayfa 1/3</p></div>
+ <div class="tag">Ücret · Serbest Meslek</div>
+</header>
+
+<div class="card" style="--c:#1e3a8a">
+ <h2><span class="num">1</span>Ücretin Tanımı ve Özellikleri <span style="font-weight:400;color:var(--mut);font-size:9.59pt">(GVK)</span></h2>
+ <div class="row" style="grid-template-columns:1.2fr 1fr">
+  <div><p><b>Ücret:</b> işverene tabi ve belirli bir iş yerine bağlı olarak çalışanlara <b>hizmet karşılığı</b> verilen <b>para ve ayınlar</b> (mal/eşya) ile sağlanan ve <b>para ile temsil edilebilen menfaatler</b>.</p>
+   <div class="row" style="grid-template-columns:1fr 1fr 1fr;margin-top:.8mm">
+    <div class="box"><h3>1 · İşverene tabi</h3>Emir ve talimatla çalışma</div>
+    <div class="box"><h3>2 · İş yerine bağlı</h3>Belirli bir iş yeri</div>
+    <div class="box"><h3>3 · Hizmet karşılığı</h3>Bedensel/zihinsel hizmet</div></div></div>
+  <div class="box"><h3>Kanunen "ücret" sayılanlar</h3><ul>
+   <li><b>TBMM üyelerine</b> ödenen tahsisatlar</li><li><b>Yönetim kurulu</b> başkan ve üyelerine ödenenler</li><li><b>Bilirkişi, hakem</b> ve <b>sporculara</b> yapılan ödemeler</li></ul></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">2</span>Safi Ücretin Tespiti <span style="font-weight:400;color:var(--mut);font-size:9.59pt">(GVK m. 63 indirimleri)</span></h2>
+ <div class="row" style="grid-template-columns:1fr 1.6fr">
+  <div class="formula" style="display:flex;align-items:center;justify-content:center">Safi ücret = Brüt ücret − m. 63 indirimleri</div>
+  <div class="chips"><span class="chip">Emekli aidatı ve sosyal sigorta primleri</span><span class="chip">Sosyal güvenlik destekleme primi</span><span class="chip">İşsizlik sigortası primi</span><span class="chip">Hayat/şahıs sigorta primleri (belirli oranlarda)</span><span class="chip">Sendika aidatları (işçi/memur)</span><span class="chip">Engellilik indirimi: I./II./III. derece aylık maktu (2024 I. derece 6.900 TL)</span></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">3</span>Ücretlerin Vergilendirilme Usulleri</h2>
+ <div class="row" style="grid-template-columns:.9fr 1.1fr 1.25fr">
+  <div class="box"><h3>A · Stopaj (Tevkifat) — temel yöntem</h3>Ücret ödenirken <b>işveren</b> kesinti yapar ve vergi dairesine yatırır.<br>Safi ücrete <b>GVK m. 103</b>'teki <b>artan oranlı tarife</b> uygulanır.</div>
+  <div class="box"><h3>B · Vergi Karnesi (diğer ücretler)</h3>Kazancı takip zor olanlar → <b>matrah varsayılır</b>:
+   <div class="formula">Matrah = Asgari ücretin yıllık brüt tutarı × %25</div>
+   <b>Vergi karnesi</b> almak zorunlu · Ödeme: <b>Şubat + Ağustos</b> (2 eşit taksit)<ul style="margin-top:.4mm">
+   <li><b>Basit usul</b> tacir yanında çalışanlar</li><li><b>Özel hizmet şoförleri</b></li><li><b>Özel inşaat işçileri</b></li><li><b>GMSİ sahibi</b> yanında çalışanlar</li></ul></div>
+  <div class="box"><h3>C · Beyanname — şu hallerde zorunlu</h3><ol>
+   <li><b>Tek işveren</b>, stopajlı ücret toplamı tarifenin <b>4. dilimini</b> aşarsa <span class="sub">(2024: 3.000.000 TL)</span></li>
+   <li><b>Birden fazla işveren</b>: <b>birinciden sonrakilerin</b> toplamı <b>2. dilimi</b> aşarsa <span class="sub">(2024: 230.000 TL)</span></li>
+   <li><b>Stopajsız (tevkifatsız) ücretler</b>: yabancı ülkedeki işverenden alınan ücret, diplomatik muafiyeti olmayan yabancı elçilik çalışanları</li></ol>
+   <p class="sub" style="margin-top:.4mm">Bu haller dışında stopajlı ücret için beyanname verilmez.</p></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#be185d">
+ <h2><span class="num">4</span>Ücretlerde Muaflık ve İstisnalar</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div class="box"><h3>🏛 Diplomat Muaflığı</h3>Yabancı devletlerin Türkiye'deki <b>elçi, müsteşar ve konsolosları</b> (<b>fahri konsoloslar hariç</b>) → <b>karşılıklılık</b> şartıyla muaf. <span class="sub">(MSİ stopajları hariç)</span></div>
+  <div class="box"><h3>🏢 Elçilik/Konsolosluk Çalışanları İstisnası</h3>Yukarıdakilere girmeyen <b>memur ve hizmetlilerin</b> yalnızca <b>bu işlerden</b> aldıkları ücretler → <b>karşılıklılık</b> esasıyla istisna.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#7c3aed">
+ <h2><span class="num">5</span>Serbest Meslek Kazancı: Tanım ve Kritik Ayrımlar</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div><p><b>Serbest meslek faaliyeti:</b> <b>sermayeden çok şahsi mesaiye</b>, ilmi/mesleki bilgiye veya ihtisasa dayanan, <b>ticari niteliği olmayan</b> işlerin, <b>işverene bağlı olmadan</b>, şahsi sorumlulukla <b>kendi nam ve hesabına</b> yapılması.</p>
+   <div class="key" style="margin:.8mm 0">Sermaye <b>ikinci planda</b>; asıl olan <b>bilgi, beceri, ihtisas</b>.</div>
+   <p><b>Mutat olarak yapan</b> şu kişiler serbest meslek erbabıdır:</p>
+   <div class="chips" style="margin-top:.4mm"><span class="chip">Avukat</span><span class="chip">Doktor · diş hekimi</span><span class="chip">Mimar · mühendis</span><span class="chip">SMMM</span><span class="chip">Danışman</span><span class="chip">Yazar · ressam</span><span class="chip">Gümrük müşaviri</span><span class="chip">Borsa ajan/acenteleri</span><span class="chip">Noter</span><span class="chip">Dava vekili</span><span class="chip">Tahkim hakemi</span><span class="chip">Konser veren müzisyen</span></div></div>
+  <div class="box"><h3>🩺 Doktor örneği: Kazanç türü nasıl değişir?</h3>
+   <div class="conv" style="grid-template-columns:1fr">
+    <div style="--k:#1e3a8a"><b class="t">İşverene bağlı → ÜCRET</b>Özel hastanenin bordrolu çalışanı</div>
+    <div style="--k:#b45309"><b class="t">Arızi (geçici) → DİĞER KAZANÇ VE İRAT</b>Emekli doktorun yılda bir kez ameliyata girmesi</div>
+    <div style="--k:#0f766e"><b class="t">Sermaye ön planda → TİCARİ KAZANÇ</b>Büyük poliklinik/hastane açması</div>
+   </div></div>
+ </div>
+</div>
+
+<footer>Türk Vergi Sistemi · Ünite 3 Özet · 1/3</footer>
+</div>
+<!-- ============ SAYFA 2 ============ -->
+<div class="page p2">
+<header>
+ <div><h1>Türk Vergi Sistemi</h1><p>3. Ünite · Ücret, Serbest Meslek, GMSİ, MSİ ve Diğer Kazançlar — Sayfa 2/3</p></div>
+ <div class="tag">Serbest Meslek · GMSİ</div>
+</header>
+
+<div class="card" style="--c:#7c3aed">
+ <h2><span class="num">6</span>Serbest Meslek Kazancının Tespiti ve Belgeler</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+  <div><div class="formula">Kazanç = Dönemde <b>tahsil edilen</b> para ve ayınlar − giderler</div>
+   <p style="margin-top:.6mm">→ <b>Tahsilat esası</b> geçerlidir (müspet fark).</p>
+   <div class="box" style="margin-top:.8mm"><h3>📒 Defter ve belge</h3><b>Serbest Meslek Kazanç Defteri</b> (günü gününe; kollektif ve komandit şirketler hariç)<br><b>Serbest Meslek Makbuzu</b> → <b>1 Haziran 2020</b>'den beri zorunlu <b>e-SMM</b></div></div>
+  <div class="box ok"><h3>✔ İndirilebilir giderler</h3><ul><li>İş yeri <b>kirası</b>, aydınlatma, ısıtma</li><li><b>Personel ücretleri</b></li><li><b>Mesleki yayın</b> alımları</li><li><b>Seyahat</b> giderleri (sınırlı)</li><li>Envantere dahil <b>taşıt giderleri ve amortismanları</b> (belirli tutarla sınırlı)</li><li><b>Mesleki kuruluş aidatları</b></li></ul></div>
+  <div class="box no"><h3>✘ Gider yazılamaz</h3><ul><li>Her türlü <b>para ve vergi cezaları</b></li><li><b>Şahsi kusurdan</b> doğan tazminatlar</li></ul></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#be185d">
+ <h2><span class="num">7</span>Serbest Meslekte İstisnalar ve Muafiyet</h2>
+ <div class="row" style="grid-template-columns:1.35fr 1fr">
+  <div class="box"><h3>⭐ Telif Kazançları İstisnası <span class="sub">(çok önemli)</span></h3>
+   <b>Kim?</b> Müellif (yazar), mütercim (çevirmen), heykeltıraş, ressam, bestekâr, bilgisayar programcısı, mucit.<br>
+   <b>Ne?</b> Şiir, roman, makale, yazılım, resim, heykel, film vb. eserlerin <b>satışı</b> veya haklarının <b>devir/temliki ya da kiralanması</b> → gelir vergisinden <b>istisna</b> <span class="sub">(Kültür Bakanlığı tescili gibi şartlar aranabilir)</span>.
+   <div class="key" style="margin-top:.6mm">İstisna <b>%17 stopajı engellemez</b> → stopaj <b>nihai vergi</b> olur.</div></div>
+  <div><div class="box"><h3>🚀 Genç Girişimci</h3>29 yaş altı, ilk defa mükellef → <b>3 yıl</b>, <b>2024: 230.000 TL</b>.</div>
+   <div class="box" style="margin-top:1mm"><h3>🎪 Sergi ve Panayır İstisnası</h3><b>Dar mükelleflerin</b> Türkiye'de <b>hükümet izniyle</b> açılan sergi/panayırlardaki serbest meslek kazançları.</div></div>
+ </div>
+ <div class="box" style="margin-top:1.2mm"><h3>🛡 Serbest Meslek Muaflığı (GVK m. 65/5): ebe, sünnetçi, sağlık memuru, arzuhalci, rehber vb.</h3>
+  <div class="viol"><div>Özel iş yeri (muayenehane, yazıhane) <b>açmamak</b></div><div>Tabela/levha <b>asmamak</b></div><div>Devamlı <b>ilan yapmamak</b></div><div>Mesleki teşekküllere <b>kaydolmamak</b></div></div>
+  <b>En fazla 1 şart</b> ihlal edilirse muafiyet sürer; <b class="bad">2 şart ihlal → muafiyet biter</b>. Ayrıca <b>köylerde</b> veya <b>nüfusu 5.000'i aşmayan</b> yerlerde bu işleri yapanlar da muaftır.</div>
+</div>
+
+<div class="card" style="--c:#15803d">
+ <h2><span class="num">8</span>Gayrimenkul Sermaye İradı (GMSİ): Kapsam ve Mükellefler</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1.1fr">
+  <div><p><b>GMSİ:</b> <b>GVK m. 70</b>'te sayılan mal ve hakların <b>kiraya verilmesinden</b> elde edilen gelir.</p>
+   <div class="chips" style="margin-top:.6mm"><span class="chip">Arazi</span><span class="chip">Bina</span><span class="chip">Madenler</span><span class="chip">Mütemmim cüz ve teferruat</span><span class="chip">Telif hakkı</span><span class="chip">İhtira beratı (patent)</span><span class="chip">Marka</span><span class="chip">Ticaret unvanı</span><span class="chip">Motorlu araçlar</span><span class="chip">Gemiler</span></div></div>
+  <div class="box"><h3>Mükellefler <span class="sub">(sadece mal sahibi değil)</span></h3><ul><li><b>Mal sahipleri</b></li><li><b>Mutasarrıflar</b> (kullanma yetkisi)</li><li><b>Zilyetler</b> (fiili hâkimiyet)</li><li><b>İrtifak/intifa</b> hakkı sahipleri</li><li>Kiraladığı malı başkasına kiraya veren <b>kiracılar</b></li></ul></div>
+  <div class="box"><h3>Diğer kazançlara dönüşme</h3>
+   <div class="conv" style="grid-template-columns:1fr">
+    <div style="--k:#0f766e"><b class="t">İşletme bilançosunda → TİCARİ/ZİRAİ</b>Kira geliri işletme kazancı olur</div>
+    <div style="--k:#7c3aed"><b class="t">Telif/patent: yazar, mucit, mirasçı kiralarsa → SERBEST MESLEK</b>Üçüncü kişiler kiralarsa → <b>GMSİ</b></div></div></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#065f46">
+ <h2><span class="num">9</span>GMSİ'de Hasılat: Tahsil Esası</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr 1.05fr">
+  <div class="box"><h3>Cari / geçmiş yıl kiraları</h3>Nakden veya aynen <b>tahsil edildiği yılın</b> geliri.</div>
+  <div class="box"><h3>Gelecek yıl kiraları</h3><b>Peşin alınsa bile</b> ilgili olduğu <b>gelecek yılın</b> geliri.</div>
+  <div class="box"><h3>Aynen (mal olarak) tahsil</h3>VUK'a göre <b>emsal bedeli</b> ile paraya çevrilir.</div>
+  <div class="box"><h3>Örnek <span class="sub">(2024'te tahsil)</span></h3>2023 kirası → <b>2024</b> geliri<br>2024 kirası → <b>2024</b> geliri<br>2025 kirası (peşin) → <b>2025</b> geliri</div>
+ </div>
+</div>
+
+<footer>Türk Vergi Sistemi · Ünite 3 Özet · 2/3</footer>
+</div>
+<!-- ============ SAYFA 3 ============ -->
+<div class="page p3">
+<header>
+ <div><h1>Türk Vergi Sistemi</h1><p>3. Ünite · Ücret, Serbest Meslek, GMSİ, MSİ ve Diğer Kazançlar — Sayfa 3/3</p></div>
+ <div class="tag">GMSİ · MSİ · Diğer Kazançlar</div>
+</header>
+
+<div class="card" style="--c:#15803d">
+ <h2><span class="num">10</span>GMSİ'de Safi İrat: Gider Yöntemleri, Mesken İstisnası, Emsal Kira</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div class="box"><h3>Götürü Gider Yöntemi</h3>Hasılattan (<b>varsa istisna düşüldükten sonra</b>) <span class="big" style="color:var(--c)">%15</span> götürü gider.<ul><li>Seçen <b>2 yıl geçmedikçe</b> gerçek gidere dönemez</li><li><b>Hakları</b> (telif, patent vb.) kiraya verenler <b>kullanamaz</b> → zorunlu gerçek gider</li></ul></div>
+  <div class="box"><h3>Gerçek Gider Yöntemi</h3>Aydınlatma, ısıtma, asansör, idare, sigorta, onarım, amortisman → <b>gerçek tutarlarıyla</b>.
+   <div class="key" style="margin-top:.4mm">Konut olarak kiraya verilen <b>1 adet</b> gayrimenkul: edinme yılından itibaren <b>5 yıl</b> süreyle <b>iktisap bedelinin %5'i</b> indirilir.</div>
+   <p class="sub">Belgeler 5 yıl saklanmalı.</p></div>
+ </div>
+ <div class="row" style="grid-template-columns:1fr 1.15fr;margin-top:1.2mm">
+  <div class="box"><h3>🏠 Mesken İstisnası <span class="sub">(2024: 33.000 TL)</span></h3>Konut kira hasılatının <b>33.000 TL</b>'si istisna. <b class="bad">Yararlanamayanlar:</b><ol><li><b>Ticari, zirai veya mesleki</b> kazancını beyan etmek zorunda olanlar</li><li>Gelirleri toplamı (ücret, GMSİ, MSİ vb.) tarifenin <b>3. dilimini</b> aşanlar <span class="sub">(2024: 870.000 TL)</span></li></ol>
+   <b>Beyan sınırı:</b> konutta <b>33.000 TL</b>'yi aşan · stopajlı <b>iş yeri</b> kirasında brüt <b>230.000 TL</b>'yi aşan</div>
+  <div class="box"><h3>🛡 Emsal Kira Bedeli <span class="sub">(vergi güvenlik müessesesi)</span></h3>Kira <b>belli değil</b> veya <b>emsalinden düşükse</b> → emsal kira esas alınır.
+   <div class="formula">Bina/arazi emsal kira = Emlak vergisi değeri × %5</div>
+   <b>Uygulanmadığı haller:</b><ul><li>Boş binanın <b>korunması</b> için bedelsiz ikamete bırakılması</li><li><b>Usul</b> (anne-baba), <b>füru</b> (çocuk, torun) veya <b>kardeşlerin</b> ikametine tahsis <span class="sub">(birden fazla konutta sadece biri)</span></li><li>Mal sahibiyle akrabaların <b>aynı evde</b> oturması</li><li><b>Kamu idareleri ve belediyelerce</b> yapılan kiralamalar</li></ul></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#1e3a8a">
+ <h2><span class="num">11</span>Menkul Sermaye İradı (MSİ)</h2>
+ <p style="margin-bottom:.8mm">Ticari, zirai, mesleki faaliyet <b>dışında</b>, <b>nakdi sermaye</b> veya parayla temsil edilen değerlerden elde edilen <b>kâr payı, faiz, kira</b> vb. iratlar.</p>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+  <div class="box"><h3>Başlıca MSİ'ler</h3><ul><li>Hisse senedi <b>kâr payları</b> (temettü)</li><li><b>İştirak hissesi</b> kazançları (Ltd. ortaklık payı)</li><li>Devlet tahvili, Hazine bonosu, tahvil/bono <b>faizleri</b> (Eurobond dahil)</li><li><b>Repo</b> ve <b>mevduat</b> faizleri</li><li><b>Katılım bankası</b> kâr payları</li><li>Her türlü <b>alacak faizleri</b></li><li><b>BES</b>'ten ayrılanlara ödenen irat</li></ul></div>
+  <div><div class="box"><h3>Kritik ayrım</h3>
+   <div class="conv" style="grid-template-columns:1fr">
+    <div style="--k:#0f766e"><b class="t">İşletme aktifinde → TİCARİ KAZANÇ</b></div>
+    <div style="--k:#1e3a8a"><b class="t">Vadesinde faiz almak → MSİ</b></div>
+    <div style="--k:#b45309"><b class="t">Vadeden önce satıp kâr → DEĞER ARTIŞI</b></div></div></div>
+   <div class="box" style="margin-top:1mm"><h3>İndirilebilir giderler</h3><ul><li>Depo etme ve <b>sigorta</b> ücretleri</li><li>Temettü/faiz <b>tahsil giderleri</b></li><li>Ödenen <b>vergi, resim, harçlar</b></li></ul>
+    <p class="sub">GVK m. 76: kuponlu/kuponsuz satış ya da iştirak hissesi devri bedeli MSİ değil → <b>değer artışı</b>.</p></div></div>
+  <div class="box"><h3>Vergilendirme: temel yöntem STOPAJ</h3>
+   <b class="good">Beyan edilmez</b> (tutar ne olursa olsun; stopaj nihai): <b>mevduat ve döviz tevdiat faizi</b>, <b>repo</b>, <b>katılım bankası kâr payı</b>, <b>yatırım fonu</b> kazançları.<br>
+   <b class="bad">Beyan edilir:</b><ol><li><b>Stopajsız ve istisnasız</b> (off-shore faiz, alacak faizi, yurt dışı MSİ) → <b>13.000 TL</b>'yi aşarsa <b>tamamı</b></li><li><b>Kesintiye uğramış</b> (tam mükellef kurum temettüsü, bazı tahviller) → brüt toplam <b>2. dilimi</b> (<b>230.000 TL</b>) aşarsa</li></ol>
+   <div class="key" style="margin-top:.4mm">Tam mükellef kurum <b>kâr paylarının yarısı istisna</b>; kalan yarı sınırı aşarsa beyan.</div></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">12</span>Diğer Kazanç ve İratlar</h2>
+ <div class="row" style="grid-template-columns:1.35fr 1fr">
+  <div class="box"><h3>📈 Değer Artışı Kazançları</h3>Mal ve hakların <b>elden çıkarılması</b> (satış, trampa, takas, kamulaştırma, şirkete sermaye koyma) kazancı:<ul>
+   <li><b>Hisse senetleri</b> <span class="sub">(ivazsız/miras edinilenler hariç; tam mükellef kurumun BIST'te işlem gören ve <b>2 yıldan fazla</b> tutulan hisseleri hariç)</span></li>
+   <li>GVK m. 70'teki <b>haklar</b> (marka, telif vb.; <b>patent hariç</b>)</li>
+   <li>Telif ve patentin <b>yazar/mucit ve mirasçıları dışındakilerce</b> elden çıkarılması</li>
+   <li><b>Ortaklık hakları</b> veya hisseleri</li>
+   <li><b>Faaliyeti durdurulan işletmenin</b> elden çıkarılması</li>
+   <li><b>Gayrimenkullerin edinmeden itibaren 5 yıl içinde</b> elden çıkarılması (gerçek usul çiftçilerin zirai kullandıkları dahil)</li></ul>
+   <b class="good">Vergilenmez:</b> ölümde <b>mirasçıların</b> faaliyete devamı · bilanço esasındaki ferdi işletme/şahıs şirketinin <b>kül halinde sermaye şirketine</b> dönüşmesi.
+   <div class="formula">Safi kazanç = Satış bedeli − (Endekslenmiş maliyet + giderler + vergi/harçlar)</div>
+   <p><b>Endeksleme:</b> maliyet, elden çıkarılan <b>ay hariç</b> ÜFE (eski TEFE) artışıyla güncellenir; artış <b>%10 veya üzeri</b> olmalı. · <b>İstisna 2024: 87.000 TL</b> → aşarsa beyan.</p></div>
+  <div class="box"><h3>🎲 Arızi Kazançlar <span class="sub">(devamlılık yok, tesadüfi)</span></h3><ul>
+   <li><b>Arızi ticari</b> muameleler (geçici alım-satım, komisyonculuk)</li>
+   <li>Ticari, zirai, mesleki faaliyetin <b>terki</b> veya <b>ihaleye girmeme</b> karşılığı alınan paralar</li>
+   <li>Gayrimenkul <b>tahliyesi</b> veya kiracılık hakkının devri tazminatı → <b>peştemallık</b></li>
+   <li><b>Arızi serbest meslek</b> hasılatı</li>
+   <li>Gerçek usul mükellefin <b>terk ettiği işle</b> ilgili sonradan elde ettiği kazanç (ör. daha önce değersiz sayılan alacağın sonradan tahsili)</li></ul></div>
+ </div>
+</div>
+
+<footer>Türk Vergi Sistemi · Ünite 3 Özet · 3/3</footer>
+</div>
+</body></html>
