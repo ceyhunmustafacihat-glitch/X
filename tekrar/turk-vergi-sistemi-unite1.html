@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Türk Vergi Sistemi Ünite 1</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:8.38pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#064e3b,#1e3a8a);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:15.93pt}
+header p{font-size:8.26pt;opacity:.9}
+header .tag{font-size:7.79pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:10.03pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:7.79pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:8.61pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:7.79pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.08pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.14pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.08pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:7.67pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:7.79pt;line-height:1.2}
+.lvl b{font-size:8.38pt}
+footer{text-align:center;color:var(--mut);font-size:7.08pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:8.97pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:7.55pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:7.67pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:7.79pt;line-height:1.22}
+.f h4{font-size:8.38pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:11.80pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:7.79pt;line-height:1.22}
+.pl b.L{font-size:12.98pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.02pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:7.79pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:8.73pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:7.79pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+
+.p1{font-size:9.16pt}
+.p1 .card h2{font-size:10.96pt}
+.p1 .num{font-size:8.51pt}
+.p1 .box h3{font-size:9.42pt}
+.p1 .st{font-size:8.51pt}
+.p1 .st small{font-size:7.74pt}
+.p1 table{font-size:8.90pt}
+.p1 .g9 b.n{font-size:7.74pt}
+.p1 .chip{font-size:8.38pt}
+.p1 .lvl{font-size:8.51pt}
+.p1 .lvl b{font-size:9.16pt}
+.p1 .nest .lab{font-size:9.80pt}
+.p1 .nest .lab small{font-size:8.26pt}
+.p1 .pill{font-size:8.38pt}
+.p1 .f{font-size:8.51pt}
+.p1 .f h4{font-size:9.16pt}
+.p1 .arr{font-size:12.90pt}
+.p1 .pl div{font-size:8.51pt}
+.p1 .pl b.L{font-size:14.19pt}
+.p1 .lane>b{font-size:8.77pt}
+.p1 .evs div{font-size:8.51pt}
+.p1 .tax h4{font-size:9.55pt}
+.p1 .mini{font-size:8.51pt}
+</style></head><body>
+
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Türk Vergi Sistemi</h1><p>1. Ünite · Vergi, Tarihsel Gelişim, Gelir Vergisi ve Ticari Kazanç — Sayfa 1/2</p></div>
+ <div class="tag">Tanım · Tarih · Gelir · Mükellefiyet</div>
+</header>
+
+<!-- 1 -->
+<div class="card" style="--c:#065f46">
+ <h2><span class="num">1</span>Verginin Tanımı ve Dayanağı</h2>
+ <div class="row" style="grid-template-columns:1fr 1.2fr .8fr">
+  <div><b>Vergi:</b> kamu harcamalarının finansmanı için <b>hukuki cebre (zorlamaya)</b> dayanarak <b>özel kesimden kamu kesimine</b> aktarılan ekonomik değerler.</div>
+  <div class="key">📜 <b>Anayasa m. 73:</b> "Herkes, kamu giderlerini karşılamak üzere, <b>mali gücüne göre</b>, vergi ödemekle yükümlüdür."</div>
+  <div class="box"><h3>Mali güç göstergeleri</h3><b>Gelir · Harcama · Servet</b></div>
+ </div>
+</div>
+
+<!-- 2 -->
+<div class="card" style="--c:#1e3a8a">
+ <h2><span class="num">2</span>Türk Vergi Sisteminin Tarihsel Gelişimi</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-bottom:1.2mm">
+  <div class="box"><h3>🕌 Osmanlı — Şer'i Vergiler</h3>İslam hukukuna dayanan: <b>zekât, aşar, haraç, cizye</b></div>
+  <div class="box"><h3>⚔ Osmanlı — Örfi Vergiler</h3>Savaş gibi olağanüstü durum/ihtiyaçlar için: <b>avarız, gümrük, ağnam</b> vb.</div>
+ </div>
+ <div class="lane"><b style="background:#475569">Genel</b><div class="evs" style="--lc:#475569"><div><i>1925</i><b>Aşar</b> (tarım ürünlerinden) kaldırıldı → çağdaş sisteme geçiş başladı</div></div></div>
+ <div class="lane"><b style="background:#c2410c">Harcama<br>vergileri</b><div class="evs" style="--lc:#c2410c">
+  <div><i>1926</i><b>Umumi İstihlak Vergisi</b> = KDV'nin ilk şekli</div>
+  <div><i>1984</i>Büyük reform: <b>KDV</b> yürürlüğe girdi</div>
+  <div><i>2002</i><b>16</b> vergi, harç ve fon birleşti → <b>ÖTV</b></div></div></div>
+ <div class="lane"><b style="background:#0f766e">Gelir<br>vergileri</b><div class="evs" style="--lc:#0f766e">
+  <div><i>1926</i>Daha modern <b>Kazanç Vergisi</b></div>
+  <div><i>1949</i><b>GVK ve KVK</b> kabul edildi → <b>1950</b>'de yürürlük (bugünkü sistemin temeli)</div></div></div>
+ <div class="lane"><b style="background:#7c3aed">Servet<br>vergileri</b><div class="evs" style="--lc:#7c3aed">
+  <div><i>1926</i><b>Veraset ve İntikal V.</b></div>
+  <div><i>1942</i><b>Varlık Vergisi</b>: olağanüstü koşul, servet sahiplerinden <b>bir defaya mahsus</b> → tepkiler üzerine <b>1944</b>'te kaldırıldı</div>
+  <div><i>1963</i><b>Motorlu Kara Taşıtları V.</b></div>
+  <div><i>1970</i>Bina + arazi vergileri → <b>Emlak Vergisi</b></div></div></div>
+</div>
+
+<!-- 3 -->
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">3</span>Günümüzde Türk Vergi Sistemi <span style="font-weight:400;color:var(--mut);font-size:8.77pt">(mali gücün 3 unsuruna göre)</span></h2>
+ <div class="col3">
+  <div class="tax"><h4 style="background:#0f766e">💵 Gelir Üzerinden</h4><ul><li>Gelir Vergisi</li><li>Kurumlar Vergisi</li></ul></div>
+  <div class="tax"><h4 style="background:#c2410c">🛒 Harcamalar Üzerinden</h4><ul style="columns:2;column-gap:4mm"><li>KDV</li><li>ÖTV</li><li>Gümrük V.</li><li>Şans Oyunları V.</li><li>Özel İletişim V.</li><li>Damga V.</li><li>Değerli Kâğıtlar V.</li><li>Harçlar</li><li>Banka ve Sigorta Muameleleri V. (BSMV)</li></ul></div>
+  <div class="tax"><h4 style="background:#7c3aed">🏠 Servet Üzerinden</h4><ul><li>Veraset ve İntikal V.</li><li>Motorlu Taşıtlar V.</li><li>Emlak V.</li></ul></div>
+ </div>
+</div>
+
+<!-- 4 -->
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">4</span>Gelir Kavramı, Teorileri ve Gelir Vergisi Türleri</h2>
+ <p style="margin-bottom:.8mm"><b>İktisadi anlamda gelir:</b> üretim faktörlerinin üretime katılmaları sonucu elde ettikleri değerler.</p>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+  <div class="box"><h3>Kaynak Teorisi <span class="sub">(dar anlamda)</span></h3>Gelir, <b>düzenli bir üretim faaliyetinden</b> (emek/sermaye) elde edilmeli. <b>Miras, piyango, bağış</b> → gelir <b>sayılmaz</b>.</div>
+  <div class="box"><h3>Safi Artış Teorisi <span class="sub">(geniş anlamda)</span></h3>Dönem sonunda tüm varlık değerindeki <b>net artış</b>; tesadüfi zenginleşmeler (miras, piyango) de <b>gelirdir</b>.
+   <div class="formula">Gelir = Dönem Tüketimi + (Dönem Sonu Servet − Dönem Başı Servet)</div></div>
+  <div class="box"><h3>Sedüler ↔ Üniter</h3><b>Sedüler:</b> farklı kaynaklardan gelirler <b>ayrı ayrı</b> vergilenir; zararlar diğer kârlardan <b>mahsup edilemez</b>.<br><b>Üniter:</b> gelirler <b>toplanır</b>, zararlar düşülür, safi tutar vergilenir → <b>Türkiye'de uygulanan</b> ✔</div>
+ </div>
+ <div class="box" style="margin-top:1.2mm"><h3>GVK'ya Göre Gelirin 7 Özelliği</h3>
+  <div class="chips"><span class="chip">1 · Sadece <b>gerçek kişiler</b></span><span class="chip">2 · <b>Yıllık</b> dönem (1 Ocak–31 Aralık)</span><span class="chip">3 · <b>Elde edilmiş</b> (hukuken/fiilen)</span><span class="chip">4 · <b>Kazanç ve iratlardan</b> oluşur</span><span class="chip">5 · <b>Safi</b> tutar (giderler düşülmüş)</span><span class="chip">6 · <b>Gerçek</b> olmalı (karine/götürü istisna)</span><span class="chip">7 · <b>Genel</b> (gelirler toplanır)</span></div></div>
+</div>
+
+<!-- 5 -->
+<div class="card" style="--c:#be185d">
+ <h2><span class="num">5</span>Mükellefiyet Türleri</h2>
+ <table>
+  <tr><th></th><th>Tam Mükellefiyet</th><th>Dar Mükellefiyet</th></tr>
+  <tr><td>Kimler?</td><td>Türkiye'de <b>yerleşmiş</b> olanlar: ikametgâhı Türkiye'de olan ya da bir takvim yılında <b>6 aydan fazla</b> oturanlar + resmi/özel kurumların işleri için <b>yurtdışında oturan Türk vatandaşları</b></td><td>Türkiye'de <b>yerleşmemiş</b>: <b>6 aydan az</b> kalanlar, <b>geçici görev, eğitim, tedavi</b> için gelenler + <b>çalışma/oturma izniyle yurtdışında yaşayan</b> Türk vatandaşları</td></tr>
+  <tr><td>Vergilenen kazanç</td><td><b>Türkiye + yurtdışı</b> kazançlarının <b>tamamı</b></td><td><b>Sadece Türkiye'de</b> elde edilen kazançlar</td></tr>
+ </table>
+</div>
+
+<footer>Türk Vergi Sistemi · Ünite 1 Özet · 1/2</footer>
+</div>
+
+<!-- ============ SAYFA 2 ============ -->
+<div class="page">
+<header>
+ <div><h1>Türk Vergi Sistemi</h1><p>1. Ünite · Vergi, Tarihsel Gelişim, Gelir Vergisi ve Ticari Kazanç — Sayfa 2/2</p></div>
+ <div class="tag">Gelir Unsurları · Ticari Kazanç · Giderler · Amortisman</div>
+</header>
+
+<!-- 6 -->
+<div class="card" style="--c:#1e3a8a">
+ <h2><span class="num">6</span>Gelir Unsurları <span style="font-weight:400;color:var(--mut);font-size:8.02pt">(7 unsur, 4 kategori)</span></h2>
+ <div class="row" style="grid-template-columns:repeat(4,1fr)">
+  <div class="box"><h3>🏪 Teşebbüs Gelirleri</h3>1. Ticari kazançlar<br>2. Zirai kazançlar</div>
+  <div class="box"><h3>💼 Emek Gelirleri</h3>3. Ücretler<br>4. Serbest meslek kazançları</div>
+  <div class="box"><h3>🏦 Servet Gelirleri</h3>5. Gayrimenkul sermaye iradı<br>6. Menkul sermaye iradı</div>
+  <div class="box"><h3>✨ Nev-i Şahsına Münhasır</h3>7. Diğer kazanç ve iratlar</div>
+ </div>
+</div>
+
+<!-- 7 -->
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">7</span>Ticari Kazanç: Kapsam ve Tespit</h2>
+ <div class="row" style="grid-template-columns:1fr 1.15fr">
+  <div>
+   <p><b>Ticari kazanç:</b> her türlü <b>ticari ve sınai</b> faaliyetten doğan kazanç. 3 şart:</p>
+   <div class="row" style="grid-template-columns:1fr 1fr 1fr;margin:.8mm 0">
+    <div class="box"><h3>1 · Objektif</h3><b>İşletme organizasyonu</b> (iş yeri, sicil kaydı)</div>
+    <div class="box"><h3>2 · Subjektif</h3><b>Süreklilik</b></div>
+    <div class="box"><h3>3 · Bağımsızlık</h3>Faaliyet <b>bağımsız</b> yapılmalı</div>
+   </div>
+   <p>+ Günlük geçimin üzerinde, <b>kâr amacıyla</b>.</p>
+   <p style="margin-top:.6mm"><b>Kanunen ticari kazanç sayılanlar:</b> maden ve taş ocakları · özel okul işletmeciliği · gayrimenkul ve menkul kıymet alım-satımıyla <b>devamlı</b> uğraşanlar · <b>diş protezciliği</b></p>
+  </div>
+  <div>
+   <p style="margin-bottom:.6mm"><b>Tespit:</b> gerçek usul ya da basit usul. Gerçek usulde:</p>
+   <table>
+    <tr><th></th><th>I. Sınıf Tüccar</th><th>II. Sınıf Tüccar</th></tr>
+    <tr><td>Kimler?</td><td>Alım-satım/hasılatı kanuni hadleri <b>aşanlar</b>, her türlü <b>ticaret şirketi</b>, kurumlar vergisine tabi diğer tüzel kişiler</td><td>İş hacmi sınırların <b>altında</b> kalan <b>gerçek kişiler</b></td></tr>
+    <tr><td>Esas</td><td><b>Bilanço esası</b></td><td><b>İşletme hesabı esası</b></td></tr>
+    <tr><td>Defterler</td><td><b>Yevmiye, defterikebir, envanter</b></td><td>İşletme defteri</td></tr>
+   </table>
+   <div class="formula">Bilanço esasında kazanç = (Dönem sonu öz sermaye − Dönem başı öz sermaye) + işletmeden çekilenler − işletmeye ilave edilenler</div>
+  </div>
+ </div>
+</div>
+
+<!-- 8 -->
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">8</span>İndirilecek ve İndirilemeyecek Giderler <span style="font-weight:400;color:var(--mut);font-size:8.02pt">(safi ticari kazanç için)</span></h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div class="box ok"><h3>✔ İndirilebilir — GVK m. 40</h3><ul>
+   <li>Kazancın elde edilmesi ve idamesi için <b>genel giderler</b> (kira, elektrik, personel ücreti, nakliye, reklam)</li>
+   <li>İşle ilgili <b>zarar, ziyan, tazminat</b> (sahibinin <b>şahsi kusuru olmayan</b>)</li>
+   <li>İşle ilgili <b>seyahat ve ikamet</b> giderleri</li>
+   <li>Kiralanan/işletmeye dahil <b>taşıt giderleri</b> (binek otoda kısıtlama)</li>
+   <li><b>Sendika aidatları</b>, <b>BES katkı payları</b> (sınırlar dahilinde)</li></ul></div>
+  <div class="box no"><h3>✘ İndirilemez (KKEG) — GVK m. 41</h3><ul>
+   <li>Teşebbüs sahibi, <b>eşi, çocuklarının</b> işletmeden çektiği para/değerler</li>
+   <li>Sahibine, eşine, <b>küçük çocuklarına</b> ödenen aylık/ücret</li>
+   <li>İşletmeye konulan <b>sermaye için faiz</b></li>
+   <li>Transfer yoluyla <b>örtülü kazanç</b> (emsallere aykırı)</li>
+   <li>Her türlü <b>para ve vergi cezası</b>, sahibinin suçundan doğan tazminat</li>
+   <li><b>Alkol ve tütün</b> ilan/reklam giderleri</li></ul></div>
+ </div>
+</div>
+
+<!-- 9 -->
+<div class="card" style="--c:#7c3aed">
+ <h2><span class="num">9</span>Amortisman (Yıpranma Payı)</h2>
+ <p style="margin-bottom:.8mm">Varlığın maliyetinin <b>yıllara yayılarak</b> (kullanım, zaman, eskime) yok edilmesi.</p>
+ <div class="row" style="grid-template-columns:1fr 1fr 1.15fr">
+  <div class="box"><h3>Ayırmanın 4 şartı</h3><ol>
+   <li>İşletmenin <b>aktifinde kayıtlı</b></li><li><b>Eskime, aşınma, değer kaybına</b> maruz</li><li><b>1 yılı aşan</b> süre kullanım</li><li>Değeri belli tutarı aşmalı: <b>2024 → KDV hariç 6.900 TL</b> (aşmayan doğrudan gider)</li></ol>
+   <p style="margin-top:.4mm"><b class="bad">İstisna:</b> <b>boş arazi ve arsa</b> amortismana tabi değil (üzerindeki tarım tesisi, yol vb. tabi).</p></div>
+  <div class="box"><h3>Usuller</h3>
+   <b>Normal:</b> faydalı ömre göre oran, her yıl <b>eşit</b> <span class="sub">(%20 → 1/0,20 = 5 yıl)</span><br>
+   <b>Azalan bakiyeler:</b> sadece <b>bilanço esası</b> (I. sınıf); oran <b>normalin 2 katı, max %50</b>; <b>kalan değer</b> üzerinden; son yıl bakiye tamamen yok edilir.<br>
+   <b>Fevkalade:</b> yangın, deprem, su basması, yeni icat → ani değer kaybı; <b>Maliye Bakanlığına başvuru</b>.
+   <div class="key" style="margin-top:.6mm">Azalan → normale <b>geçilebilir</b>; normal → azalana <b>geçilemez</b>.</div></div>
+  <div>
+   <div class="box"><h3>Kıst Amortisman</h3><b>Binek otomobillere</b> özgü: alındığı yıl yalnızca <b>aktifte kaldığı ay</b> kadar ayrılır; eksik kalan tutar <b>son yıla</b> eklenir.</div>
+   <div class="box" style="margin-top:1mm"><h3>Örnek hesap <span class="sub">(10.000 TL, normal oran %20)</span></h3>
+    <table class="mini"><tr><th>Yıl</th><th>Normal %20</th><th>Azalan %40</th></tr>
+     <tr><td>1</td><td>2.000</td><td>4.000</td></tr><tr><td>2</td><td>2.000</td><td>2.400</td></tr><tr><td>3</td><td>2.000</td><td>1.440</td></tr><tr><td>4</td><td>2.000</td><td>864</td></tr><tr><td>5</td><td>2.000</td><td>1.296 <span class="sub">(kalan)</span></td></tr></table></div>
+  </div>
+ </div>
+</div>
+
+<!-- 10 -->
+<div class="card" style="--c:#065f46">
+ <h2><span class="num">10</span>Enflasyon Düzeltmesi, Matrahı Etkileyen Düzenlemeler, Beyan ve Ödeme</h2>
+ <div class="row" style="grid-template-columns:1.05fr 1.3fr .8fr">
+  <div class="box"><h3>📈 Enflasyon Düzeltmesi <span class="sub">(2004'ten beri)</span></h3>Paranın satın alma gücündeki değişim nedeniyle mali tabloların gerçeği yansıtmamasını önler; <b>parasal olmayan kıymetler</b> düzeltme katsayısıyla güncellenir. <b>İki şart birlikte:</b><ol>
+   <li>Kazanç <b>bilanço esasına</b> göre tespit ediliyor</li>
+   <li>Fiyat endeksi artışı: son <b>3 hesap döneminde %100'den</b> ve içinde bulunulan dönemde <b>%10'dan</b> fazla</li></ol></div>
+  <div class="box"><h3>⚙ Diğer Düzenlemeler</h3><ul>
+   <li><b>Yenileme fonu:</b> iktisadi kıymet satış kârı vergilenmez, <b>yeni kıymet alımı</b> için ayrılır</li>
+   <li><b>Reeskont:</b> alacakların <b>tahsil edilmeden</b> vergilenme etkisini hafifletir</li>
+   <li><b>Değersiz alacaklar:</b> kaybedilmiş, tahsil imkânı kalmamış alacakların vergilenmesini önler</li>
+   <li><b>Şüpheli alacaklar:</b> dava/icra safhasında ya da protestoya rağmen ödenmemiş küçük alacaklar için pasifte <b>karşılık</b> (sadece <b>bilanço esası</b>)</li></ul></div>
+  <div class="box"><h3>🗓 Beyan ve Ödeme</h3><b>Beyan:</b> izleyen yılın <b>Mart</b> ayında, <b>ikametgâh</b> vergi dairesine (Maliye uygun görürse iş yeri).<br><br><b>Ödeme:</b> <b>Mart</b> ve <b>Temmuz</b> → <b>2 eşit taksit</b>.</div>
+ </div>
+</div>
+
+<footer>Türk Vergi Sistemi · Ünite 1 Özet · 2/2</footer>
+</div>
+</body></html>
