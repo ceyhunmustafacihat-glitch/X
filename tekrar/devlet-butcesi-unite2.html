@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Devlet Bütçesi Ünite 2</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:9.23pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#881337,#4338ca);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:17.55pt}
+header p{font-size:9.10pt;opacity:.9}
+header .tag{font-size:8.58pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:11.05pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.58pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:9.49pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.58pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.80pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.97pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.80pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.45pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.58pt;line-height:1.2}
+.lvl b{font-size:9.23pt}
+footer{text-align:center;color:var(--mut);font-size:7.80pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.88pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:8.32pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.45pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.58pt;line-height:1.22}
+.f h4{font-size:9.23pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:13.00pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.58pt;line-height:1.22}
+.pl b.L{font-size:14.30pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:9.62pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:8.58pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+.book{display:grid;grid-template-columns:1fr 1fr;border:1.4px solid #334155;border-radius:1.4mm;overflow:hidden;background:#fff;text-align:center}
+.book div{padding:.8mm 1mm}.book div+div{border-left:1.4px solid #334155}
+.book b{display:block;color:#fff;margin:-.8mm -1mm .6mm;padding:.6mm}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin-top:.8mm}
+.q div{background:#fff;border:1px solid #e3e6ee;border-top:1mm solid var(--c);border-radius:1.2mm;padding:.6mm 1mm;text-align:center;line-height:1.2}
+.q div.off{border-top-color:#94a3b8;color:var(--mut)}
+.xchips{display:flex;flex-wrap:wrap;gap:.8mm}
+.xchips span{background:#fef2f2;border:1px solid #fca5a5;color:#b91c1c;border-radius:8px;padding:.2mm 1.8mm;font-weight:600}
+.flowh{display:flex;align-items:center;gap:1.2mm}
+.flowh>div{flex:1}
+.tree{display:grid;grid-template-columns:1fr 1.5fr;gap:1.6mm}
+.node{border-radius:1.4mm;padding:1mm 1.6mm;color:#fff}
+.node h4{font-size:9.88pt;margin-bottom:.4mm}
+.sub2{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:1mm}
+.sub2 div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:1.2mm;padding:.6mm 1.2mm}
+.big{font-size:13.00pt;font-weight:800}
+td.c,th.c{text-align:center}
+.conv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1mm}
+.conv div{border-radius:1.4mm;padding:.8mm 1.4mm;border:1px solid #e3e6ee;background:#fff;border-left:1.2mm solid var(--k)}
+.conv div b.t{color:var(--k);display:block}
+.viol{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin:.6mm 0}
+.viol div{background:#fff;border:1px dashed var(--c);border-radius:1.2mm;padding:.5mm 1mm;text-align:center}
+.bt{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2mm}
+.bt div{background:#fff;border:1px solid #e3e6ee;border-top:1.4mm solid var(--k);border-radius:1.4mm;padding:.9mm 1.3mm}
+.bt h4{color:var(--k);font-size:9.88pt;margin-bottom:.3mm}
+.fl{display:flex;align-items:stretch;gap:1mm}
+.fl>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.fl>.arr{flex:none}
+.bal{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm}
+.bal>div{border-radius:1.4mm;padding:.9mm 1.4mm;color:#fff}
+.bal h4{font-size:9.88pt;margin-bottom:.3mm}
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:3.6mm;position:relative}
+.cyc>div{background:#fff;border:1.2px solid var(--k);border-radius:1.6mm;padding:.8mm 1.2mm;position:relative}
+.cyc>div h4{color:var(--k);font-size:9.62pt}
+.cyc>div .org{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.4mm;font-size:7.80pt;font-weight:700;margin-bottom:.4mm}
+.cyc>div:not(:last-child)::after{content:"→";position:absolute;right:-3.1mm;top:40%;font-weight:800;color:#334155}
+.ret{text-align:center;color:var(--mut);margin-top:.4mm}
+.olist{counter-reset:o;display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8mm}
+.olist div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm .6mm 5.5mm;position:relative;line-height:1.22}
+.olist div::before{counter-increment:o;content:counter(o);position:absolute;left:1mm;top:.6mm;background:var(--c);color:#fff;border-radius:50%;width:3.4mm;height:3.4mm;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:7.80pt}
+.lane{grid-template-columns:24mm 1fr}
+.evs div{flex:1 1 0}
+.ety{display:flex;align-items:stretch;gap:1mm}
+.ety>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center}
+.ety>div.s b.w{display:block;font-size:11.70pt;color:var(--c)}
+
+.p1{font-size:10.22pt}
+.p1 .card h2{font-size:12.24pt}
+.p1 .num{font-size:9.50pt}
+.p1 .box h3{font-size:10.51pt}
+.p1 .st{font-size:9.50pt}
+.p1 .st small{font-size:8.64pt}
+.p1 table{font-size:9.94pt}
+.p1 .g9 b.n{font-size:8.64pt}
+.p1 .chip{font-size:9.36pt}
+.p1 .lvl{font-size:9.50pt}
+.p1 .lvl b{font-size:10.22pt}
+.p1 .nest .lab{font-size:10.94pt}
+.p1 .nest .lab small{font-size:9.22pt}
+.p1 .pill{font-size:9.36pt}
+.p1 .f{font-size:9.50pt}
+.p1 .f h4{font-size:10.22pt}
+.p1 .arr{font-size:14.40pt}
+.p1 .pl div{font-size:9.50pt}
+.p1 .pl b.L{font-size:15.84pt}
+.p1 .lane>b{font-size:9.79pt}
+.p1 .evs div{font-size:9.50pt}
+.p1 .tax h4{font-size:10.66pt}
+.p1 .mini{font-size:9.50pt}
+.p1 .node h4{font-size:10.94pt}
+.p1 .big{font-size:14.40pt}
+.p1 .bt h4{font-size:10.94pt}
+.p1 .bal h4{font-size:10.94pt}
+.p1 .cyc>div h4{font-size:10.66pt}
+.p1 .cyc>div .org{font-size:8.64pt}
+.p1 .olist div::before{font-size:8.64pt}
+.p1 .ety>div.s b.w{font-size:12.96pt}
+.p2{font-size:8.88pt}
+.p2 .card h2{font-size:10.62pt}
+.p2 .num{font-size:8.25pt}
+.p2 .box h3{font-size:9.12pt}
+.p2 .st{font-size:8.25pt}
+.p2 .st small{font-size:7.50pt}
+.p2 table{font-size:8.62pt}
+.p2 .g9 b.n{font-size:7.50pt}
+.p2 .chip{font-size:8.12pt}
+.p2 .lvl{font-size:8.25pt}
+.p2 .lvl b{font-size:8.88pt}
+.p2 .nest .lab{font-size:9.50pt}
+.p2 .nest .lab small{font-size:8.00pt}
+.p2 .pill{font-size:8.12pt}
+.p2 .f{font-size:8.25pt}
+.p2 .f h4{font-size:8.88pt}
+.p2 .arr{font-size:12.50pt}
+.p2 .pl div{font-size:8.25pt}
+.p2 .pl b.L{font-size:13.75pt}
+.p2 .lane>b{font-size:8.50pt}
+.p2 .evs div{font-size:8.25pt}
+.p2 .tax h4{font-size:9.25pt}
+.p2 .mini{font-size:8.25pt}
+.p2 .node h4{font-size:9.50pt}
+.p2 .big{font-size:12.50pt}
+.p2 .bt h4{font-size:9.50pt}
+.p2 .bal h4{font-size:9.50pt}
+.p2 .cyc>div h4{font-size:9.25pt}
+.p2 .cyc>div .org{font-size:7.50pt}
+.p2 .olist div::before{font-size:7.50pt}
+.p2 .ety>div.s b.w{font-size:11.25pt}
+</style></head><body>
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Devlet Bütçesi</h1><p>2. Ünite · Bütçe Kavramının Gelişimi, Bütçe Hakkı ve Tarihsel Süreç — Sayfa 1/2</p></div>
+ <div class="tag">Köken · Bütçe Hakkı · Dünya Tarihi</div>
+</header>
+
+<div class="card" style="--c:#881337">
+ <h2><span class="num">1</span>"Bütçe" Kelimesinin Kökeni ve Kavramın Yayılması</h2>
+ <div class="ety" style="--c:#881337">
+  <div class="s"><b class="w">bulga</b>Latince · "<b>fazlalık</b>"</div><div class="arr">→</div>
+  <div class="s"><b class="w">bougette</b>Fransızca · "<b>deri çanta/kese</b>"</div><div class="arr">→</div>
+  <div class="s"><b class="w">budget</b>18. yy İngiltere · maliye bakanının parlamentoya taşıdığı <b>hesap belgeleri çantası</b></div><div class="arr">→</div>
+  <div class="s"><b class="w">bütçe</b>Zamanla çantanın <b>içindeki belgenin</b> kendisi</div>
+ </div>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-top:1.2mm">
+  <div class="box"><h3>🌍 Dünyada</h3>Modern devlet bütçesi ilk olarak <b>İngiltere</b>'de doğdu → <b>Sanayi Devrimi</b> ve <b>demokratikleşme</b> ile Avrupa ve Amerika'ya yayıldı.</div>
+  <div class="box"><h3>🇹🇷 Osmanlı ve Türkiye'de</h3>Bütçe hakkı <b>geç</b> kazanıldı; halkın talebinden çok <b>siyasi elitlerin</b> yönlendirmesiyle, <b>padişahın kontrolünde</b>. <b>Cumhuriyet</b> ile modern sistem → onay ve denetim <b>TBMM</b>'de.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#4338ca">
+ <h2><span class="num">2</span>Klasik ve Modern Bütçe Anlayışı</h2>
+ <table>
+  <tr><th></th><th>Klasik Bütçe</th><th>Modern Bütçe <span class="sub">(20. yüzyıl)</span></th></tr>
+  <tr><td>Amaç</td><td>Mali işlemleri düzenlemek; yalnızca <b>gelir-gider dengesi</b></td><td>Büyümeyi teşvik, <b>gelir dağılımını dengeleme</b>, <b>sosyal refah</b>, <b>stratejik planlama</b></td></tr>
+  <tr><td>Niteliği</td><td>Ekonomik kaynakları <b>kontrol etme aracı</b></td><td>Bilançonun ötesinde, <b>çok yönlü kamu politikası aracı</b></td></tr>
+  <tr><td>Nedeni</td><td>Devletin ekonomideki rolü sınırlı</td><td>Devletin ekonomideki <b>rolünün artması</b></td></tr>
+ </table>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">3</span>Bütçe Hakkı ve Tarihsel Gelişimdeki 3 Aşama</h2>
+ <div class="row" style="grid-template-columns:1fr 1.7fr">
+  <div><p><b>Bütçe hakkı:</b> halkın temsilcilerinin (<b>parlamento</b>) hükûmetin toplayacağı gelirleri ve yapacağı harcamaları <b>miktar ve bileşim</b> olarak belirleme ve onaylama yetkisi.</p>
+   <div class="key" style="margin-top:.6mm"><b>Mutlak monarşide</b> bütçe yetkisi tamamen <b>hükümdarın tekelinde</b>.</div></div>
+  <div class="flow">
+   <div class="st" style="background:#0f766e">1 · Vergi Hakkı<small>Vergi kralın keyfine değil, <b>parlamento onayına</b> bağlı</small></div>
+   <div class="st" style="background:#0e7490">2 · Harcama Hakkı<small>Sadece miktar değil, <b>nasıl ve nereye harcanacağı</b> da onaya</small></div>
+   <div class="st" style="background:#4338ca">3 · Periyodik Onay<small>Yetki <b>sonsuz değil</b>; belirli sürelerle (yıllık) <b>yeniden onay</b></small></div>
+  </div>
+ </div>
+</div>
+
+<div class="card" style="--c:#1e3a8a">
+ <h2><span class="num">4</span>Dünyada Bütçenin Tarihsel Gelişimi <span style="font-weight:400;color:var(--mut);font-size:9.79pt">(basit hesaptan stratejik mekanizmaya)</span></h2>
+<div class="lane"><b style="background:#78716c">Orta Çağ<br>Feodalizm</b><div class="evs" style="--lc:#78716c"><div><i>Önce</i>Merkezi mali yönetim yok; Mısır, Roma hazineleri <b>sistematik değil</b></div><div><i>Feodal</i><b>Senyörler</b> koruma karşılığı <b>serflerden</b> ürün/para vergisi (tarım, ticaret, ganimet)</div><div><i>1215</i><b>Magna Carta</b>: Kral John’un keyfi vergilerine baron tepkisi → "<b>temsilsiz vergi olmaz</b>" → <b>vergi hakkının</b> temeli</div></div></div>
+<div class="lane"><b style="background:#881337">17.–19. yy<br>Modern doğuş</b><div class="evs" style="--lc:#881337"><div><i>1689</i><b>Bill of Rights</b> (Haklar Bildirgesi): vergi ve harcama yetkisi <b>parlamentoya</b> → modern bütçe hakkının doğuşu</div><div><i>1787</i><b>Konsolide Fon Yasası</b> → <b>birlik ilkesi</b></div><div><i>1822</i><b>Hazine Şansölyesi</b> bütçeyi parlamentoya sunar → "<b>millî bütçe</b>"</div></div></div>
+<div class="lane"><b style="background:#0f766e">20. yy<br>Kriz ve refah</b><div class="evs" style="--lc:#0f766e"><div><i>1929</i><b>Büyük Buhran</b> → "denk bütçe" yıkıldı; <b>Keynes</b>: harcama ↑, <b>bütçe açığıyla</b> talebi canlandır</div><div><i>Refah</i><b>Sosyal refah devleti</b>: sağlık, eğitim, sosyal güvenlik; ekonomik dengeleme aracı</div><div><i>1960–70</i><b>Program bütçe</b> (ABD): girdi odaklı satın alma bütçesi yerine <b>maliyet-fayda</b>, program ve amaç</div></div></div>
+<div class="lane"><b style="background:#b45309">1970–1990<br>Mali disiplin</b><div class="evs" style="--lc:#b45309"><div><i>1970’ler</i><b>Petrol krizleri</b>, <b>stagflasyon</b>; <b>1971</b> Bretton Woods çöktü → bütçeler esnekleşti</div><div><i>1980’ler</i><b>Reagan ve Thatcher</b> neo-liberalizm: harcama ↓, <b>özelleştirme</b>, mali disiplin</div><div><i>1990’lar</i><b>Maastricht</b>: açık <b>%3</b>, borç <b>%60</b> sınırı; <b>Yeni Kamu Yönetimi</b> → <b>performans bütçe</b></div></div></div>
+<div class="lane"><b style="background:#4338ca">21. yy</b><div class="evs" style="--lc:#4338ca"><div><i>2008 · 2020</i><b>Küresel finans krizi</b> ve <b>COVID-19</b>: dev kurtarma paketleri, büyük açıklar → esneklik + <b>sürdürülebilirlik</b></div><div><i>Strateji</i>Bütçeler <b>orta ve uzun vadeli</b> planlarla entegre</div><div><i>e-bütçe</i><b>Dijital bütçeleme</b>, büyük veri → hız, şeffaflık, <b>vatandaş katılımı</b>, kâğıt israfı ↓</div></div></div>
+</div>
+
+<footer>Devlet Bütçesi · Ünite 2 Özet · 1/2</footer>
+</div>
+<!-- ============ SAYFA 2 ============ -->
+<div class="page p2">
+<header>
+ <div><h1>Devlet Bütçesi</h1><p>2. Ünite · Bütçe Kavramının Gelişimi, Bütçe Hakkı ve Tarihsel Süreç — Sayfa 2/2</p></div>
+ <div class="tag">Unsurlar · Osmanlı · Cumhuriyet</div>
+</header>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">5</span>Bütçe Hakkının Etkin Kullanılması İçin Gerekli Unsurlar</h2>
+ <div class="row" style="grid-template-columns:repeat(3,1fr)">
+  <div class="box"><h3>🗳 Demokratik Temsiliyet</h3>Seçimlerle halk iradesinin devlete yansıması, temsilcilerin bütçe sürecine katılımı.</div>
+  <div class="box"><h3>📜 Anayasal Güvence</h3>Süreçlerin anayasal teminatta olması; <b>keyfi müdahalelerin</b> hukukla engellenmesi.</div>
+  <div class="box"><h3>🏛 Parlamentonun Denetim Yetkisi</h3>Bütçe teklifinin <b>parlamento komisyonlarınca</b> objektif ve derinlemesine incelenmesi.</div>
+  <div class="box"><h3>⚖ Yargı Denetimi</h3>Onaysız vergi toplama/harcama gibi anayasaya aykırı uygulamaların <b>yargı yoluyla iptali</b>.</div>
+  <div class="box"><h3>🔎 Bağımsız Denetim Kurumları</h3>Parlamento adına denetim → Türkiye'de <b>Sayıştay</b>.</div>
+  <div class="box"><h3>📢 Halkın Katılımı ve Mali Disiplin</h3>Raporların <b>düzenli yayımı</b>; medya ve STK'ların bilgilendirilmesi; şeffaf, izlenebilir işlemler.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#881337">
+ <h2><span class="num">6</span>Türkiye'de Bütçenin Tarihsel Gelişimi: Osmanlı Dönemi</h2>
+ <div class="key" style="margin-bottom:1.2mm">Osmanlı'da bütçe hakkı Avrupa'daki gibi <b>halk hareketleriyle değil</b>, aydın ve siyasi elitlerin <b>tepeden inme reformlarıyla</b> gelişti.</div>
+<div class="lane"><b style="background:#78716c">Tanzimat<br>öncesi</b><div class="evs" style="--lc:#78716c"><div><i>Klasik dönem</i>Bütçe <b>planlama aracı değil</b>; gerçekleşen gelir-giderin kaydı (<b>muhasebe cetveli</b>)</div><div><i>Sorunlar</i>Sistematik değil (<b>güneş-ay yılı farkı</b> denkliği bozuyor), <b>şer’i hukuk</b>; geçerlilik için <b>padişah onayı</b> yeterli</div></div></div>
+<div class="lane"><b style="background:#b45309">Tanzimat<br>1839–1876</b><div class="evs" style="--lc:#b45309"><div><i>1839</i><b>Tanzimat Fermanı</b>: padişahın kişisel bütçesi ≠ devlet hazinesi → <b>tek hazine</b>; vergi <b>mali güce göre</b>. "Bütçe" (<b>muvazene-i umumiye layihası</b>) dile girdi</div><div><i>1855</i><b>Nizamname</b>: bütçe planlı, <b>tahmine dayalı</b> (Maliye Nezareti)</div><div><i>1863</i><b>İlk modern Bütçe Kanunu</b>. Sınır: görüşmeleri padişahın atadığı <b>Meclis-i Tanzimat</b> yürüttü → bütçe hakkı tam değil</div></div></div>
+<div class="lane"><b style="background:#0f766e">Meşrutiyet<br>1876–1909</b><div class="evs" style="--lc:#0f766e"><div><i>1876</i><b>Kanun-i Esasi</b>: bütçe ilk kez <b>anayasal</b>; onay <b>Meclis-i Umumi</b> (Ayan + Mebusan); <b>kanunilik</b> ve <b>yıllık olma</b> güvencede; <b>Divan-ı Muhasebat</b> (Sayıştay) temeli</div><div><i>Zayıflık</i>Meclis onaylamasa da padişah eski bütçeyi <b>1 yıl uzatabiliyordu</b></div><div><i>1909</i><b>II. Meşrutiyet</b> bütçesi → gerçek anlamda <b>bütçe hakkının doğuşu</b></div></div></div>
+</div>
+
+<div class="card" style="--c:#4338ca">
+ <h2><span class="num">7</span>Cumhuriyet Dönemi: Anayasalar ve Reformlar</h2>
+ <table>
+  <tr><th>Dönem</th><th>Önemli gelişmeler</th></tr>
+  <tr><td>1924 Anayasası</td><td>Bütçe onayı <b>TBMM</b>'de; Cumhurbaşkanına bütçe kanununu <b>veto yetkisi verilmedi</b>. <b>1927</b>: <b>1050 sayılı Muhasebe-i Umumiye Kanunu</b> (Fransa, Belçika, İtalya örnek) → uzun yıllar mali yapının temeli</td></tr>
+  <tr><td>1961 Anayasası</td><td><b>DPT</b> kuruldu → <b>planlamaya dayalı</b> anlayış; <b>Sayıştay</b>'ın denetimi genişledi; Bütçe Kanununa <b>yargısal denetim</b> yolu açıldı. <b>1973</b>: <b>program bütçeye</b> ilk geçiş denemesi → altyapı eksikliğiyle <b>başarısız</b></td></tr>
+  <tr><td>1982 Anayasası ve 5018</td><td>1980 sonrası dışa açılma + 1990'ların krizleri → reform. <b>2003: 5018 sayılı KMYKK</b> → <b>çok yıllı bütçeleme</b> (<b>5 yıllık stratejik plan</b> + <b>yıllık performans programı</b>) ve <b>performans esaslı bütçeleme</b></td></tr>
+  <tr><td>2017 Cumhurbaşkanlığı Hükümet Sistemi</td><td><b>Cumhurbaşkanı</b> sürecin merkezinde; bütçe teklifini sunma yetkisi Bakanlar Kurulundan <b>Cumhurbaşkanına</b> geçti. <b>2018</b>: Kalkınma Bakanlığı kaldırıldı → <b>Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı (CSBB)</b>; süreç tek çatıda <b>merkezileşti</b></td></tr>
+  <tr><td>2021 →</td><td><b>Program Bazlı Performans Bütçe Sistemi</b>: performans esaslı bütçe + program bütçe <b>entegre</b></td></tr>
+ </table>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">8</span>Karşılaştırmalı Hatırlatma: Dünya ve Türkiye</h2>
+ <table>
+  <tr><th>Konu</th><th>Dünya (İngiltere/Batı)</th><th>Osmanlı / Türkiye</th></tr>
+  <tr><td>Bütçe hakkının kaynağı</td><td><b>Aşağıdan yukarı</b>: baronlar, halk hareketleri</td><td><b>Tepeden inme</b>: aydın ve siyasi elitler</td></tr>
+  <tr><td>Vergi hakkı</td><td><b>1215</b> Magna Carta</td><td><b>1876</b> Kanun-i Esasi (kanunilik)</td></tr>
+  <tr><td>Tam bütçe hakkı</td><td><b>1689</b> Bill of Rights</td><td><b>1909</b> II. Meşrutiyet bütçesi</td></tr>
+  <tr><td>Birlik / tek hazine</td><td><b>1787</b> Konsolide Fon Yasası</td><td><b>1839</b> Tanzimat (tek hazine)</td></tr>
+  <tr><td>Program bütçe</td><td><b>1960–70'ler</b> ABD</td><td><b>1973</b> deneme (başarısız) → <b>2021</b> program bazlı performans bütçe</td></tr>
+  <tr><td>Performans bütçe</td><td><b>1990'lar</b> Yeni Kamu Yönetimi</td><td><b>2003</b> 5018 sayılı Kanun</td></tr>
+ </table>
+</div>
+
+<footer>Devlet Bütçesi · Ünite 2 Özet · 2/2</footer>
+</div>
+</body></html>
