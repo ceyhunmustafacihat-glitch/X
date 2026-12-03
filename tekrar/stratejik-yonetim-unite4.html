@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Stratejik Yönetim Ünite 4</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:8.52pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:4.6mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#4c1d95,#c2410c);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:16.20pt}
+header p{font-size:8.40pt;opacity:.9}
+header .tag{font-size:7.92pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:10.20pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:7.92pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:8.76pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:7.92pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.20pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.28pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.20pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:7.80pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:7.92pt;line-height:1.2}
+.lvl b{font-size:8.52pt}
+footer{text-align:center;color:var(--mut);font-size:7.20pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.12pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:7.68pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:7.80pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:7.92pt;line-height:1.22}
+.f h4{font-size:8.52pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:12.00pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:7.92pt;line-height:1.22}
+.pl b.L{font-size:13.20pt;color:var(--c);display:block;line-height:1}
+.stair{display:grid;grid-template-columns:repeat(4,1fr);gap:1mm;align-items:end}
+.stair>div{border-radius:1.6mm;color:#fff;padding:1.2mm 1.6mm;font-size:8.04pt;line-height:1.22}
+.stair h4{font-size:8.88pt;margin-bottom:.3mm}
+.vrio{display:grid;grid-template-columns:repeat(4,1fr);gap:1mm}
+.vrio div{background:#fff;border:1px solid #e3e6ee;border-top:1.3mm solid var(--c);border-radius:1.4mm;padding:1mm 1.4mm;font-size:8.04pt;line-height:1.22}
+.vrio b.L{display:inline-flex;width:5mm;height:5mm;border-radius:50%;background:var(--c);color:#fff;align-items:center;justify-content:center;font-size:9.60pt;margin-right:1mm;vertical-align:middle}
+.vc{display:grid;grid-template-columns:1fr 9mm;gap:0}
+.sup{display:flex;flex-direction:column;gap:.6mm}
+.sup div{background:#dbeafe;border-left:1.2mm solid #1d4ed8;border-radius:1mm;padding:.7mm 1.6mm;font-size:7.92pt}
+.prim{display:flex;gap:.4mm;margin-top:.8mm}
+.prim div{flex:1;color:#fff;background:#1d4ed8;padding:1.2mm 2.6mm 1.2mm 2mm;font-size:7.68pt;line-height:1.18;clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%,6% 50%)}
+.prim div:first-child{clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%)}
+.prim b{display:block;font-size:8.28pt}
+.marj{background:#1e3a8a;color:#fff;writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-weight:800;font-size:8.40pt;border-radius:1.4mm;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);display:flex;align-items:center;justify-content:center}
+.bsc{display:grid;grid-template-columns:1fr 1fr;gap:1mm;position:relative}
+.bsc div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:1mm 1.4mm;font-size:8.04pt}
+.bsc h4{font-size:8.64pt;color:var(--c)}
+.gauge{display:flex;height:4.5mm;border-radius:2mm;overflow:hidden;font-size:7.68pt;font-weight:700;color:#fff;text-align:center}
+.gauge div{display:flex;align-items:center;justify-content:center}
+</style></head><body>
+
+<!-- ============ SAYFA 1 ============ -->
+<div class="page">
+<header>
+ <div><h1>Stratejik Yönetim</h1><p>4. Ünite · İç Çevre Analizi — Sayfa 1/2</p></div>
+ <div class="tag">Kaynak · Yetenek · Katma Değer · KTY · VRIO</div>
+</header>
+
+<!-- 1 -->
+<div class="card" style="--c:#4c1d95">
+ <h2><span class="num">1</span>Neden İç Çevre? ve İç Çevre Kavramı</h2>
+ <div class="row" style="grid-template-columns:1.1fr 1fr">
+  <div><p>Eskiden <b>dış çevre analizi</b> daha popülerdi; bugün küreselleşme, bilgi yoğunluğu ve artan rekabet → <b>insan kaynağı, yenilik, yetenekli beyin gücü (bilgi üretimi)</b> ve <b>özgün kaynaklar</b> ön planda.</p>
+   <div class="key" style="margin-top:.8mm">Sürdürülebilir rekabet üstünlüğü için temel yetenekler: <b>nadir</b> olmalı · <b>önemini kaybetmemeli</b> · <b>taklidi çok zor</b> olmalı.</div></div>
+  <div class="box"><h3>🏢 İç Çevre</h3>Faaliyetler üzerinde <b>doğrudan etkili</b>: liderlik tarzı, örgüt kültürü, insan kaynakları, varlıklar (kaynaklar) ve yetenekler. Dış çevrenin aksine yönetim <b>kontrol ve inisiyatif sahibi</b>.</div>
+ </div>
+</div>
+
+<!-- 2 -->
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">2</span>Kaynaklar → Yetenekler → Yetkinlik → Temel Yetkinlik</h2>
+ <div class="stair">
+  <div style="background:#5eead4;color:#134e4a"><h4>Kaynaklar</h4>İşletmeye <b>katma değer</b> sağlayan varlıklar<br>• <b>Fiziksel:</b> tesis, ekipman, hammadde, teknoloji<br>• <b>İnsan:</b> zekâ, eğitim, deneyim, beceri<br>• <b>Örgütsel:</b> yapı, bilgi sistemleri, patent, marka</div>
+  <div style="background:#14b8a6"><h4>Yetenekler (Capabilities)</h4>Kaynakları <b>kullanma, dağıtma, değer yaratma</b> becerisi <i>(örn. pazarlama kapasitesi)</i>.<br>Belirsiz ortama uyum için yeniden yapılandırılırsa → <b>dinamik yetenekler</b></div>
+  <div style="background:#0f766e"><h4>Yetkinlik (Competency)</h4>İşlevler arası <b>entegrasyon</b> ve yeteneklerin <b>koordinasyonu</b> <i>(bir bölümde üretim + AR-GE yeteneklerinin birleşmesi)</i></div>
+  <div style="background:#134e4a"><h4>Temel Yetkinlik (Core)</h4><b>Bölüm sınırlarını aşan</b>, şirket geneline yaygın, rakiplerden <b>çok daha iyi</b> yapılan yetkinlik koleksiyonu <i>(Avon: kapıdan kapıya satış)</i></div>
+ </div>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-top:1.2mm">
+  <div class="box"><h3>Maddi ↔ Gayri Maddi Kaynak</h3><b>Maddi:</b> makine, sermaye · <b>Gayri maddi:</b> itibar, marka değeri, kültür.<br>Gayri maddi kaynaklar <b>kolay alınıp satılamaz</b> → rekabet avantajında genellikle <b>daha önemli</b>.</div>
+  <div class="box"><h3>💰 Katma Değer</h3>Kaynakların temel rolü = katma değer (yoksa işletme yaşayamaz). <b>Değer</b> = müşterinin <b>ödemeye istekli</b> olduğu performans ve nitelikler.<br><b>Katma değer</b> = öncekine yapılan ilave değer = <b>piyasa değeri − girdi maliyeti</b> <span class="sub">(ilaç hammaddesi → AR-GE → tüketici)</span></div>
+ </div>
+</div>
+
+<!-- 3 -->
+<div class="card" style="--c:#c2410c">
+ <h2><span class="num">3</span>İç Çevre Analizinin Kapsamı ve Amacı</h2>
+ <div class="row" style="grid-template-columns:repeat(4,1fr)">
+  <div class="box"><h3>🔍 Ne tespit eder?</h3>Hangi konularda <b>yetenekli</b>, hangi <b>kaynaklara</b> sahip → ne kadar <b>güçlü / zayıf</b>.</div>
+  <div class="box"><h3>🚫 Kaçınma</h3>Tüm zayıflıklar düzeltilemeyebilir; ama <b>başarısız olunacak alanlara girmekten</b> kaçınılır.</div>
+  <div class="box"><h3>💡 Keşif</h3>Farkında olunmayan <b>güçlü yönler</b> keşfedilip <b>fırsata</b> çevrilir. Yönetici <b>küresel düşünce</b> yapısına sahip olmalı.</div>
+  <div class="box"><h3>🎯 Temel amaç</h3>Katma değerin <b>nerelerde yaratıldığını</b> saptamak; kaynakların yaratabileceği <b>rekabet avantajlarını (strateji alternatiflerini)</b> şekillendirmek.</div>
+ </div>
+</div>
+
+<!-- 4 -->
+<div class="card" style="--c:#1d4ed8">
+ <h2><span class="num">4</span>Kaynak Tabanlı Yaklaşım, İtibar ve Beşeri Sermaye</h2>
+ <table>
+  <tr><th></th><th>Endüstriyel Organizasyon Yaklaşımı (eski)</th><th>Kaynak Tabanlı Yaklaşım</th></tr>
+  <tr><td>Rekabet üstünlüğünün kaynağı</td><td><b>Sektörün özellikleri</b> ve <b>dışsal endüstri güçleri</b></td><td>Tamamen <b>iç kaynaklar</b>: bileşimi, türü, miktarı, niteliği</td></tr>
+  <tr><td>Odak</td><td>Dış çevre</td><td>Maddi ve maddi olmayan kaynakları <b>geliştirmek, korumak, güçlendirmek</b></td></tr>
+ </table>
+ <div class="row" style="grid-template-columns:1.2fr 1fr 1fr;margin-top:1.2mm">
+  <div class="box"><h3>Neden maddi olmayan kaynak daha etkili?</h3>Bilgi, yetenek, itibar, kültür → rakiplerin <b>anlaması, satın alması, taklit etmesi zor</b>; ayrıca <b>kullanıldıkça eksilmez</b>, aksine (çalışanlar arası bilgi paylaşımıyla) <b>değeri artar</b>.</div>
+  <div class="box"><h3>⭐ İtibar</h3>Paydaşlar arasında işletmeye duyulan <b>yüksek saygınlık</b>. Sadece satışla ölçülemez; marka imajını güçlendirir; <b>taklidi zor</b> → rekabet üstünlüğü.</div>
+  <div class="box"><h3>🧠 Beşeri Sermaye</h3><b>En önemli üretim kaynağı</b>; en güçlü silah <b>"bilgi"</b> ve onu üreten nitelikli çalışan. İşletmeye özgü beşeri sermaye yatırımı → performans ↑ <span class="sub">(Koç: kariyer platformları, küresel eğitim programları)</span></div>
+ </div>
+</div>
+
+<!-- 5 -->
+<div class="card" style="--c:#be185d">
+ <h2><span class="num">5</span>Temel Yeteneklerin Özellikleri (VRIO Analizi)</h2>
+ <p style="margin-bottom:1mm">Temel yetenek = rakiplerden <b>ayırt edici, özgün, taklit edilemez</b> değer katan faaliyet kapasitesi. <b>Her kaynak/yetenek temel yetenek değildir</b>; 4 ölçütü birden karşılamalı:</p>
+ <div class="vrio">
+  <div><b class="L">1</b><b>Değerli</b><br>Dış çevredeki <b>fırsatlardan yararlanmayı</b> ya da <b>tehditleri etkisizleştirmeyi</b> sağlayıp müşteriye değer yaratır.</div>
+  <div><b class="L">2</b><b>Nadir</b><br>Birçok rakipte <b>bulunmayan</b>, işletmeye <b>özgü</b>.</div>
+  <div><b class="L">3</b><b>Taklit Edilemez</b><br>Kolayca geliştirilemez; <b>özgün örgüt kültürü</b> (değer, inanç, tören) ve yıllar içinde oluşan koşullar. Rakipler <b>nedensel belirsizlik</b> yüzünden nasıl üstünlüğe dönüştüğünü anlayamaz.</div>
+  <div><b class="L">4</b><b>İkame Edilemez</b><br><b>Stratejik eşdeğeri yok</b> <span class="sub">(personel arası güvene dayalı ilişki)</span>. İkame ne kadar azsa üstünlük o kadar yüksek.</div>
+ </div>
+</div>
+
+<footer>Stratejik Yönetim · Ünite 4 Özet · 1/2</footer>
+</div>
+
+<!-- ============ SAYFA 2 ============ -->
+<div class="page">
+<header>
+ <div><h1>Stratejik Yönetim</h1><p>4. Ünite · İç Çevre Analizi — Sayfa 2/2</p></div>
+ <div class="tag">Değer Zinciri · Fonksiyonlar · IFE · BSC · Kıyaslama</div>
+</header>
+
+<!-- 6 -->
+<div class="card" style="--c:#1d4ed8">
+ <h2><span class="num">6</span>Değer Zinciri Analizi (Porter, 1985)</h2>
+ <p style="margin-bottom:1mm">Müşteriye rakiplerden <b>üstün değer</b> sunmak şart (fiyat maliyetten yüksek olsa da müşteri tercih ediyorsa → <b>değer yaratılmış</b>). Temel ve destek faaliyetleri incelemenin <b>sistematik yolu</b>; hem <b>maliyet</b> hem <b>farklılaşma</b> potansiyelinde farkındalık. Zincir <b>soldan sağa</b>: oluşturma → satma → satış sonrası.</p>
+ <div class="vc">
+  <div>
+   <div class="sup">
+    <div><b>Yönetim Altyapısı:</b> örgüt yapısı, planlama, mali kontrol, kalite yönetimi (zincirin tamamını destekler)</div>
+    <div><b>İnsan Kaynakları Yönetimi:</b> işe alma, eğitme, geliştirme, ödüllendirme</div>
+    <div><b>Teknoloji Geliştirme:</b> ürün tasarımı, süreç iyileştirme</div>
+    <div><b>Tedarik:</b> zincirdeki her girdinin satın alınması (örn. uygun kalitede malzeme kararı)</div>
+   </div>
+   <div class="prim">
+    <div><b>İçe Yönelik Lojistik</b>girdi alma, depolama, stok kontrolü, iç taşıma</div>
+    <div><b>Üretim</b>girdi → çıktı; montaj, paketleme</div>
+    <div><b>Dışa Yönelik Lojistik</b>ürünü müşteriye dağıtma</div>
+    <div><b>Pazarlama ve Satış</b>reklam, tanıtım, fiyat, satış</div>
+    <div><b>Servis</b>kurulum, onarım, uzatılmış garanti, kullanım eğitimi</div>
+   </div>
+  </div>
+  <div class="marj">KÂR MARJI ▶</div>
+ </div>
+ <div class="row" style="grid-template-columns:auto 1fr 1fr;gap:1.5mm;margin-top:1mm;align-items:center">
+  <div style="font-size:7.92pt;line-height:1.2"><b style="color:#1d4ed8">Üst:</b> Destek faaliyetler<br><b style="color:#1d4ed8">Alt:</b> Temel (birincil) faaliyetler</div>
+  <div class="box"><h3>🔗 Birbirine bağlı faaliyetler sistemi</h3>Bir fonksiyon diğerinin maliyet ve performansını etkiler: <b>pahalı malzeme + sıkı üretim denetimi</b> (iç lojistik, üretim maliyeti ↑) → arıza ↓ → <b>servis maliyetinde büyük tasarruf</b>.</div>
+  <div class="box"><h3>📊 Derecelendirme</h3>Her faaliyet rakiple kıyaslanır: <b>üstün / eşit / aşağı</b> → hangi süreç <b>değer yaratıyor / yaratmıyor</b> → <b>tasarruf</b> veya <b>farklılaşma</b> stratejisi.</div>
+ </div>
+</div>
+
+<!-- 7 -->
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">7</span>Fonksiyonlara Göre Durum Analizi <span style="font-weight:400;color:var(--mut);font-size:8.16pt">(güçlü/zayıf yönler rakiplerle karşılaştırılır)</span></h2>
+ <div class="row" style="grid-template-columns:repeat(3,1fr)">
+  <div class="box"><h3>1 · Yönetim (5 faaliyet)</h3><b>Planlama</b> (proaktif; nereye, nasıl) · <b>Örgütleme</b> (iş bölümü, uzmanlaşma, komuta zinciri) · <b>Motive etme</b> (liderlik, iletişim) · <b>İnsan kaynakları</b> (işe alma, eğitim, disiplin, ücret; doğru işe doğru insan) · <b>Kontrol</b> (standartla karşılaştır, düzelt)</div>
+  <div class="box"><h3>2 · Pazarlama</h3>Müşteri ihtiyacını tanımlama ve karşılama: <b>müşteri analizi</b> (segmentasyon) · <b>satış</b> (reklam, promosyon, satış gücü) · <b>ürün planlama</b> (konumlandırma, ambalaj, deneme) · <b>fiyatlandırma</b> · <b>dağıtım</b> · <b>pazarlama araştırması</b> · <b>maliyet-fayda analizi</b></div>
+  <div class="box"><h3>3 · Finans ve Muhasebe</h3><b>Yatırımcı bakışının</b> en iyi ölçüsü; likidite, kârlılık, nakit akışı, borç ödeme gücü. 3 karar: <b>yatırım</b> (sermaye bütçelemesi), <b>finansman</b>, <b>temettü</b>. Oranlar (likidite, faaliyet, kârlılık) → <b>kendi geçmişi, endüstri ortalaması, rakiplerle</b> kıyas.</div>
+  <div class="box"><h3>4 · Üretim</h3>Girdi → ürün/hizmet: süreç, kapasite, stok, işgücü, kalite. Çoğu sektörde <b>ana maliyet kalemi</b>. <b>Robotlar</b> (molasız, yorulmadan, sigortasız) ve <b>çapraz eğitim</b> → avantaj.</div>
+  <div class="box"><h3>5 · AR-GE</h3>Yeni ürün, kalite iyileştirme, maliyet düşürme. Politikalarla <b>"ilk giren" mi "geç takipçi" mi</b> kararı. AR-GE ve genel yöneticiler arasında <b>güven ve ortaklık</b>.</div>
+  <div class="box"><h3>6 · Yönetim Bilgi Sistemi (YBS)</h3>Karar için veriler (pazarlama, finans, dış çevre) toplanıp <b>veritabanına</b> kaydedilir; geçmiş ve güncel kayıtlarla güçlü/zayıf yönler değerlendirilir.</div>
+ </div>
+</div>
+
+<!-- 8 -->
+<div class="card" style="--c:#c2410c">
+ <h2><span class="num">8</span>İç Faktör Değerlendirme (IFE) Matrisi <span style="font-weight:400;color:var(--mut);font-size:8.16pt">(bilimsel değil, sezgisel)</span></h2>
+ <div class="flow">
+  <div class="st" style="background:#fb923c">1 · Listele<small>10–20 faktör (önce güçlü)</small></div>
+  <div class="st" style="background:#f97316">2 · Ağırlık ata<small>0,0 – 1,0 · toplam 1,0</small></div>
+  <div class="st" style="background:#ea580c">3 · Derecelendir<small>1 / 2 / 3 / 4 puan</small></div>
+  <div class="st" style="background:#c2410c">4 · Ağırlıklı puan<small>ağırlık × derece</small></div>
+  <div class="st" style="background:#9a3412">5 · Topla<small>toplam ağırlıklı puan</small></div>
+ </div>
+ <div style="margin-top:1.2mm"><p style="margin-bottom:.6mm"><b>Derece:</b> 1 = büyük zayıflık · 2 = küçük zayıflık · 3 = küçük güç · 4 = büyük güç &nbsp;|&nbsp; <b>Toplam puan yorumu:</b></p>
+  <div class="gauge"><div style="background:#dc2626;width:37.5%">1,0 … 2,5 → iç pozisyon ZAYIF</div><div style="background:#111;width:1%"></div><div style="background:#16a34a;width:61.5%">2,5 (ortalama) … 4,0 (en yüksek) → GÜÇLÜ</div></div>
+ </div>
+</div>
+
+<!-- 9 -->
+<div class="card" style="--c:#4c1d95">
+ <h2><span class="num">9</span>Güçlü/Zayıf Yönler, Dengeli Başarı Karnesi ve Kıyaslama</h2>
+ <div class="row" style="grid-template-columns:1fr 1.15fr 1fr">
+  <div class="box"><h3>💪 Güçlü ↔ Zayıf Yönler</h3>Kaynak ve temel yetenek bazında <b>objektif</b> tespit.<br><b style="color:#15803d">Güçlü:</b> rakiplerden üstün (yetenekli çalışan, yeni teknoloji, iyi lider) → kullan, geliştir.<br><b class="bad">Zayıf:</b> kaynak yetersiz/yetenek güçsüz (stratejik plan yok, lider eksik, düşük verim, çevreye uyumsuzluk).<br><span class="sub">Zayıf yönler ağırlıktayken başarılı strateji olmaz → önce güçlendir ya da üstünlüğe dönüştürmenin yolunu ara.</span></div>
+  <div><p style="margin-bottom:.6mm"><b>📋 Dengeli Başarı Karnesi (Balanced Scorecard)</b> — sadece finansal ölçüt yetmez; vizyon ve strateji → somut performans ölçümü</p>
+   <div class="bsc">
+    <div><h4>💰 Finansal</h4>kârlılık, sermaye kullanımı, maliyetler</div>
+    <div><h4>👥 Müşteri</h4>müşteri sayısı, müşteri başına kâr, satın alma oranı</div>
+    <div><h4>⚙ İş Süreçleri</h4>üretim süresi/maliyeti, müşteri tatmini (başa baş analizi)</div>
+    <div><h4>🌱 Öğrenme ve Yenilik</h4>AR-GE göstergeleri, çalışan memnuniyeti, performansa dayalı ödül</div>
+   </div>
+   <p class="sub" style="margin-top:.6mm"><b>Amaç — dengelemek:</b> uzun ↔ kısa vade · finansal ↔ finansal olmayan · iç ↔ dış endişeler</p></div>
+  <div class="box"><h3>📐 Kıyaslama (Benchmarking)</h3>Ürün, hizmet ve süreçlerin rakiplere göre güçlü/zayıf olup olmadığını <b>dış standartlarla</b> ölçen analitik yöntem.<ul>
+   <li>Yüksek performanslı işletmelerin <b>"en iyi uygulamaları" (best practices)</b> öğrenilir</li>
+   <li>İyileştirme fırsatları fark edilir</li>
+   <li>Değer zincirindeki maliyet, hizmet, itibar, üretim → en iyilerle kıyaslanıp <b>kopyalanır/geliştirilir</b> → maliyet rekabetçiliği ve <b>pazar payı ↑</b></li></ul></div>
+ </div>
+</div>
+
+<footer>Stratejik Yönetim · Ünite 4 Özet · 2/2</footer>
+</div>
+</body></html>
