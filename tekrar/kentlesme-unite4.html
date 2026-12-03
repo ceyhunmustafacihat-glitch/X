@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Kentleşme Ünite 4</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:7pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5.5mm 7mm;display:flex;flex-direction:column;gap:1.6mm;overflow:hidden}
+header{background:linear-gradient(110deg,#1e3a8a,#0d9488);color:#fff;border-radius:3mm;padding:2.3mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:13.5pt}
+header p{font-size:7pt;opacity:.9}
+header .tag{font-size:6.6pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.6mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:8.4pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:6.6pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul{padding-left:3.2mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.3mm 1.7mm}
+.box h3{font-size:7.3pt;color:var(--c);margin-bottom:.5mm}
+.good{color:#15803d;font-weight:700}.bad{color:#b91c1c;font-weight:700}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:6.6pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:5.9pt;opacity:.95}
+.col{border-radius:1.8mm;padding:1.4mm;display:flex;flex-direction:column;gap:1.2mm}
+.colh{color:#fff;border-radius:1.4mm;padding:1mm 2mm;font-weight:700;font-size:7.6pt}
+.colh small{font-weight:400;font-size:6.4pt;opacity:.95;display:block}
+.tier{display:flex;flex-direction:column;align-items:center;gap:.5mm;margin:.6mm 0}
+.tier div{border-radius:1mm;color:#fff;text-align:center;font-size:6.2pt;padding:.4mm 1.5mm}
+table{width:100%;border-collapse:collapse;font-size:6.8pt;background:#fff}
+th,td{border:1px solid #e3e6ee;padding:.7mm 1.3mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+footer{text-align:center;color:var(--mut);font-size:6.2pt;margin-top:auto}
+</style></head><body><div class="page">
+
+<header>
+ <div><h1>Kentleşme ve Konut Politikaları</h1><p>4. Ünite · Türkiye'de Büyükşehir, Yönetim Modelleri ve Kamu Hizmetleri</p></div>
+ <div class="tag">Doğuş · Otoriteler · Kademeler · Hizmetler</div>
+</header>
+
+<div class="row" style="grid-template-columns:1fr 1.25fr">
+ <!-- 1 -->
+ <div class="card" style="--c:#2563eb">
+  <h2><span class="num">1</span>Türkiye'de Büyükşehrin Doğuşu</h2>
+  <div class="flow" style="margin-bottom:1mm">
+   <div class="st" style="background:#60a5fa">1950'ler<small>çok partili dönem<br>kavram gündeme girer</small></div>
+   <div class="st" style="background:#2563eb">1960 sonrası<small>hızlı kentleşme · yönetim sistemi ihtiyacı "acı deneyimle" öğrenildi</small></div>
+  </div>
+  <p><b>Neden?</b> Devletin yerleşim politikaları taşrada uygulanamadı → <b>orta ve küçük kentler gelişemedi</b> → kırsal nüfus doğrudan <b>İstanbul, Ankara, İzmir</b>'e yığıldı → fiziki (gecekondu, altyapı) + yönetimsel <b>"sorun yumağı"</b>.</p>
+  <div class="key" style="margin-top:1mm">Bir ilçe belediyesinin bütçe ve yetkisiyle milyonların ulaşım, konut, eğitim, sağlık, sosyal yardım hizmeti yürütülemez → <b>özel otoritelere</b> ihtiyaç.</div>
+ </div>
+ <!-- 2 -->
+ <div class="card" style="--c:#7c3aed">
+  <h2><span class="num">2</span>Büyükşehirde Otorite Türleri</h2>
+  <div class="row" style="grid-template-columns:1fr 1fr">
+   <div class="box"><h3>🎯 Özel Amaçlı (Ad Hoc)</h3><span class="sub">Tek bir hizmet: sadece ulaşım ya da su (örn. <b>İSKİ, EGO</b>)</span>
+    <p class="good" style="margin-top:.5mm">✔ Yararları</p><ul><li>Hızlı karar, kolay uzlaşma</li><li><b>İlçe sınırlarını aşar</b>, birçok belediyeye tek elden hizmet</li></ul>
+    <p class="bad">✘ Sakıncaları</p><ul><li>Birden fazla belediyeye yayıldığı için üyelerin seçimi → <b>temsil sorunu</b></li><li>Yerel yönetimlerle <b>yetki/alan çatışması</b></li></ul></div>
+   <div class="box"><h3>🧩 Çok Amaçlı (Multipurpose)</h3><span class="sub">Birden fazla hizmet aynı çatı altında</span>
+    <p class="good" style="margin-top:.5mm">✔ Yararları</p><ul><li>Görev alanı <b>rasyonel</b> (sahaya uygun) belirlenir</li><li>Mali kaynak hizmetler arasında (yol + su) <b>kolay paylaştırılır</b></li><li>Üyelerin <b>koordineli uzmanlaşması</b></li></ul></div>
+  </div>
+  <p style="margin-top:1mm"><b>Asıl kriz:</b> hizmetler ülkenin geri kalanıyla aynı; fark, aynı coğrafyada <b>onlarca ilçe, mahalli idare ve belediye başkanı</b> olması → bütüncül yönetim sarsılır.</p>
+ </div>
+</div>
+
+<!-- 3 -->
+<div class="card" style="--c:#0e7490">
+ <h2><span class="num">3</span>Büyükşehir Yönetim Yaklaşımları</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div class="col" style="background:#ecfeff">
+   <div class="colh" style="background:#0e7490">① TEK KADEMELİ YAKLAŞIM<small>Planlama ve karar verme dahil tüm temel fonksiyonlar <b>tek merkezde</b> birleşir</small></div>
+   <div class="box" style="--c:#0e7490"><h3>a) Katılma (Annexation)</h3>Merkez kent, sınırı dışındaki çevre kentleri ve sanayi/ticaret alanlarını hukuken <b>kendi sınırına katar ("yutar")</b>.
+    <ul><li><b>Amaç:</b> geniş ve ucuz arazi arayan sanayi/nüfusu denetlemek</li>
+    <li><b>Kriz:</b> çevre yerleşme reddedebilir; halk sosyal hayatı değiştiği için tepki gösterebilir; büyükşehir de yutmayı reddedip su götürmeyebilir → çevre, <b>komşudan hizmet satın alır</b> ya da komşuya katılır</li>
+    <li class="good" style="font-weight:400"><b>Üstün yönü:</b> eski birim kalkar → <b>yeni mahalli birim kurmaya gerek yok</b></li></ul></div>
+   <div class="box" style="--c:#0e7490"><h3>b) Fiziki Hizmet Sınırının Genişletilmesi</h3>Çevre kentler <b>yutulmaz</b>, belediyeleri kalır; sadece merkezin <b>hizmet sınırı</b> genişler.
+    <ul><li>Merkez, sınır dışı belde/köylere su, kanalizasyon götürür; çevre sakinleri <b>daha yüksek ücret</b> öder</li>
+    <li><b>Emredici düzenleme:</b> büyükşehir sınırı çevresinde <b>belirli mesafeye kadar</b> planlama ve önlem yetkisi</li>
+    <li>İleride sağlıklı büyümeye (katılmaya) <b>basamak</b></li></ul></div>
+   <div class="box" style="--c:#0e7490"><h3>c) Görevlerin Birleştirilmesi</h3>Acil bölgesel sorunun (örn. dev su altyapısı) <b>tek elde</b> toplanması: çevre kentlerin merkezle <b>sözleşme</b> yapması ya da Anglo-Sakson ülkelerde hizmetin <b>County</b>'ye devri (örn. sağlık).
+    <p class="bad" style="font-weight:400;margin-top:.4mm"><b>Sakınca:</b> tek hizmeti yüklenen idare artan ihtiyacı tek başına karşılayamaz.</p></div>
+  </div>
+  <div class="col" style="background:#fdf2f8">
+   <div class="colh" style="background:#be185d">② ÇİFT KADEMELİ YAKLAŞIM<small><b>Küçük mahalli yönetimler yaşar</b>; dev hizmetler <b>ikinci bir üst kademeye</b> devredilir</small></div>
+   <div class="box" style="--c:#be185d"><h3>a) Özel Amaçlı Büyükşehir Alanları (Special-purpose Districts)</h3><b>Katılma başarısız olursa</b> başvurulur. Su, kanalizasyon, liman gibi tek (veya birkaç) hizmet için; <b>bağımsız, özerk</b>, vergi/harç koyabilen birimler.
+    <ul><li>İlçe/belde belediyeleri <b>kaldırılmaz</b></li><li>Yöneticiler seçimle değil <b>atamayla</b></li><li>Vergi gücü genelde eksik → <b>tahvil çıkarma yetkisi</b> kritik</li><li>Tek amaçlı → zamanla <b>çok amaçlı</b> (örn. <b>New York Liman Otoritesi</b>); geniş ve değişebilir alanlar</li></ul></div>
+   <div class="box" style="--c:#be185d"><h3>b) Büyükşehir Alan Federasyonları</h3>
+    <div class="tier"><div style="background:#9d174d;width:70%"><b>Üst yönetim:</b> içme suyu, alan planlaması, kolluk</div><div style="background:#db2777;width:95%"><b>Alt belediyeler:</b> sokak bakımı, çöp toplama</div></div>
+    <ul><li>Örnek: <b>1953 Toronto</b> Büyükşehir Belediyesi Federasyonu (<b>12 belediye</b>)</li><li>Şart: <b>kanunun yetki vermesi + halkın istemesi</b>; organlar genelde <b>seçimle</b></li></ul></div>
+   <div class="box" style="--c:#be185d"><h3>c) İsteğe Bağlı Büyükşehir Alan Birlikleri (Voluntary Associations)</h3>Belediyelerin koordinasyon için <b>kendi rızalarıyla</b> kurduğu forum. Örnek: San Francisco <b>Association of Bay Area Governments</b>.
+    <ul><li>Görev: devletle iletişim, araştırma, mahalli idarelerin <b>sözcüsü</b> olmak</li><li class="bad" style="font-weight:400"><b>Sakınca:</b> kararlara uymamak, birlikten çıkmak kolay → <b>yaptırım yok</b></li></ul></div>
+  </div>
+ </div>
+</div>
+
+<div class="row" style="grid-template-columns:0.85fr 1.15fr">
+ <!-- 4 -->
+ <div class="card" style="--c:#d97706">
+  <h2><span class="num">4</span>Kamu Hizmetlerinin Sınıflandırılması</h2>
+  <p class="sub" style="margin-bottom:.8mm">Geniş anlamda: çevre ve toplum hayatının devamıyla ilgili, <b>mahalli önem</b> taşıyan hizmetler.</p>
+  <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+   <div class="box"><h3>🛡 Koruyucu</h3>Kişi ve toplumu tehlikeden korur: <b>itfaiye</b>, <b>salgın önleme</b>.</div>
+   <div class="box"><h3>🌳 Ortak</h3><b>Herkesin</b> yararlandığı: park, yol, altyapı.<br><span class="sub"><b>Kişisel hizmetler</b> (alt grup): sadece ihtiyacı olana; sosyal yardım, fakir, yaşlı/çocuk bakımı</span></div>
+   <div class="box"><h3>💳 Ticari</h3><b>Ücret/bedel</b> karşılığı: elektrik, havagazı, su (faturalı).</div>
+  </div>
+ </div>
+ <!-- 5 -->
+ <div class="card" style="--c:#16a34a">
+  <h2><span class="num">5</span>Ulaşım Hizmeti</h2>
+  <ul>
+   <li>Kentleşmenin <b>en önemli motoru</b>. Gece-gündüz nüfus farkı = çevreden merkeze sabah/akşam <b>mobilizasyonun kanıtı</b>.</li>
+   <li><b>Haberleşme boyutu:</b> çevre kentlerle <b>telefon görüşmesi yoğunluğu</b> → bütünleşme derecesinin (büyükşehir olup olmamanın) ölçütü.</li>
+   <li><b>Dünya Bankası:</b> gelişmekte olan ülkelerde özel araç <b>az olmasına rağmen</b> trafik var; neden: <b>toplu taşıma gelişmemiş</b>, toplu taşıma ile özel araç <b>aynı yolu paylaşıyor</b>, park yeri yok.</li>
+   <li><b>Politika → fiziki biçim:</b> <b>ABD</b>: otomobil + otoyol → yatay yayılma, düşük yoğunluk · <b>Batı Avrupa</b>: toplu taşıma + demiryolu → toplu, yoğun kent.</li>
+  </ul>
+ </div>
+</div>
+
+<!-- 6 -->
+<div class="card" style="--c:#dc2626">
+ <h2><span class="num">6</span>Sağlık, Refah ve Diğer Hizmetler — İngiltere Çift Kademe Örneği</h2>
+ <div class="row" style="grid-template-columns:1fr 1.2fr">
+  <div>
+   <p>Doğadan kopup megalopolislere yığılma → 20. yy sonunda kentsel nüfus <b>%60</b>'lara → sağlık bir <b>beka (koruyucu hizmet)</b> meselesi.</p>
+   <ul style="margin-top:.6mm">
+    <li><b>Gelişmiş ülkeler:</b> sanayileşirken hava/su kirliliğine karşı <b>çevre yatırımı</b> da yaptı; sağlığı kalkınmayla orantılı çözdü.</li>
+    <li><b>Gelişmekte olan:</b> çarpık kentleşme → çevre hızla kirlenir; tıp ömrü uzatsa da <b>çevre insanı yıpratır</b>.</li>
+    <li><b>Refah hizmetleri</b> (eğitim, konut, çalışma şartları, çevre koruma): kısmen devlet, <b>büyük oranda sivil toplum</b> (gönüllü kuruluşlar).</li>
+   </ul>
+  </div>
+  <table>
+   <tr><th>Kademe</th><th>Görevleri</th></tr>
+   <tr><td><b>Bölge sağlık otoriteleri</b></td><td><b>Merkezi yönetimce atanır</b>; personel ve rutin işler kısmen bunlar, kısmen County/District</td></tr>
+   <tr><td><b>Üst kademe:<br>Metropolitan County</b></td><td>Kent planlamasında <b>esas sorumluluk ve yetki</b></td></tr>
+   <tr><td><b>Alt kademe:<br>District</b> <span class="sub">(≈ ilçe belediyesi)</span></td><td><b>Eğitim, konut, çevre sağlığı</b>; işyeri sağlık denetimi, altyapı tesisi yapımı (çevre ve halk sağlığı tamamen District'te); kent planlamasında sadece <b>uygulamadaki rutin işler</b></td></tr>
+  </table>
+ </div>
+</div>
+
+<footer>Kentleşme ve Konut Politikaları · Ünite 4 Özet</footer>
+</div></body></html>
