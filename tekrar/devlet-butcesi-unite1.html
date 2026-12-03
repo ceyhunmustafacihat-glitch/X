@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Devlet Bütçesi Ünite 1</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:9.23pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#881337,#4338ca);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:17.55pt}
+header p{font-size:9.10pt;opacity:.9}
+header .tag{font-size:8.58pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:11.05pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.58pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:9.49pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.58pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.80pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.97pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.80pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.45pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.58pt;line-height:1.2}
+.lvl b{font-size:9.23pt}
+footer{text-align:center;color:var(--mut);font-size:7.80pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.88pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:8.32pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.45pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.58pt;line-height:1.22}
+.f h4{font-size:9.23pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:13.00pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.58pt;line-height:1.22}
+.pl b.L{font-size:14.30pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:9.62pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:8.58pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+.book{display:grid;grid-template-columns:1fr 1fr;border:1.4px solid #334155;border-radius:1.4mm;overflow:hidden;background:#fff;text-align:center}
+.book div{padding:.8mm 1mm}.book div+div{border-left:1.4px solid #334155}
+.book b{display:block;color:#fff;margin:-.8mm -1mm .6mm;padding:.6mm}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin-top:.8mm}
+.q div{background:#fff;border:1px solid #e3e6ee;border-top:1mm solid var(--c);border-radius:1.2mm;padding:.6mm 1mm;text-align:center;line-height:1.2}
+.q div.off{border-top-color:#94a3b8;color:var(--mut)}
+.xchips{display:flex;flex-wrap:wrap;gap:.8mm}
+.xchips span{background:#fef2f2;border:1px solid #fca5a5;color:#b91c1c;border-radius:8px;padding:.2mm 1.8mm;font-weight:600}
+.flowh{display:flex;align-items:center;gap:1.2mm}
+.flowh>div{flex:1}
+.tree{display:grid;grid-template-columns:1fr 1.5fr;gap:1.6mm}
+.node{border-radius:1.4mm;padding:1mm 1.6mm;color:#fff}
+.node h4{font-size:9.88pt;margin-bottom:.4mm}
+.sub2{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:1mm}
+.sub2 div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:1.2mm;padding:.6mm 1.2mm}
+.big{font-size:13.00pt;font-weight:800}
+td.c,th.c{text-align:center}
+.conv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1mm}
+.conv div{border-radius:1.4mm;padding:.8mm 1.4mm;border:1px solid #e3e6ee;background:#fff;border-left:1.2mm solid var(--k)}
+.conv div b.t{color:var(--k);display:block}
+.viol{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin:.6mm 0}
+.viol div{background:#fff;border:1px dashed var(--c);border-radius:1.2mm;padding:.5mm 1mm;text-align:center}
+.bt{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2mm}
+.bt div{background:#fff;border:1px solid #e3e6ee;border-top:1.4mm solid var(--k);border-radius:1.4mm;padding:.9mm 1.3mm}
+.bt h4{color:var(--k);font-size:9.88pt;margin-bottom:.3mm}
+.fl{display:flex;align-items:stretch;gap:1mm}
+.fl>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.fl>.arr{flex:none}
+.bal{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm}
+.bal>div{border-radius:1.4mm;padding:.9mm 1.4mm;color:#fff}
+.bal h4{font-size:9.88pt;margin-bottom:.3mm}
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:3.6mm;position:relative}
+.cyc>div{background:#fff;border:1.2px solid var(--k);border-radius:1.6mm;padding:.8mm 1.2mm;position:relative}
+.cyc>div h4{color:var(--k);font-size:9.62pt}
+.cyc>div .org{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.4mm;font-size:7.80pt;font-weight:700;margin-bottom:.4mm}
+.cyc>div:not(:last-child)::after{content:"→";position:absolute;right:-3.1mm;top:40%;font-weight:800;color:#334155}
+.ret{text-align:center;color:var(--mut);margin-top:.4mm}
+.olist{counter-reset:o;display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8mm}
+.olist div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm .6mm 5.5mm;position:relative;line-height:1.22}
+.olist div::before{counter-increment:o;content:counter(o);position:absolute;left:1mm;top:.6mm;background:var(--c);color:#fff;border-radius:50%;width:3.4mm;height:3.4mm;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:7.80pt}
+
+.p1{font-size:9.30pt}
+.p1 .card h2{font-size:11.13pt}
+.p1 .num{font-size:8.65pt}
+.p1 .box h3{font-size:9.56pt}
+.p1 .st{font-size:8.65pt}
+.p1 .st small{font-size:7.86pt}
+.p1 table{font-size:9.04pt}
+.p1 .g9 b.n{font-size:7.86pt}
+.p1 .chip{font-size:8.52pt}
+.p1 .lvl{font-size:8.65pt}
+.p1 .lvl b{font-size:9.30pt}
+.p1 .nest .lab{font-size:9.96pt}
+.p1 .nest .lab small{font-size:8.38pt}
+.p1 .pill{font-size:8.52pt}
+.p1 .f{font-size:8.65pt}
+.p1 .f h4{font-size:9.30pt}
+.p1 .arr{font-size:13.10pt}
+.p1 .pl div{font-size:8.65pt}
+.p1 .pl b.L{font-size:14.41pt}
+.p1 .lane>b{font-size:8.91pt}
+.p1 .evs div{font-size:8.65pt}
+.p1 .tax h4{font-size:9.69pt}
+.p1 .mini{font-size:8.65pt}
+.p1 .node h4{font-size:9.96pt}
+.p1 .big{font-size:13.10pt}
+.p1 .bt h4{font-size:9.96pt}
+.p1 .bal h4{font-size:9.96pt}
+.p1 .cyc>div h4{font-size:9.69pt}
+.p1 .cyc>div .org{font-size:7.86pt}
+.p1 .olist div::before{font-size:7.86pt}
+.p2{font-size:7.46pt}
+.p2 .card h2{font-size:8.93pt}
+.p2 .num{font-size:6.93pt}
+.p2 .box h3{font-size:7.67pt}
+.p2 .st{font-size:6.93pt}
+.p2 .st small{font-size:6.30pt}
+.p2 table{font-size:7.25pt}
+.p2 .g9 b.n{font-size:6.30pt}
+.p2 .chip{font-size:6.83pt}
+.p2 .lvl{font-size:6.93pt}
+.p2 .lvl b{font-size:7.46pt}
+.p2 .nest .lab{font-size:7.98pt}
+.p2 .nest .lab small{font-size:6.72pt}
+.p2 .pill{font-size:6.83pt}
+.p2 .f{font-size:6.93pt}
+.p2 .f h4{font-size:7.46pt}
+.p2 .arr{font-size:10.50pt}
+.p2 .pl div{font-size:6.93pt}
+.p2 .pl b.L{font-size:11.55pt}
+.p2 .lane>b{font-size:7.14pt}
+.p2 .evs div{font-size:6.93pt}
+.p2 .tax h4{font-size:7.77pt}
+.p2 .mini{font-size:6.93pt}
+.p2 .node h4{font-size:7.98pt}
+.p2 .big{font-size:10.50pt}
+.p2 .bt h4{font-size:7.98pt}
+.p2 .bal h4{font-size:7.98pt}
+.p2 .cyc>div h4{font-size:7.77pt}
+.p2 .cyc>div .org{font-size:6.30pt}
+.p2 .olist div::before{font-size:6.30pt}
+</style></head><body>
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Devlet Bütçesi</h1><p>1. Ünite · Bütçenin Tanımı, Süreci, İşlevleri ve İlkeleri — Sayfa 1/2</p></div>
+ <div class="tag">Tanım · Kapsam · Hukuk · Döngü</div>
+</header>
+
+<div class="card" style="--c:#881337">
+ <h2><span class="num">1</span>Devlet Bütçesinin Tanımı ve Temel Nitelikleri</h2>
+ <div class="row" style="grid-template-columns:1fr 1.15fr">
+  <div><p><b>Devlet bütçesi:</b> hükûmetin <b>gelecek bir mali yıl</b> boyunca elde edeceği <b>gelirleri</b> ve yapacağı <b>harcamaları</b> gösteren <b>finansal eylem planı</b>.</p>
+   <p style="margin-top:.6mm">Kamu hizmetleri için toplanan gelirler (vergiler) ile altyapı, sağlık, güvenlik vb. harcamaları <b>dengeler</b>. Yalnızca mali tablo değil; toplumun <b>sosyal ve ekonomik tercihlerini</b> yansıtan çok boyutlu bir belge.</p></div>
+  <div><p style="margin-bottom:.6mm"><b>Bütçe sürecinin 4 temel niteliği:</b></p>
+   <div class="flow">
+    <div class="st" style="background:#881337">Tahmin<small>gelecek yılı öngörme</small></div>
+    <div class="st" style="background:#9d174d">Planlama<small>politikaları yönlendirme</small></div>
+    <div class="st" style="background:#6d28d9">Yasallık<small>parlamento onayı</small></div>
+    <div class="st" style="background:#4338ca">Performans ölçümü<small>hedefe ulaşma</small></div>
+   </div></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">2</span>Bütçenin Kapsamı: Gelirler, Harcamalar, Açık ve Fazla</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+  <div class="box"><h3>💰 Tahmin Edilen Gelirler</h3>Bir yılda toplanması beklenen gelirler. <b>Ana kaynak: vergiler</b>.
+   <div class="chips" style="margin-top:.6mm"><span class="chip">Vergiler</span><span class="chip">Harçlar</span><span class="chip">Resimler</span><span class="chip">Şerefiyeler</span><span class="chip">Parafiskal gelirler</span><span class="chip">Mülk ve teşebbüs gelirleri</span><span class="chip">Bağışlar</span><span class="chip">Cezalar</span><span class="chip">Borçlanmalar</span></div></div>
+  <div class="box"><h3>💸 Tahmin Edilen Harcamalar</h3>Gelirlerin <b>nasıl ve ne kadar</b> harcanacağı.
+   <div class="box" style="margin-top:.6mm"><h3>Gerçek harcamalar</h3><b>Cari</b> (günlük işleyiş, personel) · <b>Yatırım</b> (altyapı vb.)</div>
+   <div class="box" style="margin-top:.6mm"><h3>Transfer harcamaları</h3><b>Karşılıksız</b> yapılanlar (ör. sosyal yardımlar)</div></div>
+  <div class="bal" style="grid-template-columns:1fr">
+   <div style="background:#b91c1c"><h4>Harcama > Gelir → BÜTÇE AÇIĞI</h4>Çözüm: <b>borçlanma</b>, <b>harcamaları kısma</b> veya <b>vergileri artırma</b></div>
+   <div style="background:#15803d"><h4>Gelir > Harcama → BÜTÇE FAZLASI</h4>Gelişmekte olan ülkelerde <b>nadir</b>; genellikle <b>mevcut borçların ödenmesinde</b> kullanılır</div>
+   <div style="background:#334155"><h4>Gelir = Harcama → DENK BÜTÇE</h4>Mali durum istikrarlı, borçlanmaya gerek yok</div></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#4338ca">
+ <h2><span class="num">3</span>Bütçenin Temel İşlevleri ve Hukuki Çerçeve</h2>
+ <div class="row" style="grid-template-columns:1fr 1.2fr">
+  <div>
+   <div class="box"><h3>🎯 Politikaları eyleme dönüştürme</h3>"<b>Neye, ne kadar</b> harcanacak?" → siyasi tercih ve öncelikleri somutlaştırır.</div>
+   <div class="box" style="margin-top:.8mm"><h3>🔍 Hesap verebilirlik</h3>Vergilerin nereye harcandığını gösterir → hükûmet ile halk arasında <b>şeffaf köprü</b>.</div>
+   <div class="box" style="margin-top:.8mm"><h3>🚧 Sınırlama ve kontrol</h3>Bürokratların harcamalarını <b>gelirlerle sınırlar</b>, ödeneklerin <b>aşılmasını engeller</b>.</div>
+  </div>
+  <div>
+   <div class="key">⚖ <b>5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu:</b> merkezi yönetim bütçesinin hazırlanması ve uygulanmasını düzenler.</div>
+   <div class="box" style="margin-top:.8mm"><h3>Bütçe Hakkı</h3>Halkın, kendisinden toplanacak <b>gelirleri</b> ve yapılacak <b>harcamaları</b> belirleme yetkisi → halk adına <b>TBMM</b> kullanır.</div>
+   <div class="fl" style="--c:#4338ca;margin-top:.8mm">
+    <div class="s"><b>TBMM</b><br>Bütçe Kanununu kabul eder</div><div class="arr">→</div>
+    <div class="s"><b>Yürütme</b><br>harcama yapma ve gelir toplama <b>yetkisi</b> alır</div><div class="arr">→</div>
+    <div class="s"><b>Yıl sonu</b><br>TBMM <b>Kesin Hesap Kanunu</b> ile denetler</div></div>
+  </div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">4</span>Bütçeleme Süreci (Bütçe Döngüsü) <span style="font-weight:400;color:var(--mut);font-size:8.91pt">(kesintisiz döngü)</span></h2>
+ <div class="cyc">
+  <div style="--k:#881337"><span class="org">YÜRÜTME</span><h4>1 · Hazırlama</h4>Hükûmet hedefleri belirler; bakanlık ve kurumlar <b>taleplerini sunar</b> → <b>taslak bütçe</b>.</div>
+  <div style="--k:#4338ca"><span class="org">YASAMA</span><h4>2 · Onay</h4>Taslak <b>TBMM</b>'ye sunulur, tartışılır, değiştirilir, <b>yasalaşır</b> → bütçe hakkı kullanılır.</div>
+  <div style="--k:#0f766e"><span class="org">YÜRÜTME</span><h4>3 · Uygulama</h4>Bütçe kanunu doğrultusunda <b>gelirler toplanır</b>, ödenekler <b>harcanır</b>.</div>
+  <div style="--k:#b45309"><span class="org">DENETİM ORGANLARI</span><h4>4 · Denetim</h4>Etkin, şeffaf ve kanuna uygun mu? Bulgular <b>tekrar yasama</b> tarafından gözden geçirilir.</div>
+ </div>
+ <p class="ret">↺ Denetim sonuçları bir sonraki yılın hazırlık aşamasını besler</p>
+</div>
+
+<div class="card" style="--c:#be185d">
+ <h2><span class="num">5</span>Devlet Bütçesi ve Özel Bütçe Karşılaştırması</h2>
+ <table>
+  <tr><th>Özellik</th><th>Devlet Bütçesi (Kamu)</th><th>Özel Bütçe (Kişi/İşletme)</th></tr>
+  <tr><td>Kaynak</td><td><b>Vatandaşların parası</b> (vergiler)</td><td>Kişi/işletmenin <b>kendi parası</b></td></tr>
+  <tr><td>Katılımcı sayısı</td><td><b>Çok sayıda</b> aktör ve çıkar grubu</td><td><b>Az</b> (tek kişi veya yönetim kurulu)</td></tr>
+  <tr><td>Esneklik</td><td><b>Uzun vadeli</b> (genellikle 1 yıl), <b>katı kurallar/kanunlar</b></td><td><b>Kısa vadeli</b> (haftalık/aylık), çabuk revize edilir</td></tr>
+  <tr><td>Amaç</td><td><b>Toplumsal fayda</b>, şeffaflık zorunluluğu</td><td><b>Kâr maksimizasyonu</b></td></tr>
+  <tr><td>Dış etkenler</td><td>Kamuoyu, seçmen baskısı ve siyasete <b>son derece duyarlı</b></td><td>Dış baskılara <b>daha az duyarlı</b></td></tr>
+ </table>
+</div>
+
+<footer>Devlet Bütçesi · Ünite 1 Özet · 1/2</footer>
+</div>
+<!-- ============ SAYFA 2 ============ -->
+<div class="page p2">
+<header>
+ <div><h1>Devlet Bütçesi</h1><p>1. Ünite · Bütçenin Tanımı, Süreci, İşlevleri ve İlkeleri — Sayfa 2/2</p></div>
+ <div class="tag">İşlevler · İlkeler · OECD</div>
+</header>
+
+<div class="card" style="--c:#881337">
+ <h2><span class="num">6</span>Bütçenin Klasik İşlevleri <span style="font-weight:400;color:var(--mut);font-size:7.14pt">(4 işlev)</span></h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr 1.3fr">
+  <div class="box"><h3>⚖ Mali (Denge) İşlev</h3>Gelirler ile harcamalar arasında <b>denge</b> → mali sürdürülebilirlik ve istikrar.<br><b>Bütçe dengesi:</b> gelir = gider → borçlanmaya gerek yok.<br>Borçlanmayla da dengelenebilir; ancak borcun ödenmesi için <b>zamanla mali planlama</b> gerekir.</div>
+  <div class="box"><h3>🏛 Siyasi İşlev</h3>Hükûmetin <b>öncelik, ideoloji ve güç dengelerini</b> yansıtır.<br><b>Kaynak dağıtımı</b> (savunma mı, sosyal hizmet mi? vergi kimden?) siyasi karardır → <b>kazananlar ve kaybedenler</b>.<br>Çıkar gruplarının <b>uzlaşma ve pazarlık</b> alanı.</div>
+  <div class="box"><h3>📜 Hukuki İşlev</h3>Mali süreçlerin <b>anayasa, yasa ve yönetmeliklere</b> uygunluğu.<br><b>Bütçe hakkı:</b> parlamento onayı hükûmete <b>yasal yetki</b> verir → demokrasi ve şeffaflığın temeli.</div>
+  <div class="box"><h3>🔎 Denetim İşlevi</h3>Harcamalar yasal, şeffaf, etkin mi? Kamu fonlarının kişisel çıkar ve verimsiz alanlara gitmesini engeller.
+   <table class="mini" style="margin-top:.6mm"><tr><th>Tür</th><th style="text-align:left">Neye bakar?</th></tr>
+    <tr><td><b>Mali</b></td><td style="text-align:left">Raporlar <b>muhasebe standartlarına</b> uygun mu (kayıtlar)?</td></tr>
+    <tr><td><b>Uygunluk</b></td><td style="text-align:left">Harcamalar <b>tahsisata ve mevzuata</b> uygun mu?</td></tr>
+    <tr><td><b>Performans</b></td><td style="text-align:left">Hedeflere ulaşmada <b>verimli ve etkin</b> mi? (bağımsız)</td></tr></table></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#4338ca">
+ <h2><span class="num">7</span>Bütçenin Çağdaş İşlevleri <span style="font-weight:400;color:var(--mut);font-size:7.14pt">(pazarlık, tahsis, şeffaflık ve performans odaklı)</span></h2>
+ <div class="row" style="grid-template-columns:1.6fr 1fr">
+  <div class="box"><h3>📊 Ekonomik İşlev (Musgrave'in 3 işlevi)</h3>
+   <div class="row" style="grid-template-columns:1fr 1fr 1.25fr">
+    <div class="box"><h3>Tahsis</h3>Kaynakların eğitim, sağlık, ulaşım vb. hizmetlere <b>etkin dağıtımı</b> → toplumsal faydayı maksimize etmek.</div>
+    <div class="box"><h3>Dağıtım</h3>Gelir dağılımı adaletsizliğini gidermek: <b>yüksek gelirden daha çok vergi</b> → dar gelirliye <b>sosyal yardım, ücretsiz eğitim/sağlık</b>.</div>
+    <div class="box"><h3>İstikrar</h3>Kriz, enflasyon, işsizlik dalgalanmalarını kontrol, sürdürülebilir büyüme.
+     <div class="bal" style="margin-top:.5mm;grid-template-columns:1fr"><div style="background:#15803d"><b>Durgunluk → Genişletici:</b> harcama ↑ vergi ↓ → talep canlanır</div><div style="background:#b91c1c"><b>Enflasyon → Daraltıcı:</b> harcama ↓ (bütçe fazlası) → enflasyon kontrolü</div></div></div>
+   </div></div>
+  <div>
+   <div class="box"><h3>🧭 Yönetsel İşlev</h3>Yöneticilere hedefler için <b>kaynak sağlar</b> ve onları <b>sorumlu tutar</b>; <b>tahakkuk bazlı / performansa dayalı</b> bütçelemeye geçişi teşvik eder → verimlilik, maliyet-etkinlik.</div>
+   <div class="box" style="margin-top:.8mm"><h3>🗳 Politik İşlev</h3>Hükûmetin ne yapacağını, önceliklerini ve finansmanını gösteren <b>temel politik belge</b>; pazarlık ve uzlaşmanın sonucu. Sınıflandırma biçimi (<b>fonksiyonel, program bazlı</b>) tercihleri ortaya koyar.</div>
+   <div class="box" style="margin-top:.8mm"><h3>🔍 Hesap Verilebilirlik İşlevi</h3>Karar vericiler yetkilerinden <b>sorumlu</b>; vergi ödeyen paranın nereye harcandığını izler → <b>yolsuzluk ve israfı önlemenin kilit noktası</b>.</div>
+  </div>
+ </div>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">8</span>Klasik Bütçe İlkeleri</h2>
+ <div class="row" style="grid-template-columns:repeat(3,1fr)">
+  <div class="box"><h3>1 · Birlik</h3>Tüm gelir ve giderler <b>tek bütçe belgesinde</b>. Yasama incelemesini kolaylaştırır; büyük harcamaların <b>bütçe dışına çıkarılıp gözden kaçmasını</b> önler.</div>
+  <div class="box"><h3>2 · Genellik</h3>Gelir ve giderler bütçede <b>brüt</b> gösterilir:<br>• <b>Brüt bütçe:</b> hiçbir <b>mahsuplaşma</b> yapılmadan tam kayıt<br>• <b>Adem-i tahsis:</b> belirli gelir belirli gidere <b>ayrılmaz</b>, havuzda toplanır</div>
+  <div class="box"><h3>3 · Yıllık Olma</h3>Hazırlama, onay ve uygulama <b>1 yılla sınırlı</b> → parlamento denetimi güçlü kalır.<br><span class="bad"><b>Karıştırma:</b></span> <b>OVHS</b> 3–5 yıllık hedef koyar, ama bütçe yine <b>yıllık</b>.</div>
+  <div class="box"><h3>4 · Önceden İzin</h3>Tüm gelir ve harcama işlemleri <b>gerçekleşmeden önce</b> yasama organınca onaylanmalı.</div>
+  <div class="box"><h3>5 · Denklik</h3>Gelir tahminleri = ödenekler.<br><b>Klasikler:</b> denk bütçe (borçlanma yok) · <b>Keynesyenler:</b> krizde canlanma için <b>açık verilebilir</b>.</div>
+  <div class="box"><h3>6 · Doğruluk</h3>Tahminler ülkenin ekonomik gerçeklerini <b>doğru, tam ve adil</b> yansıtmalı; rakamlar <b>gizlenmemeli</b>.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">9</span>Sağlam Mali Yönetim ve İyi Yönetişim İlkeleri</h2>
+ <div class="row" style="grid-template-columns:1fr 1.45fr">
+  <div class="box"><h3>Verimlilik ≠ Etkinlik</h3>
+   <table class="mini"><tr><th></th><th style="text-align:left">Verimlilik</th><th style="text-align:left">Etkinlik</th></tr>
+    <tr><td>Odak</td><td style="text-align:left">Girdi ↓ çıktı ↑</td><td style="text-align:left">En az maliyetle en çok <b>sosyal fayda</b></td></tr>
+    <tr><td>Soru</td><td style="text-align:left">İşi <b>doğru</b> yaptık mı?</td><td style="text-align:left">Toplumun <b>ihtiyacını</b> karşıladı mı?</td></tr>
+    <tr><td>🛣 Örnek</td><td style="text-align:left">En az maliyetle en çok yol</td><td style="text-align:left">O yol trafiği gerçekten rahatlattı mı?</td></tr></table></div>
+  <div class="box"><h3>İyi Yönetişim <span class="sub">(yönetenle yönetilen arasındaki karşılıklı etkileşim)</span></h3>
+   <div class="row" style="grid-template-columns:1fr 1fr">
+    <div><b>Şeffaflık:</b> süreç, karar ve mali bilgiler kamuya <b>açık, anlaşılır, zamanında, güvenilir</b>.<br><span class="sub">IMF Mali Şeffaflık Kodu: açıklık, güvenilirlik, sıklık, zamanında sunulma, ilgililik</span><br><b>Hesap verebilirlik:</b> karar vericiler eylemlerinden ve harcamalardan sorumlu.</div>
+    <div><b>Katılımcılık:</b> sivil toplum, parlamenter ve vatandaşın sürece katılımı.<br><b>Dürüstlük:</b> tarafsız, etik, kaynakları kötüye kullanmadan.<br><b>Gözetim:</b> kamu adına kaynakları koruma, kamu çıkarına hizmet.</div>
+   </div></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#4338ca">
+ <h2><span class="num">10</span>OECD Bütçe Yönetimi Temel İlkeleri</h2>
+ <div class="olist">
+  <div>Mali politikalar <b>açık ve öngörülebilir sınırlar</b> içinde</div>
+  <div><b>Üstten aşağı</b> (tavandan tabana) bütçe yönetimi</div>
+  <div>Hükûmetin <b>stratejik öncelikleriyle</b> uyum</div>
+  <div><b>İleriye dönük</b> (orta vadeli) bakış</div>
+  <div><b>Şeffaf, erişilebilir</b> belgeler, gerçekçi mali görünüm</div>
+  <div><b>Kapsayıcı, katılımcı</b> süreçler</div>
+  <div><b>Performans değerlendirmesi</b> sürecin parçası</div>
+  <div><b>Uzun vadeli sürdürülebilirlik</b> ve risk yönetimi</div>
+  <div><b>Bağımsız kalite güvencesi</b> (denetim)</div>
+ </div>
+</div>
+
+<footer>Devlet Bütçesi · Ünite 1 Özet · 2/2</footer>
+</div>
+</body></html>
