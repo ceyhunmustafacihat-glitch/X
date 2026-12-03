@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Stratejik Yönetim Ünite 3</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:8.73pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#4c1d95,#c2410c);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:16.61pt}
+header p{font-size:8.61pt;opacity:.9}
+header .tag{font-size:8.12pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:10.46pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.12pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:8.98pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.12pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.38pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.49pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.38pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.00pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.12pt;line-height:1.2}
+.lvl b{font-size:8.73pt}
+footer{text-align:center;color:var(--mut);font-size:7.38pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.35pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:7.87pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.00pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.12pt;line-height:1.22}
+.f h4{font-size:8.73pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:12.30pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.12pt;line-height:1.22}
+.pl b.L{font-size:13.53pt;color:var(--c);display:block;line-height:1}
+</style></head><body>
+
+<!-- ============ SAYFA 1 ============ -->
+<div class="page" style="font-size:9.5pt">
+<header>
+ <div><h1>Stratejik Yönetim</h1><p>3. Ünite · Dış Çevre Analizi — Sayfa 1/2</p></div>
+ <div class="tag">Örgütsel Çevre · Genel (Makro) Çevre</div>
+</header>
+
+<!-- 1 -->
+<div class="card" style="--c:#4c1d95">
+ <h2><span class="num">1</span>Örgütsel Çevre: İç ve Dış Çevre</h2>
+ <p class="sub" style="margin-bottom:.8mm">Sürdürülebilirlik için yönetilmesi gereken tüm alanlar = <b>örgütsel çevre</b>.</p>
+ <div class="row" style="grid-template-columns:1fr 1fr 1.2fr">
+  <div class="box"><h3>🏢 İç Çevre</h3>Faaliyetler üzerinde <b>doğrudan etkili</b>; yönetimin <b>kontrol edebildiği ve yeniden düzenleyebildiği</b> faktörler. <span class="sub">(Ayrıntısı 4. Ünite)</span></div>
+  <div class="box"><h3>🌐 Dış Çevre</h3>İşletmenin dışında; dolaylı/doğrudan etkileyen ama <b>kontrol edilemeyen</b> unsurlar (ekonomi, politik kriz, teknolojik değişim). Yönetim yalnızca <b>gözlemler ve önlem alır</b>.</div>
+  <div class="box"><h3>🔎 Dış Çevre Analizi</h3>Dış çevre <b>dinamik</b>: basitten karmaşığa, sınırlı rekabetten yoğun rekabete. Analiz, kontrol edilemeyen unsurların etkisini ele alıp <b>stratejik pozisyonu</b> belirler. Gelişmeler (savaş, finansal kriz, salgın, dijital pazarlama, yeni nesil tüketim, alternatif enerji) <b>fırsat veya tehdit</b> yaratır.</div>
+ </div>
+ <div class="key" style="margin-top:1.2mm">⚠ <b>Kritik nokta:</b> Bir işletme için <b>tehdit</b> olan dış çevre faktörü, başka bir işletme için büyük bir <b>fırsat</b> olabilir.</div>
+</div>
+
+<!-- 2 -->
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">2</span>Dış Çevrenin Sınıflandırılması <span style="font-weight:400;color:var(--mut);font-size:8.36pt">(etkileşim düzeyine göre)</span></h2>
+ <div class="nest" style="background:#134e4a">
+  <div class="lab">GENEL (MAKRO) ÇEVRE <small>— daha geniş çaplı değişkenler</small></div>
+  <span class="pill">Demografik</span><span class="pill">Politik / Yasal</span><span class="pill">Sosyo-kültürel</span><span class="pill">Ekolojik</span><span class="pill">Teknolojik</span><span class="pill">Ekonomik</span><span class="pill">Uluslararası</span>
+  <div class="nest" style="background:#0f766e;margin-top:1.4mm">
+   <div class="lab">YAKIN DIŞ ÇEVRE (İŞ / SEKTÖREL / GÖREV ÇEVRESİ) <small>— günlük faaliyette doğrudan temas; <b>kısmen etki/kontrol</b> mümkün</small></div>
+   <span class="pill">Müşteriler</span><span class="pill">Tedarikçiler</span><span class="pill">Rakipler</span><span class="pill">İşgücü piyasası</span><span class="pill">İkame & tamamlayıcı ürün üreticileri</span><span class="pill">Finansal kuruluşlar</span>
+   <div class="nest" style="background:#14b8a6;margin-top:1.4mm;text-align:center">
+    <div class="lab" style="margin:0">İŞLETME · İÇ ÇEVRE <small>— kontrol edilebilir</small></div>
+   </div>
+  </div>
+ </div>
+</div>
+
+<!-- 3 -->
+<div class="card" style="--c:#c2410c">
+ <h2><span class="num">3</span>Genel (Makro) Çevre Unsurları</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div class="box"><h3>👥 Demografik Çevre</h3>Nüfusun yapısı; <b>nicel + nitel</b>: sayı, kadın-erkek oranı, yaş, coğrafi dağılım, artış hızı, gelir, eğitim. Ürünün <b>miktar ve niteliğini</b> etkiler. <span class="sub">Nüfus artışı düşerse → talep daralır → rekabet artar → yeni pazar arayışı.</span>
+   <div class="key" style="margin-top:.8mm"><b>Ortanca yaş:</b> yaşlar sıralandığında ortadaki kişinin yaşı. <b>TÜİK 2050 projeksiyonu: Türkiye 40,2</b> → genç nüfus azalır, yaşlı artar → ürün portföyü ve uzun dönem pazarlama buna göre ayarlanmalı.</div></div>
+  <div class="box"><h3>⚖ Politik ve Yasal Çevre</h3>Faaliyet alanı, uyulacak kurallar; ulusal + uluslararası kanunlar (genel, iş, ticaret hukuku). <b>Temel aktör devlet</b>: düzenler, ekonomiye yön verir, bazen <b>alıcı/üretici</b> olarak pazarda.
+   <div class="row" style="grid-template-columns:1fr 1fr;margin-top:.8mm;gap:1mm">
+    <div style="background:#f0fdf4;border-radius:1.2mm;padding:.8mm 1.2mm"><b style="color:#15803d">Fırsat:</b> teşvikler, AR-GE desteği, ithalat kısıtı, yüksek gümrük vergisi</div>
+    <div style="background:#fef2f2;border-radius:1.2mm;padding:.8mm 1.2mm"><b class="bad">Tehdit:</b> adil rekabet kararları, anti-tröst, asgari ücret, fiyatlama politikaları</div>
+   </div>
+   <p style="margin-top:.6mm"><b>Siyasi istikrar</b> → geleceği görme ve uzun vadeli plan için şart.</p></div>
+  <div class="box"><h3>🎎 Sosyal ve Kültürel Çevre</h3>İnanç, değer, gelenek, dini değerler, tüketim kalıpları, kariyer beklentisi, <b>aile yaşam döngüsü</b> → tüketim alışkanlıklarını belirler.<br><span class="sub">Örn: kadınların işgücüne katılımı → ücret politikası + <b>kreş/bakıcı, hazır yemek, dondurulmuş gıda</b> pazarları.</span></div>
+  <div class="box"><h3>💹 Ekonomik Çevre</h3>Arz/talep, <b>GSYH, faiz, enflasyon, döviz kuru, işsizlik, dış ticaret dengesi, ücretler</b>. Tüm sektörleri, STK'ları, hükümeti etkiler; büyüme/küçülme/yatırım kararlarında göstergeler <b>sürekli analiz</b> edilir.</div>
+  <div class="box"><h3>🌱 Ekolojik Çevre</h3>İnsan, canlılar ve toprak-hava-su ilişkisi. Endüstri devriminden beri kitlesel üretim → küresel ısınma, orman tahribi, biyolojik denge bozulması. <b>Sürdürülebilir kalkınma</b> için sorumluluk; yerel sorunlar <b>küresel krize</b> dönüşebilir.</div>
+  <div class="box"><h3>💻 Teknolojik Çevre</h3>Girdileri ürüne dönüştürmede kullanılan yol, yöntem, bilgi, araç. Yenilikler (uzaktan çalışma, dijital pazarlama) üretim biçimini, talebi, çeşitliliği değiştirir; <b>zaman ve mekândan bağımsız</b> alternatifler. Takip edemeyen <b>pazardan çekilebilir</b>.</div>
+ </div>
+ <div class="box" style="margin-top:1.5mm"><h3>🌍 Uluslararası Çevre</h3>Küreselleşme + iletişim → dünya <b>küresel pazaryeri</b>; sermaye ve üretim sınır tanımaz, <b>ürün menşei</b> değişti <span class="sub">(K. Amerika'da tasarlanan telefon Çin'de üretilip dünyaya satılır; Avrupalı marka Asyalı şirkete satılıp Ortadoğu'da üretilir)</span>. Tüm dış çevre faktörleri <b>uluslararası düzeyde</b> ele alınmalı: dış ticaret açıkları, ülkeler arası işbirlikleri, teşvikler.</div>
+</div>
+
+<footer>Stratejik Yönetim · Ünite 3 Özet · 1/2</footer>
+</div>
+
+<!-- ============ SAYFA 2 ============ -->
+<div class="page">
+<header>
+ <div><h1>Stratejik Yönetim</h1><p>3. Ünite · Dış Çevre Analizi — Sayfa 2/2</p></div>
+ <div class="tag">Yakın Dış Çevre · Analiz Araçları</div>
+</header>
+
+<!-- 4 -->
+<div class="card" style="--c:#1d4ed8">
+ <h2><span class="num">4</span>Yakın Dış Çevre (İş Çevresi) — 6 Aktör</h2>
+ <p style="margin-bottom:1mm">Genel çevrenin altında; performansa <b>daha doğrudan</b> etki. Sektör, rakipler, işbirliği yapılan aktörler. <b>Genel çevreden farkı:</b> yakın ilişkiler sayesinde <b>kısmen kontrol/etki</b> sağlanabilir.</p>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+  <div class="box"><h3>1 · Müşteriler</h3>Mevcut/potansiyel alıcılar: kişi, kurum, perakendeci, toptancı, endüstriyel. Pazarın tamamı yerine <b>hedef müşteri grupları</b>. Yaş, cinsiyet, gelir, medeni durum, sosyal statü, <b>satın alma güdüsü</b>, tüketim alışkanlığı bilinmeli.</div>
+  <div class="box"><h3>2 · Rakipler</h3>Aynı sektörde, aynı hedef kitleye benzer ürün sunanlar; pazar payı için üretim, fiyat, dağıtım, tutundurma. Araç: <b>maliyet önderliği</b> ya da <b>farklılaştırma</b>. <b>Giriş bariyeri</b> (yasal kısıt, yoğun sermaye, teknik bilgi) yoksa → rakip ↑, rekabet şiddetlenir.</div>
+  <div class="box"><h3>3 · Tedarikçiler</h3>Hammadde, yarı mamul, enerji, insan gücü sağlar. Nihai kalite <b>girdi kalitesine</b> bağlı; zamanlama/kalite sorunu işletmeyi tehdit edebilir.<br><b>Pazarlık gücü:</b> alternatif tedarikçi çok → <b>alıcı</b> güçlü; az → <b>tedarikçi</b> güçlü → ortaklık ya da satın alma (<b>geriye doğru dikey bütünleşme</b>).</div>
+  <div class="box"><h3>4 · İkame ve Tamamlayıcı Ürün</h3><b>İkame:</b> birbirinin yerine, aynı amaca hizmet <span class="sub">(gözlük ↔ göz çizdirme ameliyatı)</span>. Eksiksiz yerine geçiyorsa <b>tam ikame</b>; marka/lezzet farkı (iki margarin) tam ikameyi zorlaştırır. Yönelmenin ana nedeni: <b>fiyat farkı</b>.<br><b>Tamamlayıcı:</b> biri diğerini gerektirir; <b>zorunlu</b> (otomobil-lastik) ya da <b>isteğe bağlı</b> (çay-şeker). Tamamlayıcı üreten (dikiz aynası) → satışları <b>ana ürüne bağımlı</b>, kontrolü sınırlı.</div>
+  <div class="box"><h3>5 · Finansal Kurumlar</h3>Faaliyet ve yatırım için <b>fon</b> sağlar.<ul>
+   <li><b>Para yaratan:</b> merkez bankaları, ticaret bankaları (satın alma gücü yaratır; kredinin faiziyle zamanında dönüşü)</li>
+   <li><b>Para yaratmayan:</b> kalkınma/yatırım bankaları, sigorta, faktoring, forfaiting, risk sermayesi, leasing</li></ul>
+   <b>İşlevler:</b> fon maliyetini azaltmak · risk, vade, miktar ayarlamak · finansal danışmanlık</div>
+  <div class="box"><h3>6 · İşgücü Piyasası</h3><b>Nitelikli işgücü = en önemli stratejik kaynak</b>; sermaye/hammadde bulmak, nitelikli insanı bulup tutmaktan çoğu zaman kolay. İşgücü arz-talebinin karşılaştığı, <b>ücretlerin belirlendiği</b> ortam.<br><b>Aktörler:</b> çalışan ve yöneticiler · devlet · istihdam kurumları · <b>sendikalar</b> (haklar, ücret, iş güvencesi için <b>toplu iş sözleşmesi</b>)</div>
+ </div>
+</div>
+
+<!-- 5 -->
+<div class="card" style="--c:#c2410c">
+ <h2><span class="num">5</span>Dış Çevre Analiz Araçları</h2>
+ <p style="margin-bottom:.8mm"><b>① PESTEL Analizi</b> — <b>genel (makro)</b> çevre için</p>
+ <div class="pl">
+  <div><b class="L">P</b><b>Politik:</b> hükümet ve vergi politikası, dış ticaret kısıtları</div>
+  <div><b class="L">E</b><b>Ekonomik:</b> büyüme, döviz kuru, enflasyon, işsizlik</div>
+  <div><b class="L">S</b><b>Sosyal:</b> yaş dağılımı, nüfus artışı, yaşam tarzı, sağlık bilinci</div>
+  <div><b class="L">T</b><b>Teknolojik:</b> farkındalık, AR-GE, otomasyon (fırsat da tehdit de)</div>
+  <div><b class="L">E</b><b>Çevresel:</b> iklim, çevre politikası, ekolojik duyarlılık (<b>marka imajı</b>)</div>
+  <div><b class="L">L</b><b>Yasal:</b> tüketici koruma, fikri mülkiyet, iş kanunu, İSG</div>
+ </div>
+ <div class="flow" style="margin:1mm 0 1.4mm">
+  <div class="st" style="background:#fb923c">Faktörleri belirle</div><div class="st" style="background:#f97316">Etkileri analiz et</div><div class="st" style="background:#ea580c">Fırsat / tehdit sınıfla</div><div class="st" style="background:#c2410c">Önceliklendir</div><div class="st" style="background:#9a3412">Eylem planı<small>düzeltici / önleyici</small></div>
+ </div>
+ <div class="row" style="grid-template-columns:1.15fr 1fr">
+  <div>
+   <p style="margin-bottom:.8mm"><b>② Beş Güç Analizi (Porter, 2008)</b> — <b>yakın (sektörel)</b> çevre; sektör yapısı ve <b>kârlılık potansiyeli</b></p>
+   <div class="five">
+    <div></div>
+    <div class="f"><h4>🚪 Yeni Girenler</h4>Fiyat rekabeti → kârlılık ↓. Yasal/yapısal <b>giriş engeli</b> (yüksek sermaye) mevcutları korur.</div>
+    <div></div>
+    <div class="f"><h4>🏭 Tedarikçi Gücü</h4>Sayı az, girdi kritik, <b>değiştirme maliyeti yüksek</b> → kârı kendine çeker.</div>
+    <div class="f mid"><h4>⚔ Mevcut Rekabet</h4>Çok rakip, <b>yavaş büyüme</b>, yüksek <b>çıkış engeli</b> (sabit maliyet) → rekabet şiddetlenir.</div>
+    <div class="f"><h4>🛒 Alıcı Gücü</h4>Çok miktarda alım, <b>standart ürün</b>, değiştirme maliyeti düşük → fiyatı aşağı çeker.</div>
+    <div></div>
+    <div class="f"><h4>🔁 İkame Ürünler</h4>Benzer ihtiyacı karşılar (tereyağı ↔ margarin); fiyat avantajı/varlığı → kârlılık ↓.</div>
+    <div></div>
+   </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:1.2mm">
+   <div class="box"><h3>③ Esas Rakip Analizi</h3>Beş Güç yetersiz kaldığında; en büyük rakibin <b>davranış profili</b>. İncelenen: gelecek <b>amaçları</b> · sektör <b>varsayımları</b> · rekabet <b>stratejileri</b> · <b>varlık ve yetenekleri</b> → karşı strateji.</div>
+   <div class="box"><h3>④ Stratejik Grup Analizi</h3>Benzer iş modeli, strateji, kalite, hedef kitleye sahip işletmeleri gruplar (fiyat, çeşit, teknoloji, pazar harcaması).
+    <div style="display:flex;gap:.8mm;margin:.6mm 0">
+     <div style="flex:1;background:#fff7ed;border-radius:1mm;padding:.6mm 1mm"><b>Rolls Royce, Bentley</b><br><span class="sub">lüks, az çeşit</span></div>
+     <div style="flex:1;background:#fff7ed;border-radius:1mm;padding:.6mm 1mm"><b>Audi, BMW, Mercedes</b><br><span class="sub">farklı fiyat/çeşit</span></div>
+     <div style="flex:1;background:#fff7ed;border-radius:1mm;padding:.6mm 1mm"><b>VW, Toyota, Renault</b><br><span class="sub">orta sınıf, çok çeşit, düşük fiyat</span></div>
+    </div>Yararı: rakip ve fırsatları keşfetmek, <b>doğrudan rakibi</b> belirlemek, stratejik soruna odaklanmak.</div>
+  </div>
+ </div>
+ <p style="margin:1.2mm 0 .8mm"><b>⑤ Tahmin Araçları</b> — gelecekteki gelişme ve eğilimleri kestirir → <b>proaktif</b> davranış</p>
+ <div class="row" style="grid-template-columns:repeat(4,1fr)">
+  <div class="box"><h3>Çevresel Tarama</h3>Mevcut ve gelecek için <b>genel kestirim</b>; ani sürprizlere karşı sürekli <b>teyakkuz</b>.</div>
+  <div class="box"><h3>Çevresel İzleme</h3>Taramadan <b>dar</b>; belirli bir yaş grubunun eğilimi gibi <b>spesifik</b> serileri izler.</div>
+  <div class="box"><h3>Rekabetçi İstihbarat</h3>Rakipleri her yönüyle tanımak için bilgi toplama. Kural: <b>etik dışı yöntem asla</b>.</div>
+  <div class="box"><h3>Nicel & Nitel Araçlar</h3>Pazar payı vb. tahmin; nicel: <b>zaman serisi</b>, <b>ekonometrik regresyon</b>.</div>
+ </div>
+</div>
+
+<footer>Stratejik Yönetim · Ünite 3 Özet · 2/2</footer>
+</div>
+</body></html>
