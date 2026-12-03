@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Türk Vergi Sistemi Ünite 2</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:9.66pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#064e3b,#1e3a8a);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:18.36pt}
+header p{font-size:9.52pt;opacity:.9}
+header .tag{font-size:8.98pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:11.56pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.98pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:9.93pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.98pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:8.16pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:9.38pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:8.16pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.84pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.98pt;line-height:1.2}
+.lvl b{font-size:9.66pt}
+footer{text-align:center;color:var(--mut);font-size:8.16pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:10.34pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:8.70pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.84pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.98pt;line-height:1.22}
+.f h4{font-size:9.66pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:13.60pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.98pt;line-height:1.22}
+.pl b.L{font-size:14.96pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:9.25pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.98pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:10.06pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:8.98pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+.book{display:grid;grid-template-columns:1fr 1fr;border:1.4px solid #334155;border-radius:1.4mm;overflow:hidden;background:#fff;text-align:center}
+.book div{padding:.8mm 1mm}.book div+div{border-left:1.4px solid #334155}
+.book b{display:block;color:#fff;margin:-.8mm -1mm .6mm;padding:.6mm}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin-top:.8mm}
+.q div{background:#fff;border:1px solid #e3e6ee;border-top:1mm solid var(--c);border-radius:1.2mm;padding:.6mm 1mm;text-align:center;line-height:1.2}
+.q div.off{border-top-color:#94a3b8;color:var(--mut)}
+.xchips{display:flex;flex-wrap:wrap;gap:.8mm}
+.xchips span{background:#fef2f2;border:1px solid #fca5a5;color:#b91c1c;border-radius:8px;padding:.2mm 1.8mm;font-weight:600}
+.flowh{display:flex;align-items:center;gap:1.2mm}
+.flowh>div{flex:1}
+.tree{display:grid;grid-template-columns:1fr 1.5fr;gap:1.6mm}
+.node{border-radius:1.4mm;padding:1mm 1.6mm;color:#fff}
+.node h4{font-size:10.34pt;margin-bottom:.4mm}
+.sub2{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:1mm}
+.sub2 div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:1.2mm;padding:.6mm 1.2mm}
+.big{font-size:13.60pt;font-weight:800}
+td.c,th.c{text-align:center}
+
+.p1{font-size:9.94pt}
+.p1 .card h2{font-size:11.90pt}
+.p1 .num{font-size:9.24pt}
+.p1 .box h3{font-size:10.22pt}
+.p1 .st{font-size:9.24pt}
+.p1 .st small{font-size:8.40pt}
+.p1 table{font-size:9.66pt}
+.p1 .g9 b.n{font-size:8.40pt}
+.p1 .chip{font-size:9.10pt}
+.p1 .lvl{font-size:9.24pt}
+.p1 .lvl b{font-size:9.94pt}
+.p1 .nest .lab{font-size:10.64pt}
+.p1 .nest .lab small{font-size:8.96pt}
+.p1 .pill{font-size:9.10pt}
+.p1 .f{font-size:9.24pt}
+.p1 .f h4{font-size:9.94pt}
+.p1 .arr{font-size:14.00pt}
+.p1 .pl div{font-size:9.24pt}
+.p1 .pl b.L{font-size:15.40pt}
+.p1 .lane>b{font-size:9.52pt}
+.p1 .evs div{font-size:9.24pt}
+.p1 .tax h4{font-size:10.36pt}
+.p1 .mini{font-size:9.24pt}
+.p1 .node h4{font-size:10.64pt}
+.p1 .big{font-size:14.00pt}
+</style></head><body>
+
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Türk Vergi Sistemi</h1><p>2. Ünite · Ticari Kazanç (devam) ve Zirai Kazanç — Sayfa 1/2</p></div>
+ <div class="tag">İşletme Hesabı · Basit Usul · Muaflık · İstisnalar</div>
+</header>
+
+<!-- 1 -->
+<div class="card" style="--c:#1e3a8a">
+ <h2><span class="num">1</span>İşletme Hesabı Esası (II. Sınıf Tüccar) ve Geçici Vergi</h2>
+ <div class="row" style="grid-template-columns:1fr 1.55fr">
+  <div>
+   <p style="margin-bottom:.8mm"><b>Defter-beyan sistemi</b> kullanımı <b>zorunlu</b>.</p>
+   <div class="book"><div><b style="background:#b91c1c">SOL ← Gider</b>Alışlar, giderler</div><div><b style="background:#15803d">Hasılat → SAĞ</b>Satışlar (gelir)</div></div>
+   <p style="text-align:center;margin-top:.4mm" class="sub">İşletme defteri</p>
+   <div class="key" style="margin-top:.8mm">Sadece <b>normal amortisman</b> ayrılabilir; <b>azalan bakiyeler kullanılamaz</b> (o yalnızca bilanço esasında).</div>
+  </div>
+  <div class="box"><h3>⏱ Geçici Vergi</h3>
+   <b>Kim?</b> Bilanço ve işletme hesabı esasına göre defter tutan ticari kazanç sahipleri (<b>I. ve II. sınıf tüccar</b>).<br>
+   <b>Nasıl?</b> Cari yılın <b>üçer aylık</b> dönem kazançları üzerinden <span class="big" style="color:var(--c)">%15</span><br>
+   <b>Ne zaman?</b> Beyan ve ödeme: dönemi izleyen <b>2. ayın 17'si</b> akşamına kadar.
+   <div class="q" style="--c:#1e3a8a">
+    <div><b>Oca–Mar</b><br>→ 17 Mayıs</div><div><b>Nis–Haz</b><br>→ 17 Ağustos</div><div><b>Tem–Eyl</b><br>→ 17 Kasım</div><div class="off"><b>Eki–Ara</b><br>ayrı beyan yok*</div>
+   </div>
+   <p class="sub" style="margin-top:.5mm">*Son çeyrek yıllık beyannamede (Mart) birlikte vergilenir.</p>
+  </div>
+ </div>
+</div>
+
+<!-- 2 -->
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">2</span>Basit Usulde Vergilendirme <span style="font-weight:400;color:var(--mut);font-size:9.52pt">(küçük ticaret ve sanat erbabı)</span></h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div>
+   <p style="margin-bottom:.6mm"><b>Basit usul mükellefi…</b></p>
+   <div class="xchips"><span>✘ Defter tutmaz</span><span>✘ Stopaj (tevkifat) yapmaz</span><span>✘ KDV ödemez</span><span>✘ Geçici vergi mükellefi değil</span></div>
+   <div class="box" style="margin-top:1mm"><h3>Şartlar</h3><ol>
+    <li>İşi <b>bizzat yapmak</b> veya <b>sevk ve idare</b> etmek</li>
+    <li>Yıllık <b>kira bedeli</b> kanuni sınırı aşmamalı <span class="sub">(2024)</span>: <b>Büyükşehir 55.000 TL</b> · <b>Diğer yerler 34.000 TL</b></li>
+    <li>Yıllık <b>alım-satım / hasılat hadlerinin</b> altında kalmak</li></ol></div>
+   <div class="box" style="margin-top:1mm"><h3>🗓 Beyan ve Ödeme</h3><b>Beyan:</b> Geliri <b>sadece basit usul</b> → izleyen yılın <b>Şubat</b>; başka geliri de varsa → <b>Mart</b>.<br><b>Ödeme:</b> <b>Şubat</b> ve <b>Haziran</b> → 2 eşit taksit.</div>
+  </div>
+  <div>
+   <div class="box no"><h3>⚠ Şartları taşısa bile YARARLANAMAZ <span class="sub">(kritik soru tipi)</span></h3><ul>
+    <li><b>Sarraflar</b>, <b>ikrazatçılar</b> (borç para verenler)</li>
+    <li><b>Müteahhitler</b></li>
+    <li><b>Gayrimenkul</b> ve <b>gemi</b> alım-satımı yapanlar</li>
+    <li><b>Sigorta prodüktörleri</b></li>
+    <li><b>Şehirlerarası yolcu</b> taşıyanlar</li>
+    <li><b>Büyükşehir</b> sınırlarında bazı kesimler: <b>tamirciler, lokantalar, imalatçılar</b> vb.</li></ul></div>
+  </div>
+ </div>
+</div>
+
+<!-- 3 & 4 -->
+<div class="row" style="grid-template-columns:1fr 1.5fr;gap:2mm;margin-bottom:2mm">
+<div class="card" style="--c:#b45309;margin:0">
+ <h2><span class="num">3</span>Yıllara Yaygın İnşaat ve Onarma</h2>
+ <div class="key">Kâr/zarar, işin <b>kesin olarak bittiği yıl</b> tespit edilir.</div>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-top:1mm">
+  <div class="box no"><h3>✘ Geçici vergi</h3>İş devam ederken <b>ödenmez</b>.</div>
+  <div class="box ok"><h3>✔ Stopaj</h3><b>Hakediş</b> bedelleri üzerinden <span class="big">%5</span> kesinti.</div>
+ </div>
+</div>
+<div class="card" style="--c:#be185d;margin:0">
+ <h2><span class="num">4</span>Esnaf Muaflığı ve Gider Pusulası</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div class="box"><h3>Muaf esnaf kimler?</h3><ul>
+   <li><b>Motorlu güç kullanmadan evde</b> üretilen el işlerini satanlar</li>
+   <li><b>Seyyar satıcılar</b>, <b>hurda toplayanlar</b></li>
+   <li><b>Geleneksel meslekler</b>: çinicilik, oymacılık, yorgancılık vb.</li>
+   <li>Evinin çatısında <b>10 kW'a kadar güneş enerjisi</b> üretenler</li></ul></div>
+  <div>
+   <p style="margin-bottom:.6mm">Muaf esnaf <b>fatura vb. belge düzenlemek ve saklamak zorunda değildir.</b></p>
+   <div class="flowh"><div class="box" style="text-align:center"><b>Tüccar</b><br>mal/hizmet alır</div><div class="arr">→</div><div class="box" style="text-align:center"><b>Muaf esnaf</b></div></div>
+   <div class="formula" style="margin-top:.8mm">Tüccar, fatura yerine geçen <b>GİDER PUSULASI</b> düzenler ve <b>esnafa imzalatır</b>.</div>
+  </div>
+ </div>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="card" style="--c:#7c3aed">
+ <h2><span class="num">5</span>Önemli Kazanç İstisnaları ve Vergi İndirimi</h2>
+ <div class="row" style="grid-template-columns:1.3fr 1fr 1fr">
+  <div class="box"><h3>🚀 Genç Girişimci İstisnası</h3><ul>
+   <li><b>İlk defa</b> mükellef olan</li><li><b>29 yaşını doldurmamış</b></li><li><b>Tam mükellef gerçek kişi</b></li><li>İşe başlamayı <b>kanuni süresinde bildirmiş</b></li></ul>
+   → <b>3 yıl</b> boyunca kazancın belli tutarı istisna: <b>2024 → 230.000 TL</b></div>
+  <div class="box"><h3>🎓 Eğitim İstisnası</h3>Özel <b>kreş, gündüz bakımevi ve okulların</b> işletilmesinden elde edilen kazançlar, faaliyete geçilen dönemden itibaren <b>5 yıl</b> istisna.</div>
+  <div class="box"><h3>⭐ Vergi İndirimi (%5)</h3>Vergilerini <b>zamanında ve eksiksiz</b> ödeyen <b>uyumlu mükelleflere</b>: yıllık beyannamede hesaplanan verginin <b>%5'i</b> ödenecek vergiden indirilir <span class="sub">(2024 için en fazla 6.900.000 TL)</span>.</div>
+ </div>
+</div>
+
+<footer>Türk Vergi Sistemi · Ünite 2 Özet · 1/2</footer>
+</div>
+
+<!-- ============ SAYFA 2 ============ -->
+<div class="page">
+<header>
+ <div><h1>Türk Vergi Sistemi</h1><p>2. Ünite · Ticari Kazanç (devam) ve Zirai Kazanç — Sayfa 2/2</p></div>
+ <div class="tag">Zirai Kazanç · Usuller · Stopaj · Beyan Takvimi</div>
+</header>
+
+<!-- 6 -->
+<div class="card" style="--c:#15803d">
+ <h2><span class="num">6</span>Zirai Faaliyet ve Zirai Kazanç</h2>
+ <div class="row" style="grid-template-columns:1.25fr 1fr">
+  <div>
+   <p><b>Zirai faaliyet:</b> arazide, deniz, göl ve nehirlerde <b>ekim, dikim, bakım, üretme, yetiştirme, ıslah</b> yollarıyla veya <b>doğrudan tabiattan</b> yararlanarak bitki, orman, hayvan, balık mahsullerinin üretilmesi, avlanması, bakımı, taşınması ve satılması.</p>
+   <div class="chips" style="margin:.8mm 0"><span class="chip">🌱 Pamuk üreticiliği</span><span class="chip">🐄 Besicilik</span><span class="chip">🐟 Balıkçılık</span></div>
+   <p><b>Zirai kazanç:</b> bu faaliyetlerden elde edilen kazanç → <b>tahakkuk esasına</b> tabidir.</p>
+  </div>
+  <div class="box"><h3>Ayrım Çizgisi: Zirai mi, Ticari mi?</h3>
+   <div class="row" style="grid-template-columns:1fr 1fr">
+    <div class="box ok"><h3>Zirai kalır ✔</h3>Çiftçinin <b>pazaryerinde</b> veya <b>internetten</b> satışı</div>
+    <div class="box no"><h3>Ticariye döner ✘</h3>Mahsulün <b>fabrika (sınai müessese) büyüklüğünde</b> tesiste işlenmesi ya da <b>dükkân/mağaza</b> açılarak satılması</div>
+   </div></div>
+ </div>
+</div>
+
+<!-- 7 -->
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">7</span>Zirai Kazancın Vergilendirme Usulleri</h2>
+ <div class="tree">
+  <div class="node" style="background:#0f766e"><h4>① Tevkifat (Stopaj) Usulü — temel yöntem</h4>
+   <b>Kimler?</b> İşletme büyüklüğü ölçülerini <b>aşmayan</b> ve şartı taşıyan motorlu araca sahip <b>olmayan</b> çiftçiler.
+   <div class="sub2" style="grid-template-columns:1fr"><div>✘ Defter tutmaz · ✘ Beyanname vermez<br>Ürünü alan (<b>tüccar, borsa</b>) satış bedelinden kesinti yapar → bu vergi <b>nihai vergidir</b>.</div></div></div>
+  <div class="node" style="background:#1e3a8a"><h4>② Gerçek Usul</h4>
+   <b>Zorunlu:</b> işletme büyüklüğü ölçülerini aşanlar <span style="opacity:.9">(ör. <b>tahılda 900 dönüm</b>, <b>pamukta 400 dönüm</b>)</span> veya <b>biçerdöver</b> ya da <b>10 yaşına kadar 2'den fazla traktör</b> sahibi olanlar.<br><b>İsteğe bağlı:</b> dileyen çiftçiler de seçebilir.
+   <div class="sub2"><div><b>Zirai işletme hesabı esası</b><br>II. sınıf tüccar gibi, tasdiki zorunlu <b>işletme defteri</b></div><div><b>Bilanço esası</b><br>I. sınıf tüccar gibi <b>yevmiye, defterikebir, envanter</b></div></div></div>
+ </div>
+</div>
+
+<!-- 8 -->
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">8</span>Gerçek Usulde Hasılat ve Giderler</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+  <div class="box"><h3>💰 Hasılat sayılanlar</h3><ul>
+   <li>Zirai mahsullerin <b>satış bedelleri</b></li><li>Başka çiftçilerin işinde kullanılan <b>makine bedelleri</b></li><li><b>Sigorta tazminatları</b></li><li>Mahsulün <b>aile ihtiyacı</b> için kullanılmasında <b>emsal bedeli</b></li></ul></div>
+  <div class="box ok"><h3>✔ İndirilebilir — GVK m. 56/57</h3><ul>
+   <li><b>Tohum, gübre, ilaç</b>, hayvan <b>yemleri</b></li><li><b>İşçi ücretleri</b></li><li><b>Araç kira</b> giderleri</li><li><b>Amortismanlar</b></li><li>İşle ilgili <b>seyahat</b> giderleri</li></ul></div>
+  <div class="box no"><h3>✘ İndirilemez — GVK m. 58</h3><ul>
+   <li>Teşebbüs sahibi ve ailesinin <b>çektiği paralar</b></li><li>Kendisine ve ailesine ödenen <b>aylıklar</b></li><li>Konulan <b>sermayenin faizi</b></li><li><b>Para ve vergi cezaları</b></li></ul>
+   <p style="margin-top:.4mm"><b>= Ticari kazançtaki KKEG ile aynı</b></p></div>
+ </div>
+</div>
+
+<!-- 9 -->
+<div class="card" style="--c:#7c3aed">
+ <h2><span class="num">9</span>Zirai Kazançta Stopaj Oranları ve İstisnalar</h2>
+ <div class="row" style="grid-template-columns:1.2fr 1fr">
+  <table>
+   <tr><th>Ürün</th><th class="c">Borsada tescil ✔</th><th class="c">Tescil yok ✘</th></tr>
+   <tr><td>🐄 Hayvan ve hayvan mahsulleri</td><td class="c"><span class="big">%1</span></td><td class="c"><span class="big">%2</span></td></tr>
+   <tr><td>🌾 Diğer zirai mahsuller</td><td class="c"><span class="big">%2</span></td><td class="c"><span class="big">%4</span></td></tr>
+  </table>
+  <div>
+   <div class="box"><h3>🚜 Arızi Nakliye İstisnası</h3>Çiftçinin aracını <b>sürekli nakliyecilik yapmadan</b>, <b>ara sıra</b> yük/insan taşımasında kullanması → vergiden <b>muaf</b>.</div>
+   <div class="box" style="margin-top:1mm"><h3>🚀 Genç Girişimci</h3>Zirai faaliyette de aynı şart ve sınırlar: <b>29 yaş altı, ilk defa</b>, 3 yıl, <b>2024 → 230.000 TL</b>.</div>
+  </div>
+ </div>
+</div>
+
+<!-- 10 -->
+<div class="card" style="--c:#065f46">
+ <h2><span class="num">10</span>Karşılaştırmalı Beyan ve Ödeme Takvimi</h2>
+ <table>
+  <tr><th>Kim?</th><th>Beyan</th><th>Ödeme</th></tr>
+  <tr><td>Gerçek usul ticari kazanç</td><td>İzleyen yılın <b>Mart</b></td><td><b>Mart + Temmuz</b> (2 eşit taksit)</td></tr>
+  <tr><td>Basit usul</td><td>Yalnız basit usul → <b>Şubat</b>; diğer gelir de varsa → <b>Mart</b></td><td><b>Şubat + Haziran</b> (2 eşit taksit)</td></tr>
+  <tr><td>Gerçek usul zirai kazanç</td><td>İzleyen yılın <b>Mart</b></td><td><b>Mart + Temmuz</b>; geliri ağırlıklı zirai olanlara bazı durumlarda <b>Kasım + Aralık</b></td></tr>
+  <tr><td>Geçici vergi (I. ve II. sınıf)</td><td colspan="2">3 aylık dönemi izleyen <b>2. ayın 17'si</b> · oran <b>%15</b></td></tr>
+  <tr><td>Stopaj usulü çiftçi</td><td colspan="2">Beyanname yok; alıcının yaptığı kesinti <b>nihai vergi</b></td></tr>
+ </table>
+</div>
+
+<footer>Türk Vergi Sistemi · Ünite 2 Özet · 2/2</footer>
+</div>
+</body></html>
