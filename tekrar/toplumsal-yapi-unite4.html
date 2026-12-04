@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Toplumsal Yapı Ünite 4</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:9.23pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#0e7490,#7e22ce);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:17.55pt}
+header p{font-size:9.10pt;opacity:.9}
+header .tag{font-size:8.58pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:11.05pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.58pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:9.49pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.58pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.80pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.97pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.80pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.45pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.58pt;line-height:1.2}
+.lvl b{font-size:9.23pt}
+footer{text-align:center;color:var(--mut);font-size:7.80pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.88pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:8.32pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.45pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.58pt;line-height:1.22}
+.f h4{font-size:9.23pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:13.00pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.58pt;line-height:1.22}
+.pl b.L{font-size:14.30pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:9.62pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:8.58pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+.book{display:grid;grid-template-columns:1fr 1fr;border:1.4px solid #334155;border-radius:1.4mm;overflow:hidden;background:#fff;text-align:center}
+.book div{padding:.8mm 1mm}.book div+div{border-left:1.4px solid #334155}
+.book b{display:block;color:#fff;margin:-.8mm -1mm .6mm;padding:.6mm}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin-top:.8mm}
+.q div{background:#fff;border:1px solid #e3e6ee;border-top:1mm solid var(--c);border-radius:1.2mm;padding:.6mm 1mm;text-align:center;line-height:1.2}
+.q div.off{border-top-color:#94a3b8;color:var(--mut)}
+.xchips{display:flex;flex-wrap:wrap;gap:.8mm}
+.xchips span{background:#fef2f2;border:1px solid #fca5a5;color:#b91c1c;border-radius:8px;padding:.2mm 1.8mm;font-weight:600}
+.flowh{display:flex;align-items:center;gap:1.2mm}
+.flowh>div{flex:1}
+.tree{display:grid;grid-template-columns:1fr 1.5fr;gap:1.6mm}
+.node{border-radius:1.4mm;padding:1mm 1.6mm;color:#fff}
+.node h4{font-size:9.88pt;margin-bottom:.4mm}
+.sub2{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:1mm}
+.sub2 div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:1.2mm;padding:.6mm 1.2mm}
+.big{font-size:13.00pt;font-weight:800}
+td.c,th.c{text-align:center}
+.conv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1mm}
+.conv div{border-radius:1.4mm;padding:.8mm 1.4mm;border:1px solid #e3e6ee;background:#fff;border-left:1.2mm solid var(--k)}
+.conv div b.t{color:var(--k);display:block}
+.viol{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin:.6mm 0}
+.viol div{background:#fff;border:1px dashed var(--c);border-radius:1.2mm;padding:.5mm 1mm;text-align:center}
+.bt{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2mm}
+.bt div{background:#fff;border:1px solid #e3e6ee;border-top:1.4mm solid var(--k);border-radius:1.4mm;padding:.9mm 1.3mm}
+.bt h4{color:var(--k);font-size:9.88pt;margin-bottom:.3mm}
+.fl{display:flex;align-items:stretch;gap:1mm}
+.fl>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.fl>.arr{flex:none}
+.bal{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm}
+.bal>div{border-radius:1.4mm;padding:.9mm 1.4mm;color:#fff}
+.bal h4{font-size:9.88pt;margin-bottom:.3mm}
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:3.6mm;position:relative}
+.cyc>div{background:#fff;border:1.2px solid var(--k);border-radius:1.6mm;padding:.8mm 1.2mm;position:relative}
+.cyc>div h4{color:var(--k);font-size:9.62pt}
+.cyc>div .org{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.4mm;font-size:7.80pt;font-weight:700;margin-bottom:.4mm}
+.cyc>div:not(:last-child)::after{content:"→";position:absolute;right:-3.1mm;top:40%;font-weight:800;color:#334155}
+.ret{text-align:center;color:var(--mut);margin-top:.4mm}
+.olist{counter-reset:o;display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8mm}
+.olist div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm .6mm 5.5mm;position:relative;line-height:1.22}
+.olist div::before{counter-increment:o;content:counter(o);position:absolute;left:1mm;top:.6mm;background:var(--c);color:#fff;border-radius:50%;width:3.4mm;height:3.4mm;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:7.80pt}
+.lane{grid-template-columns:24mm 1fr}
+.evs div{flex:1 1 0}
+.ety{display:flex;align-items:stretch;gap:1mm}
+.ety>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center}
+.ety>div.s b.w{display:block;font-size:11.70pt;color:var(--c)}
+.pm{font-size:8.58pt;margin-top:.4mm}
+.pm .p{color:#15803d;font-weight:700}.pm .m{color:#b91c1c;font-weight:700}
+.stg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm;margin-top:.8mm}
+.stg div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm;text-align:center}
+.stg div b.k{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.6mm;margin-top:.3mm}
+.gini{display:flex;height:3.2mm;border-radius:1.6mm;overflow:hidden;margin:.6mm 0 .2mm;background:linear-gradient(90deg,#15803d,#eab308,#b91c1c)}
+.gl{display:flex;justify-content:space-between;font-size:8.06pt;color:var(--mut)}
+.hd{color:#fff;border-radius:1.4mm;padding:.7mm 1.6mm;font-weight:800;font-size:10.14pt;margin-bottom:1mm}
+.ag{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.ag div{background:#fff;border:1px solid #e3e6ee;border-top:1.3mm solid var(--k);border-radius:1.2mm;padding:.6mm 1.1mm;line-height:1.2}
+.ag h4{color:var(--k);font-size:9.62pt}
+.tl{display:flex;justify-content:space-between;font-size:8.32pt;color:var(--mut);margin:.3mm 0 .6mm}
+.tl span.bar{flex:1;height:.8mm;background:linear-gradient(90deg,#0e7490,#7e22ce);margin:auto 2mm;border-radius:1mm}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:1.4mm}
+.side{border-radius:1.6mm;border:1.2px solid var(--k);background:#fff;overflow:hidden}
+.side>h4{background:var(--k);color:#fff;padding:.8mm 1.6mm;font-size:10.14pt}
+.side>div{padding:.9mm 1.6mm}
+.updown{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:.6mm}
+.updown div{border-radius:1.2mm;padding:.6mm 1.2mm;color:#fff}
+.lane{display:grid;grid-template-columns:24mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1 1 0}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.barw{display:grid;grid-template-columns:12mm 1fr;gap:1mm;align-items:center;margin:.4mm 0}
+.barw .tr{background:#e5e7eb;border-radius:1mm;height:3.6mm;overflow:hidden}
+.barw .tr div{height:100%;background:var(--c);color:#fff;font-weight:800;font-size:8.32pt;display:flex;align-items:center;justify-content:flex-end;padding-right:1mm}
+.stat{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.stat div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.8mm 1mm;text-align:center;line-height:1.15}
+.stat b.v{display:block;font-size:13.00pt;color:var(--c)}
+.vr{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm}
+.yr{display:inline-block;background:var(--k,var(--c));color:#fff;border-radius:5px;padding:0 1.3mm;font-weight:800;font-size:8.32pt;margin-right:.6mm}
+.mil td:first-child{white-space:normal}
+.g7{display:grid;grid-template-columns:repeat(7,1fr);gap:1mm}
+.g7 div{background:#fff;border:1px solid #e3e6ee;border-top:1.3mm solid var(--c);border-radius:1.2mm;padding:.6mm 1.1mm;line-height:1.2;font-size:8.58pt}
+.g7 b.n{display:block;color:var(--c);font-size:11.70pt}
+.dec{display:grid;grid-template-columns:repeat(5,1fr);gap:1mm}
+.dec div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.1mm;line-height:1.2;text-align:center}
+.dec div b.i{display:block;font-size:13.00pt}
+
+.p1{font-size:8.20pt}
+.p1 .card h2{font-size:9.82pt}
+.p1 .num{font-size:7.62pt}
+.p1 .box h3{font-size:8.43pt}
+.p1 .st{font-size:7.62pt}
+.p1 .st small{font-size:6.93pt}
+.p1 table{font-size:7.97pt}
+.p1 .g9 b.n{font-size:6.93pt}
+.p1 .chip{font-size:7.51pt}
+.p1 .lvl{font-size:7.62pt}
+.p1 .lvl b{font-size:8.20pt}
+.p1 .nest .lab{font-size:8.78pt}
+.p1 .nest .lab small{font-size:7.39pt}
+.p1 .pill{font-size:7.51pt}
+.p1 .f{font-size:7.62pt}
+.p1 .f h4{font-size:8.20pt}
+.p1 .arr{font-size:11.55pt}
+.p1 .pl div{font-size:7.62pt}
+.p1 .pl b.L{font-size:12.71pt}
+.p1 .lane>b{font-size:7.85pt}
+.p1 .evs div{font-size:7.62pt}
+.p1 .tax h4{font-size:8.55pt}
+.p1 .mini{font-size:7.62pt}
+.p1 .node h4{font-size:8.78pt}
+.p1 .big{font-size:11.55pt}
+.p1 .bt h4{font-size:8.78pt}
+.p1 .bal h4{font-size:8.78pt}
+.p1 .cyc>div h4{font-size:8.55pt}
+.p1 .cyc>div .org{font-size:6.93pt}
+.p1 .olist div::before{font-size:6.93pt}
+.p1 .ety>div.s b.w{font-size:10.39pt}
+.p1 .pm{font-size:7.62pt}
+.p1 .gl{font-size:7.16pt}
+.p1 .hd{font-size:9.01pt}
+.p1 .ag h4{font-size:8.55pt}
+.p1 .tl{font-size:7.39pt}
+.p1 .side>h4{font-size:9.01pt}
+.p1 .lane>b{font-size:7.85pt}
+.p1 .evs div{font-size:7.62pt}
+.p1 .barw .tr div{font-size:7.39pt}
+.p1 .stat b.v{font-size:11.55pt}
+.p1 .yr{font-size:7.39pt}
+.p1 .g7 div{font-size:7.62pt}
+.p1 .g7 b.n{font-size:10.39pt}
+.p1 .dec div b.i{font-size:11.55pt}
+.p2{font-size:8.80pt}
+.p2 .card h2{font-size:10.54pt}
+.p2 .num{font-size:8.18pt}
+.p2 .box h3{font-size:9.05pt}
+.p2 .st{font-size:8.18pt}
+.p2 .st small{font-size:7.44pt}
+.p2 table{font-size:8.56pt}
+.p2 .g9 b.n{font-size:7.44pt}
+.p2 .chip{font-size:8.06pt}
+.p2 .lvl{font-size:8.18pt}
+.p2 .lvl b{font-size:8.80pt}
+.p2 .nest .lab{font-size:9.42pt}
+.p2 .nest .lab small{font-size:7.94pt}
+.p2 .pill{font-size:8.06pt}
+.p2 .f{font-size:8.18pt}
+.p2 .f h4{font-size:8.80pt}
+.p2 .arr{font-size:12.40pt}
+.p2 .pl div{font-size:8.18pt}
+.p2 .pl b.L{font-size:13.64pt}
+.p2 .lane>b{font-size:8.43pt}
+.p2 .evs div{font-size:8.18pt}
+.p2 .tax h4{font-size:9.18pt}
+.p2 .mini{font-size:8.18pt}
+.p2 .node h4{font-size:9.42pt}
+.p2 .big{font-size:12.40pt}
+.p2 .bt h4{font-size:9.42pt}
+.p2 .bal h4{font-size:9.42pt}
+.p2 .cyc>div h4{font-size:9.18pt}
+.p2 .cyc>div .org{font-size:7.44pt}
+.p2 .olist div::before{font-size:7.44pt}
+.p2 .ety>div.s b.w{font-size:11.16pt}
+.p2 .pm{font-size:8.18pt}
+.p2 .gl{font-size:7.69pt}
+.p2 .hd{font-size:9.67pt}
+.p2 .ag h4{font-size:9.18pt}
+.p2 .tl{font-size:7.94pt}
+.p2 .side>h4{font-size:9.67pt}
+.p2 .lane>b{font-size:8.43pt}
+.p2 .evs div{font-size:8.18pt}
+.p2 .barw .tr div{font-size:7.94pt}
+.p2 .stat b.v{font-size:12.40pt}
+.p2 .yr{font-size:7.94pt}
+.p2 .g7 div{font-size:8.18pt}
+.p2 .g7 b.n{font-size:11.16pt}
+.p2 .dec div b.i{font-size:12.40pt}
+</style></head><body>
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Toplumsal Yapı</h1><p>4. Ünite · Ekonomik Sistemler ve Türkiye'nin Ekonomik Yapısı — Sayfa 1/2</p></div>
+ <div class="tag">Sistemler · Osmanlı · Devletçilik</div>
+</header>
+
+<div class="card" style="--c:#0e7490">
+ <h2><span class="num">1</span>Ekonomik Sistemler</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+  <div class="side" style="--k:#0e7490"><h4>💹 Piyasa Ekonomisi</h4><div>
+   Demokrasiyle yönetilen <b>gelişmiş ülkelerde</b> hâkim; belirleyici olan <b>piyasa</b>. Devlet <b>adil rekabeti sağlar, denetler</b>; yalnızca <b>kamu yararı</b> olan veya <b>özel sektörün girmediği</b> alanlarda faaliyet gösterir.
+   <ul><li><b>Özel mülkiyet:</b> edinme, satma, devretme yasal güvencede (imparatorluklardaki keyfî <b>el koymaya</b> son)</li>
+   <li><b>Girişim özgürlüğü:</b> piyasaya giriş serbest, devlet engellemez</li>
+   <li><b>Serbest fiyat:</b> <b>arz ve talep</b> belirler</li></ul>
+   <span class="bad">Eleştiri:</span> sermaye sahiplerinin çalışanlar üzerindeki gücünü pekiştirir → <b>gelir dağılımı eşitsizliği ↑</b></div></div>
+  <div class="side" style="--k:#b91c1c"><h4>☭ Sosyalist Ekonomi</h4><div>
+   Sanayileşme ve kapitalizmin yarattığı <b>eşitsizlik, açlık, yoksulluğa tepki</b>; <b>Karl Marx</b>. Hedef: işçi sınıfı <b>devrimle</b> üretim araçlarının özel mülkiyetine son verir.
+   <ul><li><b>Özel mülkiyet yok:</b> tüm mülkiyet devletin</li>
+   <li><b>Merkezî planlama:</b> üretim, fiyat, faiz, ücreti <b>devlet</b> belirler; <b>girişim özgürlüğü yok</b></li></ul>
+   <span class="bad">Sorunlar:</span> <b>kâr-zarar</b> gözetmez (zarar bütçeden karşılanır) → <b>verimlilik yok</b>; herkese <b>aynı ücret</b> → kişisel gelişim ↓; 1980 sonrası teknoloji ve müşteri taleplerine <b>hantal bürokrasi</b> yüzünden uyum sağlayamadı</div></div>
+  <div class="side" style="--k:#7e22ce"><h4>⚖ Karma Ekonomi</h4><div>
+   <b>Devlet ve özel sektör birlikte</b> yer alır.
+   <ul><li>Devlet ekonomide <b>aktif</b>, <b>üretici</b> olarak sistemin içinde</li>
+   <li>Ekonomik ilişkilerin <b>yönünü belirler</b>; özel sektörü <b>teşvik eder</b>, yatırımlara <b>rehberlik</b> yapar</li>
+   <li><b>Özel mülkiyet vardır</b></li>
+   <li>Özel sektör <b>güçlü olmadığı</b> için asıl belirleyici ve yönlendirici güç <b>devlettir</b></li></ul></div></div>
+ </div>
+ <table class="mini" style="margin-top:1.2mm">
+  <tr><th>Karşılaştırma</th><th class="c">Piyasa</th><th class="c">Sosyalist</th><th class="c">Karma</th></tr>
+  <tr><td>Özel mülkiyet</td><td class="c">✔ güvencede</td><td class="c">✘ hepsi devletin</td><td class="c">✔ var</td></tr>
+  <tr><td>Fiyatı kim belirler?</td><td class="c">arz–talep</td><td class="c">merkezî plan (devlet)</td><td class="c">piyasa + devlet yönlendirmesi</td></tr>
+  <tr><td>Girişim özgürlüğü</td><td class="c">✔</td><td class="c">✘</td><td class="c">✔ (devlet teşvikiyle)</td></tr>
+  <tr><td>Devletin rolü</td><td class="c">hakem, denetçi</td><td class="c">tek üretici, planlayıcı</td><td class="c">üretici + yön gösterici</td></tr>
+ </table>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">2</span>Osmanlı'nın Ekonomik Yapısı ve Gayrimüslimlerin Rolü</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1.1fr">
+  <div class="box"><h3>Ekonomik gücün kaynakları</h3>
+   <div class="chips" style="margin:.3mm 0 .6mm"><span class="chip">Tarımsal üretim</span><span class="chip">İyi toprak düzeni</span><span class="chip">Güçlü ordu</span><span class="chip">Fetih gelirleri</span><span class="chip">Vergiler</span></div>
+   Nüfusun büyük kısmı <b>köyde</b>: tarım ve hayvancılık. Kentlerde zanaat ve ticaret: <b>usta-kalfa-çırak</b> ilişkisine dayalı <b>loncalar</b>.</div>
+  <div class="box"><h3>1770'ler: Batı'da sanayileşme</h3>
+   <div class="fl" style="margin:.4mm 0 .6mm"><div class="s"><b>Toprak</b> → sermaye</div><div class="s"><b>Tarım</b> → imalat, makineleşme</div></div>
+   Sanayileşmeyle güçlenen Batı (özellikle <b>İngiltere</b>), Osmanlı gibi imparatorluklara <b>ticari ve ekonomik şartlarını dayattı</b>.</div>
+  <div class="box"><h3>Gayrimüslimler ve mübadele</h3>1800'lerde Batı, Osmanlı ile ticareti <b>Rumlar ve Ermeniler</b> üzerinden yürüttü; <b>Tanzimat (1839)</b> ve <b>Islahat (1856)</b> hakları → imparatorluğun <b>"burjuvazisi"</b>.<br>Kurtuluş Savaşı sonrası <b>nüfus mübadeleleri</b> → sadece nüfus değil; <b>sanayi, ticaret, girişimcilik, usta-kalfa birikimi</b> toptan yok oldu → <b>kalifiye eleman</b> sıkıntısı.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#be123c">
+ <h2><span class="num">3</span>Cumhuriyet'e Kalan Kötü Ekonomik Miras</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-bottom:1mm">
+  <div class="box"><b>10 yıllık savaş</b> (1912 Balkan Savaşları → Kurtuluş Savaşı sonu): <b>eğitilmiş ve üretken erkek nüfus</b> kaybedildi.</div>
+  <div class="box"><b>Düyun-ı Umumiye İdaresi (1881):</b> devlet gelirlerinin <b>%20</b>'sini denetleyen <b>yabancı kurum</b>. Devralınan dış borcun ödenmesi <b>1954'e kadar 30 yıl</b> sürdü.</div>
+ </div>
+ <div class="g7">
+  <div><b class="n">1</b>Çok büyük <b>dış borç</b> yükü</div>
+  <div><b class="n">2</b>Azınlıkların gidişiyle <b>ticaret, zanaat, girişimcilik</b> eksikliği</div>
+  <div><b class="n">3</b><b>Millî burjuvazinin</b> (sermayedar sınıf) yokluğu</div>
+  <div><b class="n">4</b>Özel sektörde <b>sermaye birikimi</b> eksikliği</div>
+  <div><b class="n">5</b>Tamamen <b>tarıma dayalı, ilkel</b> yapı</div>
+  <div><b class="n">6</b><b>Eğitimli nüfus ve kalifiye eleman</b> azlığı</div>
+  <div><b class="n">7</b><b>Zayıf sanayi:</b> 1927'de 100 bini aşan yalnız <b>İstanbul ve İzmir</b>; fabrika yok denecek kadar az</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#15803d">
+ <h2><span class="num">4</span>1923–1950: İzmir İktisat Kongresi ve Devletçilik</h2>
+ <p style="margin-bottom:1mm">CHP iktidarında <b>devletin ağırlıkta</b> olduğu karma/devletçi ekonomi. <b>Neden?</b> Güçlü özel sektör, sermaye birikimi ve <b>bankacılık altyapısı yok</b>, tablo çok kötü → kalkınma <b>devlet eliyle</b> zorunlu.</p>
+ <div class="row" style="grid-template-columns:1.1fr 1fr">
+  <div class="box"><h3>🏛 İzmir İktisat Kongresi · 17 Şubat – 4 Mart 1923</h3>Cumhuriyet ilanından <b>önce</b>; <b>1135 kişi</b> (işçi, çiftçi, tüccar…); başkan <b>Kâzım Karabekir</b>. Atatürk: <i>"Siyasi zaferler <b>ekonomik zaferlerle</b> taçlandırılmadıkça kalıcı olamaz."</i>
+   <div class="ag" style="grid-template-columns:repeat(5,1fr);margin-top:.8mm">
+    <div style="--k:#15803d"><h4>Aşar</h4>vergisi kaldırıldı</div>
+    <div style="--k:#0e7490"><h4>Gümrük</h4>koruyucu tarifeler (ithalatı kısıtla)</div>
+    <div style="--k:#4338ca"><h4>Banka</h4>ticaret ve sanayi bankaları</div>
+    <div style="--k:#b45309"><h4>Kabotaj</h4>kendi limanlarımızda denizcilik hakkı</div>
+    <div style="--k:#be123c"><h4>İşçi</h4>8 saat, sendika, haftalık tatil, iş kazası güvencesi</div>
+   </div></div>
+  <div class="box"><h3>🏭 1929 Buhranı → Devletçilik ve Planlar</h3>
+   <div class="flow" style="margin:.4mm 0 .8mm">
+    <div class="st" style="background:#15803d">1929<small>Dünya Ekonomik Buhranı</small></div>
+    <div class="st" style="background:#0e7490">1934<small>I. Beş Yıllık Sanayi Planı</small></div>
+    <div class="st" style="background:#4338ca">1938<small>II. Beş Yıllık Sanayi Planı</small></div>
+   </div>
+   <b>Sümerbank</b> ve <b>İş Bankası</b> finansmanıyla <b>dokuma, maden, selüloz, seramik, kimya</b> fabrikaları (<b>Kayseri, Nazilli</b>…).<br>
+   <span class="bad">II. Plan tam uygulanamadı:</span> <b>II. Dünya Savaşı</b>, savunma harcamaları, <b>Varlık Vergisi</b>, <b>karne</b> (ekmek sıkıntısı).</div>
+ </div>
+</div>
+
+<footer>Toplumsal Yapı · Ünite 4 Özet · 1/2</footer>
+</div>
+<!-- ============ SAYFA 2 ============ -->
+<div class="page p2">
+<header>
+ <div><h1>Toplumsal Yapı</h1><p>4. Ünite · Ekonomik Sistemler ve Türkiye'nin Ekonomik Yapısı — Sayfa 2/2</p></div>
+ <div class="tag">1950'den Günümüze Türkiye Ekonomisi</div>
+</header>
+
+<div class="card" style="--c:#4338ca">
+ <h2><span class="num">5</span>Dönemlere Göre Türkiye'nin Ekonomi Modeli</h2>
+ <div class="flow">
+  <div class="st" style="background:#15803d">1923–1950<small>Devletçi / karma</small></div>
+  <div class="st" style="background:#0e7490">1950–1960<small>DP: liberal, dışa açılım</small></div>
+  <div class="st" style="background:#b45309">1961–1980<small>Planlı ekonomi, ithal ikame</small></div>
+  <div class="st" style="background:#be123c">1980–1991<small>24 Ocak: serbest piyasa, ihracat</small></div>
+  <div class="st" style="background:#6b21a8">1991–2002<small>Koalisyonlar, krizler</small></div>
+  <div class="st" style="background:#4338ca">2002– <small>AK Parti: istikrar, özelleştirme</small></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#0e7490">
+ <h2><span class="num">6</span>1950–1960 (DP Liberal Ekonomi) ve 1961–1980 (Planlı Ekonomi)</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div class="box"><h3>💹 1950–1960 · Demokrat Parti</h3>Devletin ağırlığı ↓, <b>özel sektör</b> öne; ithalat/ihracat kısıtlamaları kalktı; <b>1954 Yabancı Sermayeyi Teşvik Kanunu</b>.<br><b>Marshall yardımı</b> → traktör ↑, <b>tarımda makineleşme</b>; karayolları:
+   <div class="barw" style="--c:#0e7490"><span>1950</span><div class="tr" style="background:linear-gradient(90deg,#0e7490 16%,#e5e7eb 16%)"><div style="width:100%;background:none;justify-content:flex-start;padding-left:16%;margin-left:1.5mm;color:#0e7490">1.700 km</div></div></div>
+   <div class="barw" style="--c:#0e7490"><span>1965</span><div class="tr"><div style="width:100%">10.750 km</div></div></div>
+   <span class="bad">Sonuç:</span> kırsalda işsizler kente göç → <b>gecekondulaşma</b>. <b>1954 sonrası</b> kuraklık + dış yardım ↓ → devlet müdahalesi yeniden ↑, ithalat kısıtlandı → <b>ithal ikameci sanayi</b> başladı.</div>
+  <div class="box"><h3>📐 1961–1980 · DPT ve İthal İkameci Sanayi</h3>1960 darbesi sonrası <b>Devlet Planlama Teşkilatı (DPT)</b> → <b>beş yıllık kalkınma planları</b> (tüm sektörler: sosyal, kültürel, ekonomik).
+   <div class="vr" style="margin:.8mm 0">
+    <div class="ok" style="border-radius:1.2mm;padding:.6mm 1.2mm"><b>İthal ikame:</b> dışarıdan alınan malı içeride (montajla) üretmek. <b>Amaç:</b> döviz tasarrufu</div>
+    <div class="no" style="border-radius:1.2mm;padding:.6mm 1.2mm"><b>Gerçek:</b> hammadde, teknoloji, enerjide <b>dışa bağımlılık</b>; rekabet yok → <b>kalitesiz ürün, yüksek fiyat</b></div>
+   </div>
+   <b>1973 Petrol Krizi</b> + <b>1974 Kıbrıs ambargosu</b> + siyasi kriz (<b>7 yılda 7 hükümet</b>) → <b>1979–80 felaketi:</b> fuel-oil, benzin, tüp, gıda <b>kuyrukları</b>, <b>karaborsa</b>, <b>döviz krizi</b>.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#be123c">
+ <h2><span class="num">7</span>1980–1991: 24 Ocak 1980 Kararları ve Özal Dönemi</h2>
+ <p style="margin-bottom:.8mm"><b>Demirel hükümeti</b>, mimarı DPT Müsteşarı <b>Turgut Özal</b> → <b>ithal ikameci devletçi</b> modelden <b>serbest piyasa ve dışa açık / ihracata dayalı</b> modele geçiş.</p>
+ <div class="dec" style="grid-template-columns:repeat(4,1fr)">
+  <div><b class="i">💱</b><b>Devalüasyon:</b> dolar <b>47 TL → 70 TL</b></div>
+  <div><b class="i">⛽</b><b>KİT sübvansiyonu kalktı:</b> benzin, gübre… yüksek zam; <b>fiyatlar serbest</b></div>
+  <div><b class="i">🚢</b><b>İhracatta vergi iadesi:</b> ihracatta sanayi ürünlerinin payı <b>%79</b></div>
+  <div><b class="i">🌍</b><b>Kolaylıklar:</b> yabancı sermaye, <b>yurt dışı seyahat</b>, ithalat</div>
+ </div>
+ <div class="row" style="grid-template-columns:1.4fr 1fr;margin-top:1mm">
+  <div class="pm"><span class="p">＋</span> <b>1983'ten Başbakan Özal:</b> <b>İMKB (borsa)</b> açıldı; <b>telekomünikasyon</b> (köylere telefon) ve <b>otoyol</b>; <b>özelleştirme</b> başladı (büyük çaplı değil); bürokrasi ve kırtasiyecilik ↓</div>
+  <div class="pm"><span class="m">−</span> <b>Ücretler baskılandı</b> → alt ve orta gelir grubunun <b>reel geliri ↓</b>, <b>gelir adaletsizliği ↑</b></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#6b21a8">
+ <h2><span class="num">8</span>1991–2002: Koalisyonlar, Krizler ve Güçlü Ekonomiye Geçiş</h2>
+ <div class="key" style="margin-bottom:1mm"><b>11 yılda 7 hükümet.</b> Ortak ekonomi politikası yok; bakanlıklar partiler arasında paylaşıldı, herkes kendi kadrosunu getirdi → <b>koordinasyon kopukluğu</b>; radikal karar alınamadı, erken seçim korkusuyla <b>popülizm</b> → siyasi istikrarsızlık büyüme ve istikrarı baltaladı.</div>
+ <div class="lane"><b style="background:#6b21a8">Krizler</b><div class="evs" style="--lc:#6b21a8"><div><i>1991 DYP-SHP</i>"<b>500 günde</b> düzeltme", "<b>her eve iki anahtar</b>"; farklı ekonomi programları → vaatler tutulmadı</div><div><i>1994 Krizi</i>Çiller dönemi; 1980'lerden beri <b>en büyük kriz</b>: <b>üç haneli enflasyon</b>, faiz ↑, KİT zararları, iflaslar. <b>5 Nisan Kararları</b> günü kurtardı, yapısal çözüm yok</div><div><i>1995–1999</i><b>4 yılda 4 hükümet</b>; hiçbir lider radikal kararın <b>siyasi bedelini</b> üstlenmedi</div><div><i>2001 Krizi</i>DSP-MHP-ANAP; <b>bankacılıktaki yolsuzluk ve kırılganlık</b> → 20. yy'ın en büyük krizlerinden</div></div></div>
+
+ <div class="box" style="margin-top:.2mm"><h3>Kemal Derviş · "Güçlü Ekonomiye Geçiş Programı"</h3><b>Dünya Bankası</b>'ndan, <b>milletvekili olmadan</b> ekonomiden sorumlu bakan; <b>oy kaygısı yok</b> → uluslararası finans kurumlarıyla uyumlu radikal program: <b>bankacılığı</b> krizden çıkarmak, <b>enflasyon ve faizi</b> kısa vadede istikrara kavuşturmak, <b>maaş artışlarını sınırlamak</b>. Uygulanırken ortaklar anlaşmazlığa düştü → <b>2002 erken seçim</b>.</div>
+</div>
+
+<div class="card" style="--c:#15803d">
+ <h2><span class="num">9</span>AK Parti Döneminde Ekonomi (2002– ) ve Günümüzün Sorunları</h2>
+ <p style="margin-bottom:.8mm">2002'de halk krizlerin faturasını kesti: meclisteki tüm partiler <b>baraj altında</b>; yalnız <b>AK Parti (%34)</b> ve <b>CHP</b> girdi.</p>
+ <div class="row" style="grid-template-columns:repeat(4,1fr)">
+  <div class="box"><h3>Kriz aşıldı</h3>Derviş programına ve <b>IMF</b> anlaşmalarına sadık → 1990'ların bankacılık krizleri aşıldı; <b>enflasyon ve faiz ilk kez tek haneye</b> indi.</div>
+  <div class="box"><h3>Özelleştirme</h3><b>KİT'ler</b> yerli ve yabancı yatırımcılara satıldı.</div>
+  <div class="box"><h3>2008 Küresel Kriz</h3>ABD'de <b>mortgage</b> kriziyle başladı; Türkiye'de alınan önlemlerle <b>daha az hissedildi</b> → siyasi başarıya katkı.</div>
+  <div class="box"><h3>IMF ilişkisi</h3>1950'lerden beri dış borç ve döviz ihtiyacıyla <b>IMF/Dünya Bankası</b> politikalarına bağımlılık; <b>2008 sonrası</b> uzun süre yeni <b>stand-by</b> yapılmadı.</div>
+ </div>
+ <div class="no" style="margin-top:1mm;border-radius:1.4mm;padding:.8mm 1.6mm"><b>⚠ Günümüzün yapısal sorunları:</b>
+  ① Büyüme sanayi/hizmet yerine <b>inşaat ve konuta</b> dayandı · ② İstihdam yaratan <b>üretken sektörlere yatırım</b> sıkıntısı, <b>işsizlik ↑</b> · ③ <b>İç ve dış borç</b> hızla arttı · ④ İthalat > ihracat → <b>cari açık ve dış ticaret açığı</b> büyüyor</div>
+</div>
+
+<footer>Toplumsal Yapı · Ünite 4 Özet · 2/2</footer>
+</div>
+</body></html>
