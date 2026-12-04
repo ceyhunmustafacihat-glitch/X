@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Toplumsal Yapı Ünite 1</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:9.23pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#0e7490,#7e22ce);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:17.55pt}
+header p{font-size:9.10pt;opacity:.9}
+header .tag{font-size:8.58pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:11.05pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.58pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:9.49pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.58pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.80pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.97pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.80pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.45pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.58pt;line-height:1.2}
+.lvl b{font-size:9.23pt}
+footer{text-align:center;color:var(--mut);font-size:7.80pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.88pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:8.32pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.45pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.58pt;line-height:1.22}
+.f h4{font-size:9.23pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:13.00pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.58pt;line-height:1.22}
+.pl b.L{font-size:14.30pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:9.62pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:8.58pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+.book{display:grid;grid-template-columns:1fr 1fr;border:1.4px solid #334155;border-radius:1.4mm;overflow:hidden;background:#fff;text-align:center}
+.book div{padding:.8mm 1mm}.book div+div{border-left:1.4px solid #334155}
+.book b{display:block;color:#fff;margin:-.8mm -1mm .6mm;padding:.6mm}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin-top:.8mm}
+.q div{background:#fff;border:1px solid #e3e6ee;border-top:1mm solid var(--c);border-radius:1.2mm;padding:.6mm 1mm;text-align:center;line-height:1.2}
+.q div.off{border-top-color:#94a3b8;color:var(--mut)}
+.xchips{display:flex;flex-wrap:wrap;gap:.8mm}
+.xchips span{background:#fef2f2;border:1px solid #fca5a5;color:#b91c1c;border-radius:8px;padding:.2mm 1.8mm;font-weight:600}
+.flowh{display:flex;align-items:center;gap:1.2mm}
+.flowh>div{flex:1}
+.tree{display:grid;grid-template-columns:1fr 1.5fr;gap:1.6mm}
+.node{border-radius:1.4mm;padding:1mm 1.6mm;color:#fff}
+.node h4{font-size:9.88pt;margin-bottom:.4mm}
+.sub2{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:1mm}
+.sub2 div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:1.2mm;padding:.6mm 1.2mm}
+.big{font-size:13.00pt;font-weight:800}
+td.c,th.c{text-align:center}
+.conv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1mm}
+.conv div{border-radius:1.4mm;padding:.8mm 1.4mm;border:1px solid #e3e6ee;background:#fff;border-left:1.2mm solid var(--k)}
+.conv div b.t{color:var(--k);display:block}
+.viol{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin:.6mm 0}
+.viol div{background:#fff;border:1px dashed var(--c);border-radius:1.2mm;padding:.5mm 1mm;text-align:center}
+.bt{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2mm}
+.bt div{background:#fff;border:1px solid #e3e6ee;border-top:1.4mm solid var(--k);border-radius:1.4mm;padding:.9mm 1.3mm}
+.bt h4{color:var(--k);font-size:9.88pt;margin-bottom:.3mm}
+.fl{display:flex;align-items:stretch;gap:1mm}
+.fl>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.fl>.arr{flex:none}
+.bal{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm}
+.bal>div{border-radius:1.4mm;padding:.9mm 1.4mm;color:#fff}
+.bal h4{font-size:9.88pt;margin-bottom:.3mm}
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:3.6mm;position:relative}
+.cyc>div{background:#fff;border:1.2px solid var(--k);border-radius:1.6mm;padding:.8mm 1.2mm;position:relative}
+.cyc>div h4{color:var(--k);font-size:9.62pt}
+.cyc>div .org{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.4mm;font-size:7.80pt;font-weight:700;margin-bottom:.4mm}
+.cyc>div:not(:last-child)::after{content:"→";position:absolute;right:-3.1mm;top:40%;font-weight:800;color:#334155}
+.ret{text-align:center;color:var(--mut);margin-top:.4mm}
+.olist{counter-reset:o;display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8mm}
+.olist div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm .6mm 5.5mm;position:relative;line-height:1.22}
+.olist div::before{counter-increment:o;content:counter(o);position:absolute;left:1mm;top:.6mm;background:var(--c);color:#fff;border-radius:50%;width:3.4mm;height:3.4mm;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:7.80pt}
+.lane{grid-template-columns:24mm 1fr}
+.evs div{flex:1 1 0}
+.ety{display:flex;align-items:stretch;gap:1mm}
+.ety>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center}
+.ety>div.s b.w{display:block;font-size:11.70pt;color:var(--c)}
+.pm{font-size:8.58pt;margin-top:.4mm}
+.pm .p{color:#15803d;font-weight:700}.pm .m{color:#b91c1c;font-weight:700}
+.stg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm;margin-top:.8mm}
+.stg div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm;text-align:center}
+.stg div b.k{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.6mm;margin-top:.3mm}
+.gini{display:flex;height:3.2mm;border-radius:1.6mm;overflow:hidden;margin:.6mm 0 .2mm;background:linear-gradient(90deg,#15803d,#eab308,#b91c1c)}
+.gl{display:flex;justify-content:space-between;font-size:8.06pt;color:var(--mut)}
+.hd{color:#fff;border-radius:1.4mm;padding:.7mm 1.6mm;font-weight:800;font-size:10.14pt;margin-bottom:1mm}
+.ag{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.ag div{background:#fff;border:1px solid #e3e6ee;border-top:1.3mm solid var(--k);border-radius:1.2mm;padding:.6mm 1.1mm;line-height:1.2}
+.ag h4{color:var(--k);font-size:9.62pt}
+.tl{display:flex;justify-content:space-between;font-size:8.32pt;color:var(--mut);margin:.3mm 0 .6mm}
+.tl span.bar{flex:1;height:.8mm;background:linear-gradient(90deg,#0e7490,#7e22ce);margin:auto 2mm;border-radius:1mm}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:1.4mm}
+.side{border-radius:1.6mm;border:1.2px solid var(--k);background:#fff;overflow:hidden}
+.side>h4{background:var(--k);color:#fff;padding:.8mm 1.6mm;font-size:10.14pt}
+.side>div{padding:.9mm 1.6mm}
+.updown{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:.6mm}
+.updown div{border-radius:1.2mm;padding:.6mm 1.2mm;color:#fff}
+
+.p1{font-size:8.80pt}
+.p1 .card h2{font-size:10.54pt}
+.p1 .num{font-size:8.18pt}
+.p1 .box h3{font-size:9.05pt}
+.p1 .st{font-size:8.18pt}
+.p1 .st small{font-size:7.44pt}
+.p1 table{font-size:8.56pt}
+.p1 .g9 b.n{font-size:7.44pt}
+.p1 .chip{font-size:8.06pt}
+.p1 .lvl{font-size:8.18pt}
+.p1 .lvl b{font-size:8.80pt}
+.p1 .nest .lab{font-size:9.42pt}
+.p1 .nest .lab small{font-size:7.94pt}
+.p1 .pill{font-size:8.06pt}
+.p1 .f{font-size:8.18pt}
+.p1 .f h4{font-size:8.80pt}
+.p1 .arr{font-size:12.40pt}
+.p1 .pl div{font-size:8.18pt}
+.p1 .pl b.L{font-size:13.64pt}
+.p1 .lane>b{font-size:8.43pt}
+.p1 .evs div{font-size:8.18pt}
+.p1 .tax h4{font-size:9.18pt}
+.p1 .mini{font-size:8.18pt}
+.p1 .node h4{font-size:9.42pt}
+.p1 .big{font-size:12.40pt}
+.p1 .bt h4{font-size:9.42pt}
+.p1 .bal h4{font-size:9.42pt}
+.p1 .cyc>div h4{font-size:9.18pt}
+.p1 .cyc>div .org{font-size:7.44pt}
+.p1 .olist div::before{font-size:7.44pt}
+.p1 .ety>div.s b.w{font-size:11.16pt}
+.p1 .pm{font-size:8.18pt}
+.p1 .gl{font-size:7.69pt}
+.p1 .hd{font-size:9.67pt}
+.p1 .ag h4{font-size:9.18pt}
+.p1 .tl{font-size:7.94pt}
+.p1 .side>h4{font-size:9.67pt}
+.p2{font-size:9.51pt}
+.p2 .card h2{font-size:11.39pt}
+.p2 .num{font-size:8.84pt}
+.p2 .box h3{font-size:9.78pt}
+.p2 .st{font-size:8.84pt}
+.p2 .st small{font-size:8.04pt}
+.p2 table{font-size:9.25pt}
+.p2 .g9 b.n{font-size:8.04pt}
+.p2 .chip{font-size:8.71pt}
+.p2 .lvl{font-size:8.84pt}
+.p2 .lvl b{font-size:9.51pt}
+.p2 .nest .lab{font-size:10.18pt}
+.p2 .nest .lab small{font-size:8.58pt}
+.p2 .pill{font-size:8.71pt}
+.p2 .f{font-size:8.84pt}
+.p2 .f h4{font-size:9.51pt}
+.p2 .arr{font-size:13.40pt}
+.p2 .pl div{font-size:8.84pt}
+.p2 .pl b.L{font-size:14.74pt}
+.p2 .lane>b{font-size:9.11pt}
+.p2 .evs div{font-size:8.84pt}
+.p2 .tax h4{font-size:9.92pt}
+.p2 .mini{font-size:8.84pt}
+.p2 .node h4{font-size:10.18pt}
+.p2 .big{font-size:13.40pt}
+.p2 .bt h4{font-size:10.18pt}
+.p2 .bal h4{font-size:10.18pt}
+.p2 .cyc>div h4{font-size:9.92pt}
+.p2 .cyc>div .org{font-size:8.04pt}
+.p2 .olist div::before{font-size:8.04pt}
+.p2 .ety>div.s b.w{font-size:12.06pt}
+.p2 .pm{font-size:8.84pt}
+.p2 .gl{font-size:8.31pt}
+.p2 .hd{font-size:10.45pt}
+.p2 .ag h4{font-size:9.92pt}
+.p2 .tl{font-size:8.58pt}
+.p2 .side>h4{font-size:10.45pt}
+</style></head><body>
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Toplumsal Yapı</h1><p>1. Ünite · Toplum, Kurumlar, Tabakalaşma, Hareketlilik ve Kültür — Sayfa 1/2</p></div>
+ <div class="tag">Kurumlar · Eylem · Tabakalaşma</div>
+</header>
+
+<div class="card" style="--c:#0e7490">
+ <h2><span class="num">1</span>Toplum ve Toplumsallaşma</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-bottom:1mm">
+  <div><b>Toplum:</b> belirli bir <b>coğrafi alanda</b> yaşayan, <b>ortak yaşanmışlıkları</b> olan, aralarında <b>duygu bütünlüğü</b> ve <b>kurallara dayalı etkileşim</b> bulunan insanların oluşturduğu yapı.</div>
+  <div><b>Toplumsallaşma:</b> kültürel <b>değer, tutum ve davranışların</b> sonraki <b>kuşaklara aktarılması</b> süreci. Aşağıdaki <b>aracılar</b> üzerinden gerçekleşir:</div>
+ </div>
+ <div class="tl"><span>Erken dönem</span><span class="bar"></span><span>Geç dönem</span></div>
+ <div class="ag">
+  <div style="--k:#0e7490"><h4>👪 Aile</h4><b>İlk ve en önemli</b> kurum; fiziksel ve psikolojik gelişim; etkisi <b>hayat boyu</b>.</div>
+  <div style="--k:#0891b2"><h4>🧸 Kreş</h4>Okul öncesi; yeni <b>alışkanlık ve düşünce tarzları</b>.</div>
+  <div style="--k:#2563eb"><h4>🏫 Okul</h4>Ailedeki farklılıkları <b>törpüler</b>; toplum/devlet için önemli <b>ortak değerleri</b> öğretir.</div>
+  <div style="--k:#4f46e5"><h4>📱 Kitle İletişim</h4>Son <b>20 yılda</b> TV, internet, sosyal medya → rol model ve referans grubu belirlemede <b>aileden bile etkili</b>.</div>
+  <div style="--k:#6d28d9"><h4>🏛 Devlet</h4><b>Yönetim biçimi ve ideolojisine</b> (demokrasi, sosyalizm) göre yöntemleri doğrudan belirler.</div>
+  <div style="--k:#7e22ce"><h4>💼 Çalışma Hayatı ve STK</h4><b>Geç dönem</b> aracılar: kurum kültürüne uyum; ortak ilgiye (kültürel, sportif) göre davranış.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#2563eb">
+ <h2><span class="num">2</span>Toplumsal Yapı ve 5 Temel Kurum</h2>
+ <div class="row" style="grid-template-columns:1fr 2.6fr">
+  <div><p><b>Toplumsal yapı:</b> toplumdaki kesimler ve kurumlar arasındaki <b>ilişkiler bütünü</b>; bireyler birbirini tanımasa bile <b>karmaşasız etkileşim</b> sağlar.</p>
+   <div class="key" style="margin-top:.6mm"><b>Kurum:</b> kurala uyanı <b>ödüllendiren</b>, uymayanı <b>cezalandıran</b>, ihtiyaçlara göre şekillenen yapı.</div></div>
+  <div class="row" style="grid-template-columns:repeat(5,1fr)">
+   <div class="box"><h3>👪 Aile</h3>Davranış ve değerlerin öğrenildiği, <b>ceza-ödülün</b> uygulandığı temel birim.</div>
+   <div class="box"><h3>💰 Ekonomi</h3><b>Üretim, dağıtım, bölüşüm</b>, fiyat ve ücret ilişkileri.</div>
+   <div class="box"><h3>🎓 Eğitim</h3>Mesleki ve kültürel bilgi; <b>sınav, müfredat</b> gibi aşama ve kurallarla.</div>
+   <div class="box"><h3>🏛 Siyaset</h3>Kesimler arası <b>iktidar ve yönetim</b> ilişkileri.</div>
+   <div class="box"><h3>🕊 Din</h3>İnsanların <b>manevi ilişkilerini</b> düzenler.</div>
+  </div>
+ </div>
+</div>
+
+<div class="card" style="--c:#7e22ce">
+ <h2><span class="num">3</span>Max Weber: Toplumsal Eylem Tipleri <span style="font-weight:400;color:var(--mut);font-size:8.43pt">("kendi irademle" sanılan kararların ardında güçlü toplumsal etki var)</span></h2>
+ <div class="row" style="grid-template-columns:repeat(4,1fr)">
+  <div class="box"><h3>😡 Duygusal Eylem</h3><b>Anlık, kısa süreli</b> duygularla.<br><span class="sub">Trafik kavgası, aşırı sevinç gösterisi</span></div>
+  <div class="box"><h3>🦶 Geleneksel Eylem</h3>Toplumda hâkim <b>âdetlerin</b> yönlendirdiği.<br><span class="sub">Kapıdan sağ ayakla çıkmak, evlilik ritüelleri</span></div>
+  <div class="box"><h3>💎 Değere Yönelik Rasyonel</h3><b>Zarar göreceğini bilse bile</b> inancı/ahlaki değeri uğruna.<br><span class="sub">Haksızlığa uğrayan arkadaşını ele vermemek</span></div>
+  <div class="box"><h3>🎯 Amaca Yönelik Rasyonel</h3>Süreçler <b>planlanıp öngörülerek</b> hedefe ulaşma; <b>sanayileşmeyle önemi arttı</b>.<br><span class="sub">1 yıl planlı sınav çalışması, mühendisin köprü inşası</span></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">4</span>Toplumsal Değişme ve Etkenleri <span style="font-weight:400;color:var(--mut);font-size:8.43pt">(kurum, grup ve ilişkilerin zaman içinde dönüşümü)</span></h2>
+ <div class="row" style="grid-template-columns:repeat(4,1fr)">
+  <div class="box"><h3>💻 Teknolojik Değişmeler</h3>Makineler üretimi <b>akılcılaştırır</b>; internet ve akıllı telefon: yüz yüze → <b>sanal ağ</b>, <b>online alışveriş</b>, <b>uzaktan/esnek çalışma</b>.</div>
+  <div class="box"><h3>🧳 Nüfus Hareketleri ve Göç</h3>Kırdan kente/yurt dışına göçler, göçmenlerin <b>çocuk ve torunlarında</b> değer ve davranış farklılıkları yaratır.</div>
+  <div class="box"><h3>🤝 Kültürel Etkileşim</h3><b>Savaş, turizm, eğitim, ticaret</b> yoluyla etkilenme, modernleşme; mikro düzeyde etnik <b>ön yargıların kırılması</b>.</div>
+  <div class="box no"><h3>⛔ Asimilasyon</h3>İşgalcinin <b>dili yasaklaması</b>, <b>isimleri değiştirmesi</b>, <b>müfredat dayatması</b> → yerel kültürü yok edip kendi kültürünü <b>zorla</b> empoze etmesi.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">5</span>Toplumsal Tabakalaşma: Marx'ın Sınıfı ve Weber'in Statüsü</h2>
+ <div class="vs">
+  <div class="side" style="--k:#b91c1c"><h4>Karl Marx · Sınıf Yaklaşımı</h4><div>
+   Eşitsizliğin temel nedeni: <b>üretim araçlarının mülkiyeti</b>. Kapitalizmde iki merkezî sınıf:
+   <div class="row" style="grid-template-columns:1fr 1fr;margin:.6mm 0">
+    <div class="box"><h3>🏭 Burjuvazi</h3>İşveren; <b>sermaye, hammadde, üretim araçları</b> sahibi zengin kesim</div>
+    <div class="box"><h3>🔧 Proletarya</h3>İşçi; üretim aracı yok, <b>emeğini satarak</b> düşük ücretle çalışır</div></div>
+   <b>Öngörü:</b> işçiler birleşip <b>devrim</b> yapacak, özel mülkiyeti <b>kamulaştırıp</b> eşitsizliği kaldıracak.
+   <div class="key" style="margin-top:.6mm"><b>Uygulamada:</b> sosyalist/komünist rejimlerde de yönetici bürokrat sınıf (<b>politbüro</b>) çıktı → tabakalaşma <b>yok olmadı</b>.</div></div></div>
+  <div class="side" style="--k:#7e22ce"><h4>Max Weber · Statü Kavramı</h4><div>
+   Marx'ın ekonomik sınıfını kabul eder ama daha geniş kavram: <b>Statü</b> = toplumsal konum + bu konuma gösterilen <b>saygı</b>. Statü farkını yaratan faktörler:
+   <table class="mini" style="margin-top:.5mm">
+    <tr><td><b>Meslek</b></td><td style="text-align:left">İşin prestiji; <b>1970'ler Türkiye</b>: doktor, kaymakam, öğretmen</td></tr>
+    <tr><td><b>Para / zenginlik</b></td><td style="text-align:left"><b>1980 sonrası</b> bireycilik ve gösteriş tüketimi → servete dayalı statü</td></tr>
+    <tr><td><b>Ten rengi</b></td><td style="text-align:left"><b>ABD, Güney Afrika</b>: sırf ten rengiyle alt statü</td></tr>
+    <tr><td><b>Etnisite ve din</b></td><td style="text-align:left"><b>Azınlıklara</b> yönelik ayrımcılık</td></tr>
+    <tr><td><b>Cinsiyet</b></td><td style="text-align:left"><b>Ataerkil</b> toplumlarda kadınlara ayrımcılık</td></tr>
+    <tr><td><b>Aile</b></td><td style="text-align:left">Siyasetçi/zengin çocuğu olmak → <b>doğuştan</b> saygınlık</td></tr>
+   </table></div></div>
+ </div>
+</div>
+
+<footer>Toplumsal Yapı · Ünite 1 Özet · 1/2</footer>
+</div>
+<!-- ============ SAYFA 2 ============ -->
+<div class="page p2">
+<header>
+ <div><h1>Toplumsal Yapı</h1><p>1. Ünite · Toplum, Kurumlar, Tabakalaşma, Hareketlilik ve Kültür — Sayfa 2/2</p></div>
+ <div class="tag">Hareketlilik · Kültür · Rol · Statü</div>
+</header>
+
+<div class="card" style="--c:#0e7490">
+ <h2><span class="num">6</span>Toplumsal Hareketlilik</h2>
+ <div class="row" style="grid-template-columns:1.6fr 1fr">
+  <div class="box"><h3>↕ Dikey Hareketlilik</h3>Birbirinden <b>çok farklı statüler</b> arasında geçiş (alttan üste ya da tersi).
+   <div class="formula" style="margin:.6mm 0">Tarım toplumu / imparatorluk: <b>doğduğun statüde yaşa ve öl</b> → Sanayileşme: toprak düzeni değişti, fabrikalar, kırdan kente göç → <b>ebeveynden çok farklı konumlar</b></div>
+   <b>Etkileyen faktörler:</b><ol>
+    <li><b>Eğitim:</b> çiftçi/çoban ailesinden <b>bakan, başbakan, milletvekili</b></li>
+    <li><b>Göçler:</b> 1970'lerde Avrupa'ya giden Türkler, bugün Türkiye'deki Suriyeliler → zamanla <b>alt tabakadan yukarı</b></li>
+    <li><b>Bireysel rekabeti teşvik eden kültür:</b> <b>liyakat</b> → artar; <b>adam kayırmacılık</b> → azalır</li>
+    <li><b>Eşitliğin değer olması:</b> din, dil, ırk, cinsiyet ayrımcılığı azsa kolay (ABD'de siyahiler uzun süre hareketsiz)</li>
+    <li><b>Savaş:</b> fırsatı değerlendiren <b>aniden zenginleşir</b>, çok zengin <b>her şeyini kaybeder</b></li></ol>
+   <div class="updown"><div style="background:#15803d"><b>⬆ Aşağıdan yukarı:</b> Arda Turan (orta gelirli aileden dünyaca ünlü futbolcu), Nusret (kasap çırağından küresel fenomen)</div><div style="background:#b91c1c"><b>⬇ Yukarıdan aşağı:</b> Gascoigne, iflas edip servetini kaybeden iş adamı</div></div></div>
+  <div>
+   <div class="box"><h3>↔ Yatay Hareketlilik</h3>Prestij/statüde <b>belirgin fark yaratmayan</b>, benzer pozisyonlar arası değişim.<br><span class="sub">Müfettişin uzman olması · küçük esnafın işçi olması</span></div>
+   <div class="box" style="margin-top:1mm"><h3>🗺 Coğrafi Hareketlilik</h3>Bölgeler arası; basit göçten öte <b>köklü etkiler</b>:<ul>
+    <li><b>Toplumsal, kültürel ve dikey</b> hareketliliğe yol açar</li>
+    <li><b>Hemşehri dernekleri</b>, "<b>Türk mahalleleri</b>" gibi içe kapalı yapılar</li>
+    <li><b>Uyum sorunları</b>, sosyal gerilim; düşük vasıflı işler → <b>kayıt dışı ekonomi</b> ↑</li>
+    <li>İlk ve sonraki <b>kuşaklar arası kültürel çatışma</b></li></ul></div>
+  </div>
+ </div>
+</div>
+
+<div class="card" style="--c:#2563eb">
+ <h2><span class="num">7</span>Kültür ve Unsurları</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-bottom:1mm">
+  <div><b>Mikro tanım:</b> bireyin <b>doğumundan ölümüne</b> kadar öğrendiği şeyler bütünü.</div>
+  <div><b>Makro tanım:</b> toplumdaki <b>değer, tutum, inanç, sembol</b> vb. unsurların oluşturduğu bütün.</div>
+ </div>
+ <div class="row" style="grid-template-columns:repeat(4,1fr)">
+  <div class="box"><h3>⭐ Değerler</h3>Ulaşılmak istenen, zamanla oluşan <b>ideal standartlar</b>: özgürlük, adalet, dayanışma, liyakat, zenginlik. <b>Değişebilir</b>: Türkiye'de 1980 sonrası <b>kanaatkârlık → zenginlik ve tüketim</b>.</div>
+  <div class="box"><h3>📏 Normlar</h3>Neyin <b>yapılıp yapılmayacağını</b> belirleyen kurallar; uyulmazsa <b>yaptırım</b>.<br><b>Yazılı:</b> yasa, yönetmelik<br><b>Yazısız:</b> büyüklere bacak bacak üstüne atmamak; ataerkil toplumda izinsiz evlenen kadının dışlanması/şiddet</div>
+  <div class="box"><h3>🔣 Semboller</h3>Kendi başına anlamsız, <b>grup içinde anlam kazanan</b> ögeler: <b>dil</b> (sesi anlamlandırır), <b>ten rengi</b> (ayrımcılık), <b>işaretler</b> (trafik levhası, yazı karakteri), <b>beden dili</b> (gülücük, el sallama).</div>
+  <div class="box"><h3>🎎 Gelenekler</h3>Zamanla <b>alışkanlık</b> hâline gelmiş, toplumsal yapının <b>sürekliliğini</b> sağlayan davranışlar: evden çıkış şeklinden <b>kız isteme</b> merasimine.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#7e22ce">
+ <h2><span class="num">8</span>Alt Kültür ve Karşı Kültür <span style="font-weight:400;color:var(--mut);font-size:9.11pt">(kültür herkes için tek tip değildir)</span></h2>
+ <div class="vs">
+  <div class="side" style="--k:#0f766e"><h4>Alt Kültür → egemen kültürle UYUMLU</h4><div>Genel uyum içinde yaşar ama kendine has <b>yemek, dans, inanç, ritüellerle</b> ayrışır.<br><span class="sub">Çerkezler · akademisyenler · bir sanatçının hayran grubu</span></div></div>
+  <div class="side" style="--k:#b91c1c"><h4>Karşı Kültür → egemen kültüre KARŞI</h4><div>Egemen kültürü <b>reddedip yıkarak</b> yerine kendi kültürünü yerleştirmeye çalışır.<br><span class="sub">1970'lerin Hippi hareketi · egemen kültürü yıkmaya çalışan bazı etnik/dinsel hareketler</span></div></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">9</span>Toplumsal Rol, Rol Çatışması ve Toplumsal Statü</h2>
+ <div class="row" style="grid-template-columns:1fr 1.3fr 1fr">
+  <div class="box"><h3>🎭 Toplumsal Rol</h3>Toplumun kişiden <b>beklediği davranışlar</b> bütünü. Bir kişi aynı anda <b>baba, muhasebeci, taraftar, dernek üyesi</b> olabilir. Rolün gerektirdiğini yapmazsa (ör. bürokraside saygı ve kurallara uyum) → <b>dışlanma, atılma</b>.</div>
+  <div class="box no"><h3>⚡ Rol Çatışması</h3>Kişinin iki rolünün <b>birbiriyle çelişmesi</b> → <b>psikolojik gerilim</b>.<ul>
+   <li>Çalışan kadın: <b>kariyer ↔ aile</b></li>
+   <li>Aynı işletmenin ortağı eşler: <b>işletme sahibi ↔ eş</b></li>
+   <li>Aynı takımda: <b>teknik direktör–futbolcu ↔ baba–oğul</b></li></ul></div>
+  <div class="box"><h3>🏅 Toplumsal Statü</h3>Kişinin toplumdaki <b>konumu</b> ve bu konuma gösterilen <b>saygı</b>. Belirleyenler: <b>meslek, gelir, eğitim, doğum yeri, cinsiyet</b>.
+   <div class="key" style="margin-top:.5mm">Günümüz Türkiye'sinde <b>siyasete</b> ve <b>gelire (zenginliğe)</b> dayalı statüler öne çıkıyor.</div></div>
+ </div>
+</div>
+
+<footer>Toplumsal Yapı · Ünite 1 Özet · 2/2</footer>
+</div>
+</body></html>
