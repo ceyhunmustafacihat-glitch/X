@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Toplumsal Yapı Ünite 3</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:9.23pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#0e7490,#7e22ce);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:17.55pt}
+header p{font-size:9.10pt;opacity:.9}
+header .tag{font-size:8.58pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:11.05pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.58pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:9.49pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.58pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.80pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.97pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.80pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.45pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.58pt;line-height:1.2}
+.lvl b{font-size:9.23pt}
+footer{text-align:center;color:var(--mut);font-size:7.80pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.88pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:8.32pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.45pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.58pt;line-height:1.22}
+.f h4{font-size:9.23pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:13.00pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.58pt;line-height:1.22}
+.pl b.L{font-size:14.30pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:9.62pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:8.58pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+.book{display:grid;grid-template-columns:1fr 1fr;border:1.4px solid #334155;border-radius:1.4mm;overflow:hidden;background:#fff;text-align:center}
+.book div{padding:.8mm 1mm}.book div+div{border-left:1.4px solid #334155}
+.book b{display:block;color:#fff;margin:-.8mm -1mm .6mm;padding:.6mm}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin-top:.8mm}
+.q div{background:#fff;border:1px solid #e3e6ee;border-top:1mm solid var(--c);border-radius:1.2mm;padding:.6mm 1mm;text-align:center;line-height:1.2}
+.q div.off{border-top-color:#94a3b8;color:var(--mut)}
+.xchips{display:flex;flex-wrap:wrap;gap:.8mm}
+.xchips span{background:#fef2f2;border:1px solid #fca5a5;color:#b91c1c;border-radius:8px;padding:.2mm 1.8mm;font-weight:600}
+.flowh{display:flex;align-items:center;gap:1.2mm}
+.flowh>div{flex:1}
+.tree{display:grid;grid-template-columns:1fr 1.5fr;gap:1.6mm}
+.node{border-radius:1.4mm;padding:1mm 1.6mm;color:#fff}
+.node h4{font-size:9.88pt;margin-bottom:.4mm}
+.sub2{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:1mm}
+.sub2 div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:1.2mm;padding:.6mm 1.2mm}
+.big{font-size:13.00pt;font-weight:800}
+td.c,th.c{text-align:center}
+.conv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1mm}
+.conv div{border-radius:1.4mm;padding:.8mm 1.4mm;border:1px solid #e3e6ee;background:#fff;border-left:1.2mm solid var(--k)}
+.conv div b.t{color:var(--k);display:block}
+.viol{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin:.6mm 0}
+.viol div{background:#fff;border:1px dashed var(--c);border-radius:1.2mm;padding:.5mm 1mm;text-align:center}
+.bt{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2mm}
+.bt div{background:#fff;border:1px solid #e3e6ee;border-top:1.4mm solid var(--k);border-radius:1.4mm;padding:.9mm 1.3mm}
+.bt h4{color:var(--k);font-size:9.88pt;margin-bottom:.3mm}
+.fl{display:flex;align-items:stretch;gap:1mm}
+.fl>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.fl>.arr{flex:none}
+.bal{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm}
+.bal>div{border-radius:1.4mm;padding:.9mm 1.4mm;color:#fff}
+.bal h4{font-size:9.88pt;margin-bottom:.3mm}
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:3.6mm;position:relative}
+.cyc>div{background:#fff;border:1.2px solid var(--k);border-radius:1.6mm;padding:.8mm 1.2mm;position:relative}
+.cyc>div h4{color:var(--k);font-size:9.62pt}
+.cyc>div .org{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.4mm;font-size:7.80pt;font-weight:700;margin-bottom:.4mm}
+.cyc>div:not(:last-child)::after{content:"→";position:absolute;right:-3.1mm;top:40%;font-weight:800;color:#334155}
+.ret{text-align:center;color:var(--mut);margin-top:.4mm}
+.olist{counter-reset:o;display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8mm}
+.olist div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm .6mm 5.5mm;position:relative;line-height:1.22}
+.olist div::before{counter-increment:o;content:counter(o);position:absolute;left:1mm;top:.6mm;background:var(--c);color:#fff;border-radius:50%;width:3.4mm;height:3.4mm;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:7.80pt}
+.lane{grid-template-columns:24mm 1fr}
+.evs div{flex:1 1 0}
+.ety{display:flex;align-items:stretch;gap:1mm}
+.ety>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center}
+.ety>div.s b.w{display:block;font-size:11.70pt;color:var(--c)}
+.pm{font-size:8.58pt;margin-top:.4mm}
+.pm .p{color:#15803d;font-weight:700}.pm .m{color:#b91c1c;font-weight:700}
+.stg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm;margin-top:.8mm}
+.stg div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm;text-align:center}
+.stg div b.k{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.6mm;margin-top:.3mm}
+.gini{display:flex;height:3.2mm;border-radius:1.6mm;overflow:hidden;margin:.6mm 0 .2mm;background:linear-gradient(90deg,#15803d,#eab308,#b91c1c)}
+.gl{display:flex;justify-content:space-between;font-size:8.06pt;color:var(--mut)}
+.hd{color:#fff;border-radius:1.4mm;padding:.7mm 1.6mm;font-weight:800;font-size:10.14pt;margin-bottom:1mm}
+.ag{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.ag div{background:#fff;border:1px solid #e3e6ee;border-top:1.3mm solid var(--k);border-radius:1.2mm;padding:.6mm 1.1mm;line-height:1.2}
+.ag h4{color:var(--k);font-size:9.62pt}
+.tl{display:flex;justify-content:space-between;font-size:8.32pt;color:var(--mut);margin:.3mm 0 .6mm}
+.tl span.bar{flex:1;height:.8mm;background:linear-gradient(90deg,#0e7490,#7e22ce);margin:auto 2mm;border-radius:1mm}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:1.4mm}
+.side{border-radius:1.6mm;border:1.2px solid var(--k);background:#fff;overflow:hidden}
+.side>h4{background:var(--k);color:#fff;padding:.8mm 1.6mm;font-size:10.14pt}
+.side>div{padding:.9mm 1.6mm}
+.updown{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:.6mm}
+.updown div{border-radius:1.2mm;padding:.6mm 1.2mm;color:#fff}
+.lane{display:grid;grid-template-columns:24mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1 1 0}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.barw{display:grid;grid-template-columns:12mm 1fr;gap:1mm;align-items:center;margin:.4mm 0}
+.barw .tr{background:#e5e7eb;border-radius:1mm;height:3.6mm;overflow:hidden}
+.barw .tr div{height:100%;background:var(--c);color:#fff;font-weight:800;font-size:8.32pt;display:flex;align-items:center;justify-content:flex-end;padding-right:1mm}
+.stat{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.stat div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.8mm 1mm;text-align:center;line-height:1.15}
+.stat b.v{display:block;font-size:13.00pt;color:var(--c)}
+.vr{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm}
+.yr{display:inline-block;background:var(--k,var(--c));color:#fff;border-radius:5px;padding:0 1.3mm;font-weight:800;font-size:8.32pt;margin-right:.6mm}
+.mil td:first-child{white-space:normal}
+
+.p1{font-size:8.09pt}
+.p1 .card h2{font-size:9.69pt}
+.p1 .num{font-size:7.52pt}
+.p1 .box h3{font-size:8.32pt}
+.p1 .st{font-size:7.52pt}
+.p1 .st small{font-size:6.84pt}
+.p1 table{font-size:7.87pt}
+.p1 .g9 b.n{font-size:6.84pt}
+.p1 .chip{font-size:7.41pt}
+.p1 .lvl{font-size:7.52pt}
+.p1 .lvl b{font-size:8.09pt}
+.p1 .nest .lab{font-size:8.66pt}
+.p1 .nest .lab small{font-size:7.30pt}
+.p1 .pill{font-size:7.41pt}
+.p1 .f{font-size:7.52pt}
+.p1 .f h4{font-size:8.09pt}
+.p1 .arr{font-size:11.40pt}
+.p1 .pl div{font-size:7.52pt}
+.p1 .pl b.L{font-size:12.54pt}
+.p1 .lane>b{font-size:7.75pt}
+.p1 .evs div{font-size:7.52pt}
+.p1 .tax h4{font-size:8.44pt}
+.p1 .mini{font-size:7.52pt}
+.p1 .node h4{font-size:8.66pt}
+.p1 .big{font-size:11.40pt}
+.p1 .bt h4{font-size:8.66pt}
+.p1 .bal h4{font-size:8.66pt}
+.p1 .cyc>div h4{font-size:8.44pt}
+.p1 .cyc>div .org{font-size:6.84pt}
+.p1 .olist div::before{font-size:6.84pt}
+.p1 .ety>div.s b.w{font-size:10.26pt}
+.p1 .pm{font-size:7.52pt}
+.p1 .gl{font-size:7.07pt}
+.p1 .hd{font-size:8.89pt}
+.p1 .ag h4{font-size:8.44pt}
+.p1 .tl{font-size:7.30pt}
+.p1 .side>h4{font-size:8.89pt}
+.p1 .lane>b{font-size:7.75pt}
+.p1 .evs div{font-size:7.52pt}
+.p1 .barw .tr div{font-size:7.30pt}
+.p1 .stat b.v{font-size:11.40pt}
+.p1 .yr{font-size:7.30pt}
+.p2{font-size:7.81pt}
+.p2 .card h2{font-size:9.35pt}
+.p2 .num{font-size:7.26pt}
+.p2 .box h3{font-size:8.03pt}
+.p2 .st{font-size:7.26pt}
+.p2 .st small{font-size:6.60pt}
+.p2 table{font-size:7.59pt}
+.p2 .g9 b.n{font-size:6.60pt}
+.p2 .chip{font-size:7.15pt}
+.p2 .lvl{font-size:7.26pt}
+.p2 .lvl b{font-size:7.81pt}
+.p2 .nest .lab{font-size:8.36pt}
+.p2 .nest .lab small{font-size:7.04pt}
+.p2 .pill{font-size:7.15pt}
+.p2 .f{font-size:7.26pt}
+.p2 .f h4{font-size:7.81pt}
+.p2 .arr{font-size:11.00pt}
+.p2 .pl div{font-size:7.26pt}
+.p2 .pl b.L{font-size:12.10pt}
+.p2 .lane>b{font-size:7.48pt}
+.p2 .evs div{font-size:7.26pt}
+.p2 .tax h4{font-size:8.14pt}
+.p2 .mini{font-size:7.26pt}
+.p2 .node h4{font-size:8.36pt}
+.p2 .big{font-size:11.00pt}
+.p2 .bt h4{font-size:8.36pt}
+.p2 .bal h4{font-size:8.36pt}
+.p2 .cyc>div h4{font-size:8.14pt}
+.p2 .cyc>div .org{font-size:6.60pt}
+.p2 .olist div::before{font-size:6.60pt}
+.p2 .ety>div.s b.w{font-size:9.90pt}
+.p2 .pm{font-size:7.26pt}
+.p2 .gl{font-size:6.82pt}
+.p2 .hd{font-size:8.58pt}
+.p2 .ag h4{font-size:8.14pt}
+.p2 .tl{font-size:7.04pt}
+.p2 .side>h4{font-size:8.58pt}
+.p2 .lane>b{font-size:7.48pt}
+.p2 .evs div{font-size:7.26pt}
+.p2 .barw .tr div{font-size:7.04pt}
+.p2 .stat b.v{font-size:11.00pt}
+.p2 .yr{font-size:7.04pt}
+</style></head><body>
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Toplumsal Yapı</h1><p>3. Ünite · Siyaset, Devlet ve Türk Siyasal Hayatı — Sayfa 1/2</p></div>
+ <div class="tag">Kavramlar · Devlet Şekilleri · Osmanlı</div>
+</header>
+
+<div class="card" style="--c:#0e7490">
+ <h2><span class="num">1</span>Temel Kavramlar: Siyaset, İktidar, Otorite, Devlet</h2>
+ <div class="row" style="grid-template-columns:1fr 1.15fr 1.15fr">
+  <div class="box"><h3>🐎 Siyaset</h3>Arapça <b>"seyislik / at idare etme"</b> kökenli; <b>devleti yönetme sanatı</b> ve <b>güç/iktidar mücadelesi</b>.</div>
+  <div class="box" style="border-left:1.2mm solid #b91c1c"><h3 style="color:#b91c1c">✊ İktidar = ZOR</h3>Gücü elinde bulunduranların, gerektiğinde <b>zor ve baskı</b> kullanarak yönettiklerine istediklerini <b>yaptırabilmesi</b>.</div>
+  <div class="box" style="border-left:1.2mm solid #15803d"><h3 style="color:#15803d">🤝 Otorite = RIZA</h3>Yönetilenlerin, yönetenlerin gücünü <b>rızaya ve gönüllülüğe</b> dayalı olarak <b>meşru</b> (yasal ve haklı) kabul etmesi.</div>
+ </div>
+ <div class="row" style="grid-template-columns:1fr 1.3fr;margin-top:1.2mm;align-items:center">
+  <div class="box"><h3>🏛 Devlet</h3>Belirli bir <b>ülke</b> üzerinde yerleşmiş, <b>zorlayıcı yetkiye</b> sahip <b>üstün bir iktidar</b> tarafından yönetilen siyasal kuruluş.</div>
+  <div><b style="color:var(--c)">Millî (ulus) devletin doğuşu</b>
+   <div class="flow" style="margin-top:.6mm">
+    <div class="st" style="background:#0e7490">Orta Çağ sonu<small>Avrupa'da feodalite ve kilisenin çöküşü</small></div>
+    <div class="st" style="background:#4f46e5">Sanayi Devrimi<small>fabrika ve pazar güvenliği → merkezî teşkilat</small></div>
+    <div class="st" style="background:#7e22ce">Fransız İhtilali<small>ulusçuluk → yaygınlaşma</small></div>
+   </div></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#7e22ce">
+ <h2><span class="num">2</span>Egemenliğin Kaynağına Göre Devlet Şekilleri</h2>
+ <div class="tree">
+  <div class="node" style="background:#9a3412"><h4>👑 MONARŞİ — başa geçiş SOYA dayalı</h4>kral, padişah, imparator…
+   <div class="sub2" style="grid-template-columns:1fr">
+    <div><b>Mutlak Monarşi:</b> devlet başkanı tek belirleyici; yetkisini meclis veya yasalarla <b>paylaşmaz</b>.</div>
+    <div><b>Meşruti Monarşi:</b> yetkiler bir <b>meclisle paylaşılır</b> ve <b>yasalarla sınırlanır</b>.</div>
+   </div></div>
+  <div class="node" style="background:#6b21a8"><h4>🗳 CUMHURİYET — devlet başı SEÇİMLE belirlenir</h4>Cumhuriyet bir <b>devlet şeklidir</b>; <b>her cumhuriyet demokratik değildir!</b>
+   <div class="sub2">
+    <div><b>Oligarşik:</b> dar bir kadro yönetir, muhalefete sert ve acımasız <i>(Hitler Almanyası)</i></div>
+    <div><b>Teokratik:</b> dinsel kurallara göre yönetim <i>(İran İslam Cumhuriyeti)</i></div>
+    <div><b>Sosyalist:</b> sosyalizme dayalı yönetim <i>(SSCB)</i></div>
+    <div><b>Demokratik:</b> ifade, din, örgütlenme, seçme-seçilme özgürlüğü, <b>özgür medya, bağımsız yargı</b> anayasal güvencede</div>
+   </div></div>
+ </div>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr;margin-top:1.2mm">
+  <div class="box"><h3>Temsili Demokrasi</h3>Halk, kendini yönetecek <b>temsilcileri</b> (milletvekili, belediye başkanı) <b>seçimle</b> belirler.<br><span class="bad">Eleştiriler:</span> maliyet → <b>zenginlerin/elitlerin</b> uğraşı; halk <b>seçimden seçime</b> katılır; <b>popülist vaatler</b>; güçlü <b>lobiler</b>.</div>
+  <div class="box"><h3>Katılımcı Demokrasi</h3>Merkezî veya yerel yönetim, temel kararlarda ilgili kitlenin görüşüne <b>doğrudan</b> başvurur.<br><span class="sub">Ör: yapılacak bir yol için <b>referandum</b></span></div>
+  <div class="box"><h3>📢 Baskı Grupları</h3><b>Siyasi parti dışında</b>, ortak menfaat etrafında örgütlenip kendi çıkarı için <b>hükümetler üzerinde etki/baskı</b> kuran gruplar. <span class="sub">(İktidara talip olmazlar)</span></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">3</span>Osmanlı'da Siyaset ve Çözülme Süreci</h2>
+ <div class="row" style="grid-template-columns:1fr 1.25fr">
+  <div class="box"><h3>Neden çözüldü?</h3>Devlet biçimi: padişahın <b>mutlak otoritesi → mutlak monarşi</b>; 1700'lere kadar başarılı.
+   <ul><li><b>Sanayi Devrimi:</b> makine teknolojisi ve güçlü silahlar → Batı üstün</li>
+   <li><b>Fransız İhtilali:</b> ulusçuluk → çok etnisiteli imparatorlukta <b>bağımsızlık isyanları</b></li>
+   <li>1800'lerden itibaren <b>savaş kayıpları</b> ve <b>ekonomik sorunlar</b></li></ul></div>
+  <div class="box"><h3>Modernleşme: önce ORDU, sonra sivil eğitim</h3>
+   <div class="conv" style="grid-template-columns:1fr 1fr">
+    <div style="--k:#b45309"><b class="t">⚔ Askerî okullar</b>Mühendishane-i Berr-i Hümayun <span class="yr" style="--k:#b45309">1795</span><br>Harp Okulu <span class="yr" style="--k:#b45309">1836</span></div>
+    <div style="--k:#0e7490"><b class="t">🎓 Sivil okullar</b>Mekteb-i Tıbbiye <span class="yr" style="--k:#0e7490">1838</span><br>Mekteb-i Mülkiye <span class="yr" style="--k:#0e7490">1859</span></div>
+   </div>
+   Batı dilini bilen <b>askerî/sivil bürokrasi</b> → <b>Batılılaşma</b> temel hedef oldu; bürokrasi ile padişah arasında güç mücadelesi başladı.</div>
+ </div>
+ <table style="margin-top:1.2mm">
+  <tr><th style="width:21mm">Olay</th><th style="width:19mm">Tarih</th><th>Önemi</th></tr>
+  <tr><td>Tanzimat Fermanı</td><td>3 Kasım 1839</td><td>Padişah (Abdülmecit) yetkilerini <b>kanunla sınırlamayı</b> kabul etti — <b>ilk</b>; can-mal-namus güvenliği, <b>vergi gelire göre</b>, <b>yargısız ceza yok</b></td></tr>
+  <tr><td>Islahat Fermanı</td><td>1856</td><td>Müslüman–gayrimüslim ayrımı devlet nezdinde sona erdi → <b>"Osmanlı yurttaşlığı"</b>; gayrimüslimlere memurluk, okula girme, banka kurma hakkı</td></tr>
+  <tr><td>I. Meşrutiyet</td><td>1876</td><td>"Genç Osmanlılar" (Namık Kemal, Ziya Paşa) ve bürokrasinin baskısı → <b>ilk anayasa</b>, meclis (<b>Heyet-i Mebusan + Heyet-i Ayan</b>) = <b>meşruti monarşi</b>; padişahın <b>meclisi feshetme</b> yetkisi var. <b>93 Harbi</b> (1877-78) sonrası II. Abdülhamit meclisi kapattı → ~30 yıl <b>istibdat</b></td></tr>
+  <tr><td>II. Meşrutiyet</td><td>1908</td><td><b>İttihat ve Terakki</b> baskısıyla; <b>çok partili seçim</b>; 31 Mart Olayı; padişah yetkileri meclis karşısında <b>net sınırlandı</b></td></tr>
+  <tr><td>Babıali Baskını</td><td>1913 → 1918</td><td>İ.T. <b>darbeyle</b> iktidarı aldı, ülkeyi <b>I. Dünya Savaşı</b>'na soktu; yenilgi (Mondros Mütarekesi) sonrası dağıldı</td></tr>
+ </table>
+</div>
+
+<div class="card" style="--c:#be123c">
+ <h2><span class="num">4</span>Millî Mücadele ve Cumhuriyet'in Kuruluşu</h2>
+ <div class="flow">
+  <div class="st" style="background:#9f1239">Amasya Genelgesi<small>Erzurum ve Sivas Kongreleri → Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti</small></div>
+  <div class="st" style="background:#be123c">TBMM açılışı<small>23 Nisan 1920</small></div>
+  <div class="st" style="background:#c2410c">1921 Anayasası<small>egemenlik kayıtsız şartsız milletin</small></div>
+  <div class="st" style="background:#b45309">Saltanat kaldırıldı<small>1 Kasım 1922 (ikiliği önlemek için)</small></div>
+  <div class="st" style="background:#0e7490">Lozan Antlaşması<small>24 Temmuz 1923</small></div>
+  <div class="st" style="background:#6b21a8">Halk Fırkası (CHP)<small>11 Eylül 1923 · ilk parti</small></div>
+ </div>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-top:1.2mm">
+  <div class="box"><b>I. Meclis:</b> her dinden, etnisiteden, meslekten; amacı <b>bağımsızlık</b>; <b>çok sesli</b>. M. Kemal'e yakınlar <b>Birinci Grup</b>, muhalifler <b>İkinci Grup</b>.</div>
+  <div class="box"><b>II. TBMM:</b> I. Meclis görevini tamamlayıp dağıldı; <b>muhaliflerin yer almadığı</b> II. Meclis kuruldu, ardından Cumhuriyet ilan edildi.</div>
+ </div>
+</div>
+
+<footer>Toplumsal Yapı · Ünite 3 Özet · 1/2</footer>
+</div>
+<!-- ============ SAYFA 2 ============ -->
+<div class="page p2">
+<header>
+ <div><h1>Toplumsal Yapı</h1><p>3. Ünite · Siyaset, Devlet ve Türk Siyasal Hayatı — Sayfa 2/2</p></div>
+ <div class="tag">Cumhuriyet Dönemi Siyasal Hayat</div>
+</header>
+
+<div class="card" style="--c:#0e7490">
+ <h2><span class="num">5</span>1923–1950: Tek Parti ve Muhalefet Denemeleri</h2>
+ <p style="margin-bottom:1mm">Kurucu kadro modernleşmeyi <b>hızlı, devletçi ve "yukarıdan aşağıya"</b> gerçekleştirdi; CHP <b>devletçi ve merkeziyetçi</b>. Rahatsızlıklar iki muhalefet denemesi doğurdu:</p>
+ <div class="vs">
+  <div class="side" style="--k:#b45309"><h4>Terakkiperver Cumhuriyet Fırkası · 1924</h4><div>
+   <b>Kurucular:</b> Kurtuluş Savaşı komutanları — <b>Kâzım Karabekir, Ali Fuat Cebesoy, Refet Bele</b><br>
+   <b>Savunduğu:</b> ekonomide <b>liberalizm</b>, <b>adem-i merkeziyet</b> (yerinden yönetim), <b>dinî inançlara saygı</b><br>
+   <b>Sonu:</b> 1925 <b>Şeyh Said İsyanı</b>'na karıştığı gerekçesiyle <b>Takrir-i Sükûn</b> kanunu çerçevesinde <b>İstiklal Mahkemeleri</b> kararıyla <b>kapatıldı</b></div></div>
+  <div class="side" style="--k:#4338ca"><h4>Serbest Cumhuriyet Fırkası · 1930</h4><div>
+   <b>Bağlam:</b> <b>1929 Dünya Ekonomik Krizi</b>; <b>Atatürk'ün isteğiyle</b>, lideri <b>Fethi Okyar</b><br>
+   <b>Amacı:</b> liberal politikalarla iktidarı <b>denetlemek</b>, muhalefet boşluğunu doldurmak<br>
+   <b>Sonu:</b> yerel seçimlerde büyük ilgi, mitinglerde <b>inkılap karşıtı sloganlar</b>, CHP ile çatışma (hile iddiaları) → Okyar partiyi <b>kendisi feshetti</b></div></div>
+ </div>
+ <p style="margin-top:1mm">→ 1946'ya kadar <b>tek parti</b> (parti-devlet bütünleşmesi). <b>İnönü döneminde</b> II. Dünya Savaşı'nın ekonomik zorlukları (<b>karne</b>) ve katı devletçi/laik uygulamalar halkta ciddi rahatsızlık yarattı.</p>
+</div>
+
+<div class="card" style="--c:#15803d">
+ <h2><span class="num">6</span>Çok Partili Hayat ve Demokrat Parti (1946–1960)</h2>
+ <div class="row" style="grid-template-columns:1.05fr 1fr 1fr">
+  <div class="box"><h3>Neden çok partiye geçildi?</h3>SSCB'nin <b>toprak ve Boğazlar</b> talebi → ABD ve <b>Batı Bloğu'na</b> (dolayısıyla demokratikleşmeye) yakınlaşma.<br><b>DP · 7 Ocak 1946</b> (İnönü'nün izniyle): <b>Celal Bayar, Adnan Menderes, Refik Koraltan, Fuat Köprülü</b>. Liberal ekonomi, serbest girişim, dine hoşgörü.</div>
+  <div class="box"><h3>İki seçim</h3>
+   <table class="mini"><tr><th></th><th class="c">1946</th><th class="c">1950</th></tr>
+    <tr><td>Oy / tasnif</td><td class="c"><span class="bad">açık oy, gizli tasnif</span></td><td class="c"><b>gizli oy, açık tasnif</b></td></tr>
+    <tr><td>Kazanan</td><td class="c">CHP</td><td class="c"><b>DP %55,2</b></td></tr>
+   </table>
+   <span class="sub">1950: "Yeter! Söz Milletindir"; çoğunluk sistemi → 27 yıllık CHP iktidarı bitti. <b>Bayar</b> Cumhurbaşkanı, <b>Menderes</b> Başbakan</span></div>
+  <div class="box"><h3>DP iktidarı</h3><b>1950–54:</b> ekonomik başarı, dış yardım, tarımda makineleşme → <b>1954: %58,4</b><br><b>1957 sonrası:</b> kuraklık, dış borç, ekonomik sıkıntı → <b>baskıcı/otoriter</b> tavır; muhalefet ve basına karşı <b>Tahkikat Komisyonu</b> → öğrenci ve aydın protestoları (<b>"555K"</b>)</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#b91c1c">
+ <h2><span class="num">7</span>Askerî Müdahaleler ve Sonuçları</h2>
+ <div class="row" style="grid-template-columns:1fr 3.2fr;align-items:stretch">
+  <div class="key"><b>Darbe ↔ Muhtıra</b><br><b>Darbe:</b> ordu <b>meclisi kapatır</b>, yönetime <b>doğrudan el koyar</b>.<br><b>Muhtıra:</b> yönetime el koymaz; hükümeti <b>uyarır</b>, istifaya zorlar, istediği hükümeti kurdurur <span class="sub">(Nihat Erim hükümeti)</span>.</div>
+  <table class="mil">
+   <tr><th style="width:22mm">Müdahale</th><th>Gerekçe / olay</th><th>Sonuçları</th></tr>
+   <tr><td>27 Mayıs 1960<br><span class="sub">darbe</span></td><td>DP uygulamalarından rahatsız <b>alt-orta rütbeli</b> subaylar: 38 kişilik <b>Milli Birlik Komitesi</b>, radyodan duyurdu</td><td>DP kapatıldı; <b>Yassıada</b> → <b>Menderes, Zorlu, Polatkan idam</b>. <b>1961 Anayasası</b>, <b>Anayasa Mahkemesi</b>, <b>MGK</b>, <b>Cumhuriyet Senatosu</b> (çift meclis)</td></tr>
+   <tr><td>12 Mart 1971<br><span class="sub">muhtıra</span></td><td>Öğrenci-işçi eylemleri, grevler, silahlı ideolojik çatışma; AP kaosu önleyemedi</td><td><b>Demirel istifa</b>; + 1973 Petrol Krizi, 1974 Kıbrıs ambargosu → <b>1971–80'de 11 hükümet</b></td></tr>
+   <tr><td>12 Eylül 1980<br><span class="sub">darbe</span></td><td>Kaos, silahlı çatışma; <b>Kenan Evren</b></td><td>Partiler kapatıldı; Demirel, Ecevit, Erbakan, Türkeş'e <b>siyasi yasak</b>; <b>1982 Anayasası</b></td></tr>
+   <tr><td>28 Şubat 1997<br><span class="sub">postmodern</span></td><td>Erbakan'ın Libya gezileri, tarikat liderlerine iftar → orduda rahatsızlık; <b>MGK kararları</b></td><td>Erbakan <b>istifa</b>, RP <b>kapatıldı</b>, Erbakan'a siyasi yasak</td></tr>
+   <tr><td>27 Nisan 2007<br><span class="sub">e-muhtıra</span></td><td>Abdullah Gül'ün cumhurbaşkanı adaylığı, <b>367 Krizi</b></td><td>Erken seçim → AK Parti <b>%46,5</b>; cumhurbaşkanını <b>halk seçer</b></td></tr>
+  </table>
+ </div>
+</div>
+
+<div class="card" style="--c:#4338ca">
+ <h2><span class="num">8</span>1961'den Günümüze Partiler ve Liderler</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-bottom:1mm">
+  <div class="box"><h3>1961–1971</h3><b>Nispi temsil</b>e geçildi; DP mirasçısı <b>Adalet Partisi (AP)</b>. 1961–65: <b>İnönü</b> başbakanlığında CHP-AP koalisyonu, istikrarsızlık. <b>1965:</b> AP, <b>Demirel</b> ile tek başına; kırsala <b>baraj, yol</b> yatırımları.</div>
+  <div class="box"><h3>1970'lerin 4 figürü</h3>
+   <b>Demirel (AP)</b> merkez sağ · <b>Ecevit (CHP)</b> 1972'de İnönü'yü kurultayda yendi, <b>"ortanın solu"</b> ile kitle partisi · <b>Türkeş (MHP)</b> milliyetçi sağ, "Başbuğ" · <b>Erbakan (Milli Görüş</b>: MSP, RP) dinî/ümmetçi sağ.<br><b>24 Ocak 1980 kararları</b> (liberalleşme): mimarı müsteşar <b>Turgut Özal</b>.</div>
+ </div>
+ <div class="lane"><b style="background:#0e7490">Özal · ANAP<br>1983–1991</b><div class="evs" style="--lc:#0e7490"><div><i>1983</i>Askerin desteklediği MDP ve HP karşısında <b>ANAP</b> kazandı: halka yakın, karizmatik; <b>4 eğilimi</b> (milliyetçi, muhafazakâr, liberal, merkez sol) birleştirdi</div><div><i>+</i>İhracat ↑, bürokrasi ↓, dışa açılma: <b>"çağ atlayan Türkiye"</b></div><div><i>−</i>Enflasyon; <b>1987 referandumu (%50,16)</b> ile yasaklar kalktı → eski liderler döndü; yolsuzluk iddiaları</div></div></div>
+<div class="lane"><b style="background:#b45309">Koalisyonlar<br>1991–2002</b><div class="evs" style="--lc:#b45309"><div><i>DYP-SHP 1991–95</i>Demirel–Erdal İnönü; "her eve iki anahtar". 1993 Demirel cumhurbaşkanı → <b>Tansu Çiller</b> ilk kadın başbakan; <b>1994 krizi</b></div><div><i>ANAP-DYP 1995</i>Yılmaz–Çiller; RP birinci olmasın diye <b>zoraki</b>, kısa ömürlü</div><div><i>Refahyol 1996</i>Erbakan–Çiller → <b>28 Şubat 1997</b></div><div><i>DSP-MHP-ANAP 1999–2002</i>Ecevit; 1999 depremi, 2001 <b>Sezer–Ecevit anayasa kitapçığı krizi</b>, ekonomik kriz; <b>Kemal Derviş</b> → 2002 erken seçim</div></div></div>
+<div class="lane"><b style="background:#15803d">AK Parti<br>2002–</b><div class="evs" style="--lc:#15803d"><div><i>2001–02</i>Milli Görüş'ten ayrılan <b>"yenilikçiler"</b>: Erdoğan, Gül. 3 Kasım 2002 tek başına (Meclis'e yalnız AKP ve CHP)</div><div><i>2002–07</i>Derviş programı, <b>AB uyum yasaları</b>; 367 Krizi, e-muhtıra → %46,5</div><div><i>2007–11</i><b>Kapatma davası</b> (1 oyla kurtuldu); <b>2010 referandumu</b> (HSYK, AYM); <b>Ergenekon</b> davaları</div><div><i>2011–15</i>2014 ilk <b>halk oylamasıyla</b> cumhurbaşkanı: Erdoğan (12.); Davutoğlu genel başkan; <b>7 Haziran 2015</b> tek başına iktidar kaybı → <b>1 Kasım 2015</b> %49,5</div></div></div>
+
+</div>
+
+<footer>Toplumsal Yapı · Ünite 3 Özet · 2/2</footer>
+</div>
+</body></html>
