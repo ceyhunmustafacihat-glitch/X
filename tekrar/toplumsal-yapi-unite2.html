@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Toplumsal Yapı Ünite 2</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1d2433;--mut:#5a6275}
+body{font-family:"Segoe UI",Roboto,"DejaVu Sans",Arial,sans-serif;color:var(--ink);background:#fff;font-size:9.23pt;line-height:1.26}
+.page{width:210mm;height:297mm;padding:5mm 7mm;display:flex;flex-direction:column;gap:1.5mm;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+header{background:linear-gradient(110deg,#0e7490,#7e22ce);color:#fff;border-radius:3mm;padding:2mm 5mm;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:17.55pt}
+header p{font-size:9.10pt;opacity:.9}
+header .tag{font-size:8.58pt;border:1px solid rgba(255,255,255,.6);border-radius:9px;padding:.8mm 3mm;white-space:nowrap}
+.row{display:grid;gap:1.5mm}
+.card{border:1px solid #e3e6ee;border-left:2mm solid var(--c);border-radius:2mm;padding:1.7mm 2.3mm;background:#fafbfd}
+.card h2{font-size:11.05pt;color:var(--c);margin-bottom:1mm;display:flex;align-items:center;gap:1.5mm}
+.num{background:var(--c);color:#fff;border-radius:50%;width:4.3mm;height:4.3mm;display:inline-flex;align-items:center;justify-content:center;font-size:8.58pt;flex:none}
+.k{font-weight:700;color:var(--c)}
+ul,ol{padding-left:3.4mm}li{margin-bottom:.35mm}
+.box{background:#fff;border:1px solid #e3e6ee;border-radius:1.6mm;padding:1.2mm 1.7mm}
+.box h3{font-size:9.49pt;color:var(--c);margin-bottom:.4mm}
+.key{background:#fff7e6;border:1px dashed #d97706;border-radius:1.6mm;padding:1mm 2mm}
+.bad{color:#b91c1c}
+.sub{color:var(--mut)}
+.flow{display:flex;gap:.5mm;align-items:stretch}
+.st{flex:1;text-align:center;color:#fff;padding:1mm .4mm 1mm 2mm;font-size:8.58pt;font-weight:700;line-height:1.15;clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%,5% 50%);display:flex;flex-direction:column;justify-content:center}
+.st:first-child{clip-path:polygon(0 0,93% 0,100% 50%,93% 100%,0 100%)}
+.st small{font-weight:400;font-size:7.80pt;opacity:.95}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:8.97pt}
+th,td{border:1px solid #e3e6ee;padding:.8mm 1.4mm;text-align:left;vertical-align:top}
+th{background:#f1f5f9;color:var(--c)}
+td:first-child{font-weight:700;color:var(--c);white-space:nowrap}
+td.ex{color:var(--mut);font-style:italic}
+.g9{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm}
+.g9 div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.9mm 1.4mm}
+.g9 b.n{color:#fff;background:var(--c);border-radius:50%;display:inline-flex;width:3.6mm;height:3.6mm;align-items:center;justify-content:center;font-size:7.80pt;margin-right:1mm}
+.chips{display:flex;flex-wrap:wrap;gap:.8mm}
+.chip{background:#fff;border:1px solid var(--c);color:var(--c);border-radius:8px;padding:.2mm 1.8mm;font-size:8.45pt;font-weight:600}
+.lvl{color:#fff;border-radius:1.2mm;padding:1mm 2mm;margin:0 auto;font-size:8.58pt;line-height:1.2}
+.lvl b{font-size:9.23pt}
+footer{text-align:center;color:var(--mut);font-size:7.80pt;margin-top:auto;line-height:1}
+.nest{border-radius:3mm;padding:1.4mm 2mm;color:#fff}
+.nest .lab{font-weight:800;font-size:9.88pt;margin-bottom:.8mm}
+.nest .lab small{font-weight:400;opacity:.9;font-size:8.32pt}
+.pill{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:.2mm 1.6mm;margin:.3mm .3mm;font-size:8.45pt;font-weight:600}
+.five{display:grid;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:auto auto auto;gap:1mm;align-items:stretch}
+.f{background:#fff;border:1.2px solid var(--c);border-radius:1.6mm;padding:1mm 1.4mm;font-size:8.58pt;line-height:1.22}
+.f h4{font-size:9.23pt;color:var(--c);margin-bottom:.3mm}
+.f.mid{background:var(--c);color:#fff}.f.mid h4{color:#fff}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--c);font-weight:800;font-size:13.00pt}
+.pl{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.pl div{background:#fff;border:1px solid #e3e6ee;border-top:1.2mm solid var(--c);border-radius:1.4mm;padding:.9mm 1.2mm;font-size:8.58pt;line-height:1.22}
+.pl b.L{font-size:14.30pt;color:var(--c);display:block;line-height:1}
+.lane{display:grid;grid-template-columns:22mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm;flex-wrap:wrap}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.col3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm}
+.tax{border-radius:1.6mm;overflow:hidden;border:1px solid #e3e6ee;background:#fff}
+.tax h4{color:#fff;padding:.9mm 1.6mm;font-size:9.62pt}
+.tax ul{padding:1mm 1.6mm 1mm 5mm}
+.formula{background:#ecfdf5;border:1px solid #10b981;border-radius:1.4mm;padding:.8mm 1.6mm;font-weight:700;color:#065f46;text-align:center;margin-top:.6mm}
+.ok{background:#f0fdf4;border:1px solid #86efac}.ok h3{color:#15803d}
+.no{background:#fef2f2;border:1px solid #fca5a5}.no h3{color:#b91c1c}
+.mini{font-size:8.58pt}
+.mini td,.mini th{padding:.5mm 1.2mm;text-align:right}
+.mini td:first-child,.mini th:first-child{text-align:left}
+.book{display:grid;grid-template-columns:1fr 1fr;border:1.4px solid #334155;border-radius:1.4mm;overflow:hidden;background:#fff;text-align:center}
+.book div{padding:.8mm 1mm}.book div+div{border-left:1.4px solid #334155}
+.book b{display:block;color:#fff;margin:-.8mm -1mm .6mm;padding:.6mm}
+.q{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin-top:.8mm}
+.q div{background:#fff;border:1px solid #e3e6ee;border-top:1mm solid var(--c);border-radius:1.2mm;padding:.6mm 1mm;text-align:center;line-height:1.2}
+.q div.off{border-top-color:#94a3b8;color:var(--mut)}
+.xchips{display:flex;flex-wrap:wrap;gap:.8mm}
+.xchips span{background:#fef2f2;border:1px solid #fca5a5;color:#b91c1c;border-radius:8px;padding:.2mm 1.8mm;font-weight:600}
+.flowh{display:flex;align-items:center;gap:1.2mm}
+.flowh>div{flex:1}
+.tree{display:grid;grid-template-columns:1fr 1.5fr;gap:1.6mm}
+.node{border-radius:1.4mm;padding:1mm 1.6mm;color:#fff}
+.node h4{font-size:9.88pt;margin-bottom:.4mm}
+.sub2{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:1mm}
+.sub2 div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:1.2mm;padding:.6mm 1.2mm}
+.big{font-size:13.00pt;font-weight:800}
+td.c,th.c{text-align:center}
+.conv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1mm}
+.conv div{border-radius:1.4mm;padding:.8mm 1.4mm;border:1px solid #e3e6ee;background:#fff;border-left:1.2mm solid var(--k)}
+.conv div b.t{color:var(--k);display:block}
+.viol{display:grid;grid-template-columns:repeat(4,1fr);gap:.8mm;margin:.6mm 0}
+.viol div{background:#fff;border:1px dashed var(--c);border-radius:1.2mm;padding:.5mm 1mm;text-align:center}
+.bt{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2mm}
+.bt div{background:#fff;border:1px solid #e3e6ee;border-top:1.4mm solid var(--k);border-radius:1.4mm;padding:.9mm 1.3mm}
+.bt h4{color:var(--k);font-size:9.88pt;margin-bottom:.3mm}
+.fl{display:flex;align-items:stretch;gap:1mm}
+.fl>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.fl>.arr{flex:none}
+.bal{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm}
+.bal>div{border-radius:1.4mm;padding:.9mm 1.4mm;color:#fff}
+.bal h4{font-size:9.88pt;margin-bottom:.3mm}
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:3.6mm;position:relative}
+.cyc>div{background:#fff;border:1.2px solid var(--k);border-radius:1.6mm;padding:.8mm 1.2mm;position:relative}
+.cyc>div h4{color:var(--k);font-size:9.62pt}
+.cyc>div .org{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.4mm;font-size:7.80pt;font-weight:700;margin-bottom:.4mm}
+.cyc>div:not(:last-child)::after{content:"→";position:absolute;right:-3.1mm;top:40%;font-weight:800;color:#334155}
+.ret{text-align:center;color:var(--mut);margin-top:.4mm}
+.olist{counter-reset:o;display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8mm}
+.olist div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm .6mm 5.5mm;position:relative;line-height:1.22}
+.olist div::before{counter-increment:o;content:counter(o);position:absolute;left:1mm;top:.6mm;background:var(--c);color:#fff;border-radius:50%;width:3.4mm;height:3.4mm;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:7.80pt}
+.lane{grid-template-columns:24mm 1fr}
+.evs div{flex:1 1 0}
+.ety{display:flex;align-items:stretch;gap:1mm}
+.ety>div.s{flex:1;background:#fff;border:1.2px solid var(--c);border-radius:1.4mm;padding:.8mm 1.2mm;text-align:center}
+.ety>div.s b.w{display:block;font-size:11.70pt;color:var(--c)}
+.pm{font-size:8.58pt;margin-top:.4mm}
+.pm .p{color:#15803d;font-weight:700}.pm .m{color:#b91c1c;font-weight:700}
+.stg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2mm;margin-top:.8mm}
+.stg div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.2mm;text-align:center}
+.stg div b.k{display:inline-block;background:var(--k);color:#fff;border-radius:6px;padding:0 1.6mm;margin-top:.3mm}
+.gini{display:flex;height:3.2mm;border-radius:1.6mm;overflow:hidden;margin:.6mm 0 .2mm;background:linear-gradient(90deg,#15803d,#eab308,#b91c1c)}
+.gl{display:flex;justify-content:space-between;font-size:8.06pt;color:var(--mut)}
+.hd{color:#fff;border-radius:1.4mm;padding:.7mm 1.6mm;font-weight:800;font-size:10.14pt;margin-bottom:1mm}
+.ag{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.ag div{background:#fff;border:1px solid #e3e6ee;border-top:1.3mm solid var(--k);border-radius:1.2mm;padding:.6mm 1.1mm;line-height:1.2}
+.ag h4{color:var(--k);font-size:9.62pt}
+.tl{display:flex;justify-content:space-between;font-size:8.32pt;color:var(--mut);margin:.3mm 0 .6mm}
+.tl span.bar{flex:1;height:.8mm;background:linear-gradient(90deg,#0e7490,#7e22ce);margin:auto 2mm;border-radius:1mm}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:1.4mm}
+.side{border-radius:1.6mm;border:1.2px solid var(--k);background:#fff;overflow:hidden}
+.side>h4{background:var(--k);color:#fff;padding:.8mm 1.6mm;font-size:10.14pt}
+.side>div{padding:.9mm 1.6mm}
+.updown{display:grid;grid-template-columns:1fr 1fr;gap:1mm;margin-top:.6mm}
+.updown div{border-radius:1.2mm;padding:.6mm 1.2mm;color:#fff}
+.lane{display:grid;grid-template-columns:24mm 1fr;gap:1mm;align-items:stretch;margin-bottom:.8mm}
+.lane>b{border-radius:1.2mm;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.84pt;padding:.5mm}
+.evs{display:flex;gap:.8mm}
+.evs div{background:#fff;border:1px solid #e3e6ee;border-radius:1.2mm;padding:.6mm 1.3mm;font-size:8.58pt;line-height:1.2;flex:1 1 0}
+.evs i{font-style:normal;font-weight:800;color:var(--lc);margin-right:.8mm}
+.barw{display:grid;grid-template-columns:12mm 1fr;gap:1mm;align-items:center;margin:.4mm 0}
+.barw .tr{background:#e5e7eb;border-radius:1mm;height:3.6mm;overflow:hidden}
+.barw .tr div{height:100%;background:var(--c);color:#fff;font-weight:800;font-size:8.32pt;display:flex;align-items:center;justify-content:flex-end;padding-right:1mm}
+.stat{display:grid;grid-template-columns:repeat(6,1fr);gap:1mm}
+.stat div{background:#fff;border:1px solid #e3e6ee;border-radius:1.4mm;padding:.8mm 1mm;text-align:center;line-height:1.15}
+.stat b.v{display:block;font-size:13.00pt;color:var(--c)}
+
+.p1{font-size:8.38pt}
+.p1 .card h2{font-size:10.03pt}
+.p1 .num{font-size:7.79pt}
+.p1 .box h3{font-size:8.61pt}
+.p1 .st{font-size:7.79pt}
+.p1 .st small{font-size:7.08pt}
+.p1 table{font-size:8.14pt}
+.p1 .g9 b.n{font-size:7.08pt}
+.p1 .chip{font-size:7.67pt}
+.p1 .lvl{font-size:7.79pt}
+.p1 .lvl b{font-size:8.38pt}
+.p1 .nest .lab{font-size:8.97pt}
+.p1 .nest .lab small{font-size:7.55pt}
+.p1 .pill{font-size:7.67pt}
+.p1 .f{font-size:7.79pt}
+.p1 .f h4{font-size:8.38pt}
+.p1 .arr{font-size:11.80pt}
+.p1 .pl div{font-size:7.79pt}
+.p1 .pl b.L{font-size:12.98pt}
+.p1 .lane>b{font-size:8.02pt}
+.p1 .evs div{font-size:7.79pt}
+.p1 .tax h4{font-size:8.73pt}
+.p1 .mini{font-size:7.79pt}
+.p1 .node h4{font-size:8.97pt}
+.p1 .big{font-size:11.80pt}
+.p1 .bt h4{font-size:8.97pt}
+.p1 .bal h4{font-size:8.97pt}
+.p1 .cyc>div h4{font-size:8.73pt}
+.p1 .cyc>div .org{font-size:7.08pt}
+.p1 .olist div::before{font-size:7.08pt}
+.p1 .ety>div.s b.w{font-size:10.62pt}
+.p1 .pm{font-size:7.79pt}
+.p1 .gl{font-size:7.32pt}
+.p1 .hd{font-size:9.20pt}
+.p1 .ag h4{font-size:8.73pt}
+.p1 .tl{font-size:7.55pt}
+.p1 .side>h4{font-size:9.20pt}
+.p1 .lane>b{font-size:8.02pt}
+.p1 .evs div{font-size:7.79pt}
+.p1 .barw .tr div{font-size:7.55pt}
+.p1 .stat b.v{font-size:11.80pt}
+.p2{font-size:9.66pt}
+.p2 .card h2{font-size:11.56pt}
+.p2 .num{font-size:8.98pt}
+.p2 .box h3{font-size:9.93pt}
+.p2 .st{font-size:8.98pt}
+.p2 .st small{font-size:8.16pt}
+.p2 table{font-size:9.38pt}
+.p2 .g9 b.n{font-size:8.16pt}
+.p2 .chip{font-size:8.84pt}
+.p2 .lvl{font-size:8.98pt}
+.p2 .lvl b{font-size:9.66pt}
+.p2 .nest .lab{font-size:10.34pt}
+.p2 .nest .lab small{font-size:8.70pt}
+.p2 .pill{font-size:8.84pt}
+.p2 .f{font-size:8.98pt}
+.p2 .f h4{font-size:9.66pt}
+.p2 .arr{font-size:13.60pt}
+.p2 .pl div{font-size:8.98pt}
+.p2 .pl b.L{font-size:14.96pt}
+.p2 .lane>b{font-size:9.25pt}
+.p2 .evs div{font-size:8.98pt}
+.p2 .tax h4{font-size:10.06pt}
+.p2 .mini{font-size:8.98pt}
+.p2 .node h4{font-size:10.34pt}
+.p2 .big{font-size:13.60pt}
+.p2 .bt h4{font-size:10.34pt}
+.p2 .bal h4{font-size:10.34pt}
+.p2 .cyc>div h4{font-size:10.06pt}
+.p2 .cyc>div .org{font-size:8.16pt}
+.p2 .olist div::before{font-size:8.16pt}
+.p2 .ety>div.s b.w{font-size:12.24pt}
+.p2 .pm{font-size:8.98pt}
+.p2 .gl{font-size:8.43pt}
+.p2 .hd{font-size:10.61pt}
+.p2 .ag h4{font-size:10.06pt}
+.p2 .tl{font-size:8.70pt}
+.p2 .side>h4{font-size:10.61pt}
+.p2 .lane>b{font-size:9.25pt}
+.p2 .evs div{font-size:8.98pt}
+.p2 .barw .tr div{font-size:8.70pt}
+.p2 .stat b.v{font-size:13.60pt}
+</style></head><body>
+<!-- ============ SAYFA 1 ============ -->
+<div class="page p1">
+<header>
+ <div><h1>Toplumsal Yapı</h1><p>2. Ünite · Kentleşme: Köyden Kente, Türkiye'de Kentleşme ve Sorunları — Sayfa 1/2</p></div>
+ <div class="tag">Köy–Kent · Türkiye · Nedenler</div>
+</header>
+
+<div class="card" style="--c:#0e7490">
+ <h2><span class="num">1</span>Kent Olma Ölçütü ve Köy–Kent Karşılaştırması</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr;margin-bottom:1mm">
+  <div class="box"><h3>🏛 Türkiye'de (idari)</h3>Bir yerin il olmasının ölçütü nüfus değil <b>merkezî hükûmetin kararı</b>: <b>15 milyonluk İstanbul</b> ile <b>80 binlik Bayburt</b> ikisi de il.</div>
+  <div class="box"><h3>👥 Sosyolojik</h3>Belirleyici olan <b>demografik yapı değil</b>, köy ve kasabadan tamamen farklı <b>yaşam biçimi</b>.</div>
+ </div>
+ <table>
+  <tr><th></th><th>🌾 Köy / Kasaba</th><th>🏙 Kent (sanayi toplumu)</th></tr>
+  <tr><td>Geçim</td><td><b>Tarım ve hayvancılık</b>; nüfus az</td><td><b>İmalat ve hizmet</b> sektörleri</td></tr>
+  <tr><td>İlişkiler</td><td>Herkes birbirini tanır; <b>güçlü dayanışma</b> (hastalık, sorun)</td><td>Rasyonel, planlı; <b>kurallara dayalı ortak kent kültürü</b></td></tr>
+  <tr><td>Toplumsal kontrol</td><td><b>Aile, grup, çevre baskısı</b> çok güçlü; normlara uymayana baskı</td><td>Aile baskısı azalır; geniş aile zayıflar → <b>bireycilik</b></td></tr>
+  <tr><td>Farklılık</td><td>Bireysellik/farklılık <b>hoş görülmez</b>; <b>homojen</b>, benzeşme</td><td><b>Heterojen</b>; sendika, parti, STK, kulüplere <b>katılım yüksek</b></td></tr>
+  <tr><td>Değişme</td><td>Hayat <b>statik, durağan</b>; değişme yavaş</td><td>Hızlı dönüşüm</td></tr>
+  <tr><td>Zaman</td><td>Zaman <b>yavaş akar</b>; kültürel-sosyal faaliyet sınırlı</td><td><b>Zaman ve dakiklik</b> merkezî → <b>saat kuleleri</b> inşa edildi</td></tr>
+  <tr><td>Aile ve eğitim</td><td>Erkek otoritesi güçlü</td><td>Kadın da çalışır → erkek otoritesi zayıflar → <b>eşitlikçi roller</b>; <b>zorunlu kitle eğitimi</b></td></tr>
+ </table>
+ <div style="margin-top:1mm"><b>Kentlerde öne çıkan 9 değer:</b> <span class="chips" style="display:inline-flex;flex-wrap:wrap;gap:.8mm"><span class="chip">Hukuk</span><span class="chip">Rekabet</span><span class="chip">Örgütlenme</span><span class="chip">Zaman bilinci</span><span class="chip">Eğitim</span><span class="chip">Farklılık</span><span class="chip">Bireycilik</span><span class="chip">Eşitlikçi roller</span><span class="chip">Akılcılık</span></span></div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">2</span>Sanayileşme, Kente Göç ve İlk Dönem Krizleri</h2>
+ <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+  <div class="box"><h3>🏭 İngiltere 1801–1841</h3>Tarım → sanayi toplumu; kitleler fabrikaların olduğu kentlere: <b>Manchester, Leeds, Birmingham, Sheffield</b>'da büyük <b>nüfus patlaması</b>.</div>
+  <div class="box"><h3>🧍 Göç edenler</h3>Ekonomik olarak zor durumda, <b>açlık sınırında</b>, <b>birikimsiz ve mesleksiz</b>. Ortak kültürü olmayan yüzbinler → <b>yoksulluk, işsizlik, kaos, yüksek suç</b>.</div>
+  <div class="box"><h3>⛓ Düzen nasıl sağlandı?</h3>Köydeki <b>din, aile, çevre baskısı</b> kentte işlemedi → <b>ağır cezalar, katı gözetim, denetim ve disiplin</b>.<br><span class="sub">İlk dönemde düşük ücret → tek kişinin geliri yetmedi; fabrika düzeni fiziki güç ihtiyacını azalttı → kadınlar çalışmaya başladı.</span></div>
+ </div>
+</div>
+
+<div class="card" style="--c:#7e22ce">
+ <h2><span class="num">3</span>Türkiye'de Kentleşmenin Arka Planı ve Özellikleri</h2>
+ <div class="row" style="grid-template-columns:1fr 1.6fr">
+  <div>
+   <div class="box"><h3>Osmanlı toplum yapısı</h3>Nüfus çoğunlukla <b>kırsalda</b>; güç <b>tarım ve askerî güçten</b>.<br><b>Yönetenler:</b> Saray halkı, <b>İlmiye, Seyfiye, Kalemiye</b><br><b>Yönetilenler:</b> tarım, hayvancılık, zanaat, ticaret</div>
+   <div class="box" style="margin-top:.8mm"><h3>Kent nüfusu oranı</h3>
+    <div class="barw"><b>1927</b><div class="tr"><div style="width:24.22%">%24,22</div></div></div>
+    <div class="barw"><b>1990</b><div class="tr"><div style="width:59.01%">%59,01</div></div></div></div>
+  </div>
+  <div>
+   <p style="margin-bottom:.6mm"><b>1770'ler Avrupa:</b> sanayileşme → güç tarımdan imalata, toprak düzeni bozuldu, kente göç. <b>Türkiye'de ise sanayiye paralel ve düzenli değil:</b></p>
+   <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+    <div class="box"><h3>🏙 Metropolleşme</h3>Göç yakın ilçe/merkezlere değil, doğrudan <b>İstanbul, Ankara, İzmir, Bursa, Adana</b>'ya.</div>
+    <div class="box"><h3>🏚 Sanayisiz Kentleşme</h3>Osmanlı ve erken Cumhuriyet'te güçlü <b>sanayi atılımı yok</b>; Avrupa'daki ivme yakalanamadı.</div>
+    <div class="box"><h3>🎲 Akılcı Olmayan Göç</h3>"<b>Önce gidelim, sonra başımızın çaresine bakarız</b>"; akraba/hemşehri yanına. "<b>Taşı toprağı altın</b>" İstanbul → <b>gecekondu</b> ve <b>bekâr evleri</b>.</div>
+   </div>
+  </div>
+ </div>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">4</span>Türkiye'de Kentleşmenin Nedenleri</h2>
+ <div class="row" style="grid-template-columns:repeat(4,1fr)">
+  <div class="box"><h3>⬅ 1 · İtici <span class="sub">(köyden)</span></h3><ul>
+   <li><b>Tarımda makineleşme:</b> 2. Dünya Savaşı sonrası ABD yardımı (<b>Marshall</b>); traktör <b>1945: 1.156 → 1977: 320.578</b> → insan gücüne ihtiyaç ↓</li>
+   <li><b>Hızlı nüfus artışı</b>, mirasla <b>toprakların bölünmesi</b></li>
+   <li>Kuraklık, borç, düşük verim → topraklar <b>büyük sermayeye</b> satıldı</li>
+   <li><b>Köylerin boşaltılması:</b> baraj (Atatürk Barajı), sanayi tesisi, güvenlik/terör</li></ul></div>
+  <div class="box"><h3>➡ 2 · Çekici <span class="sub">(kentten)</span></h3><ul>
+   <li><b>Daha fazla iş:</b> çaycılık, temizlik, kapıcılık, inşaat (vasıfsız, kayıt dışı)</li>
+   <li><b>Yoksulluğu kırma:</b> mesleksiz biri bile limon, seyyar kahve satarak geçinir</li>
+   <li><b>İyi eğitim:</b> köyde birleştirilmiş sınıf, zor ulaşım; kentte <b>dikey hareketlilik</b> imkânı</li>
+   <li><b>Kültür, spor, sağlık</b> imkânları (sinema, tiyatro, konser)</li></ul></div>
+  <div class="box"><h3>🔀 3 · İletici</h3><ul>
+   <li><b>Ulaşım:</b> 1950'lerden itibaren otoyol ve karayolu ağı → yer değiştirme kolay, pazar genişledi</li>
+   <li><b>Haberleşme:</b> gazeteler, 1960-70'lerin <b>magazin dergileri</b>, köy kahvesine giren <b>TV</b> (<b>Dallas</b> dizisi) → gösterişli kent hayatı</li></ul>
+   <div class="key" style="margin-top:.4mm">En hızlı kentleşme: <b>1980–1990</b></div></div>
+  <div class="box"><h3>🧠 4 · Sosyo-Psikolojik ve Dış</h3><b>Sosyo-psikolojik:</b> kentli olmak = <b>üst statü</b> simgesi; 1960-70 Türk filmlerinde (Türkan Şoray, Ediz Hun) köylülük aşağılanıp kentlilik yüceltildi.<br><b>Dış:</b> Marshall ve dış borçlar, veren ülkelerin yönlendirmesiyle <b>sanayi yerine tarımda makineleşmeye</b>, <b>demiryolu yerine otoyola</b> kanalize edildi.</div>
+ </div>
+</div>
+
+<footer>Toplumsal Yapı · Ünite 2 Özet · 1/2</footer>
+</div>
+<!-- ============ SAYFA 2 ============ -->
+<div class="page p2">
+<header>
+ <div><h1>Toplumsal Yapı</h1><p>2. Ünite · Kentleşme: Köyden Kente, Türkiye'de Kentleşme ve Sorunları — Sayfa 2/2</p></div>
+ <div class="tag">Sorunlar · Gecekondu · Çözümler</div>
+</header>
+
+<div class="card" style="--c:#be185d">
+ <h2><span class="num">5</span>Kentleşmenin Yarattığı Sorunlar</h2>
+ <div class="row" style="grid-template-columns:1.3fr 1fr">
+  <div class="box"><h3>🏢 Konut ve Arsa Sorunu</h3>1950'lerden itibaren yoğun göç (İstanbul'da bazı dönemler <b>300 bini aşan</b> iç göç) → kent <b>ikiye bölündü</b>, merkezde konut/arsa fiyatı uçtu; dar ve orta gelirli <b>çevreye</b> yerleşti.<ul>
+   <li>Konut ve arsa, üretken yatırımların önüne geçen <b>yatırım aracı</b> oldu</li>
+   <li><b>Yatay mimari</b> (mahalle kültürü) → <b>dikey mimari</b> (10-20-30 kat) → komşuluk zayıfladı, <b>yabancılaşma</b>; sokakta oynayan çocukların yerine <b>beton yığınları</b></li>
+   <li><b>TOKİ</b> konutları da büyük ölçüde <b>dikey mimariye</b> dayanıyor</li></ul></div>
+  <div>
+   <div class="box"><h3>💼 Kayıt Dışı Çalışma</h3>Göç edenler çoğunlukla <b>vasıfsız ve eğitimsiz</b> → resmi/sigortalı iş zor. Erkekler, kadınlar (<b>temizlik, çamaşır, kaçak tekstil</b>) ve hatta <b>küçük çocuklar</b> kayıt dışı, güvencesiz, düşük ücretli işlerde.</div>
+   <div class="box" style="margin-top:.8mm"><h3>🚦 Ulaşım ve Altyapı</h3>1980 sonrası küresel finans merkezine dönüşen kentlerde araç ↑; çarpık kentleşme → yol genişletme ve <b>metro</b> zamanında yapılamadı. Yerel yönetimlerin kıt bütçesi <b>yol, su, elektrik, doğalgaz</b> gibi acil altyapıya gitti.</div>
+  </div>
+ </div>
+ <div class="box" style="margin-top:1mm"><h3>🏘 Kentte Yaşayıp Kentli Olamama (Bütünleşememe)</h3>Güvende hissetmek için akraba ve köylülerle <b>hemşehri dernekleri</b> → kente uyum yerine <b>kendi mahallesine kapanma</b> → "kentte yaşayan ama kentin kültürünü, imkânlarını, sosyal hayatını <b>yaşamayan</b>" kitleler. <b>"Gelin" filmi:</b> köylülük değerleri kentte korunarak kentsel değerlerle <b>eklektik</b> biçimde iç içe geçer.</div>
+</div>
+
+<div class="card" style="--c:#b45309">
+ <h2><span class="num">6</span>Gecekondu Sorunu</h2>
+ <p style="margin-bottom:.8mm"><b>Gecekondu:</b> barınacak yeri ve parası olmayanların <b>hazine arazisine</b> <b>bir gecede</b>, ruhsatsız, altyapısız, sağlıksız yaptığı <b>30–35 m²</b>'lik yapılar. Devlet arsalarını işgal edip satan <b>arazi mafyaları</b> türedi.</p>
+<div class="lane"><b style="background:#b45309">4 dönem</b><div class="evs" style="--lc:#b45309"><div><i>1 · 1960'a kadar</i>Sadece <b>barınma</b>; aile kendi çabasıyla yapar; kiralama <b>nadir</b></div><div><i>2 · 1960–1970</i>İhtiyaçtan <b>fazla</b> yapılıp <b>kiraya</b> verildi</div><div><i>3 · 1970–1980'ler</i>Siyasi istikrarsızlık ve <b>oy kaygısıyla gecekondu afları</b> → yapım <b>ticarileşti</b>, "<b>gecekondu firmaları</b>"</div><div><i>4 · 2000'ler →</i><b>Kentsel dönüşüm</b>: yüksek katlı apartmanlar; <b>rant paylaşımı</b>, yüksek kâr</div></div></div>
+
+ <div class="row" style="grid-template-columns:1fr 1.4fr;margin-top:.6mm">
+  <div class="key">Bugün büyükşehirlerin büyük kısmı bu yapılardan: <b>Ankara %70</b>, <b>İstanbul %60</b>'a varan oranlarda.</div>
+  <div class="box no">Gecekonduda doğup kentin nimetlerinden yararlanamayan gençlerde <b>eşitsizlik ve adaletsizlik</b> hissi → <b>öfke</b> → gelişmiş ülkelerdeki gibi <b>toplumsal hareket ve gerilimlere</b> zemin.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#0f766e">
+ <h2><span class="num">7</span>Çarpık Kentleşmeye Çözüm Önerileri</h2>
+ <div class="row" style="grid-template-columns:1.25fr 1fr 1fr">
+  <div class="box"><h3>🌾 1 · Kırsalın Şartlarını Düzenleme: Köykent Projesi</h3><b>1970'ler, Bülent Ecevit</b>: kentteki çekici imkânları <b>köyde</b> oluşturup göçü kaynağında durdurmak.<ul>
+   <li><b>Kooperatifçilik:</b> ürünleri değerlendirme ve pazarlama</li><li>Köylere <b>spor alanları</b></li><li><b>Karayoluyla</b> kente bağlanıp ürünlerin kent pazarında satışı</li></ul>
+   <b class="bad">Neden başarısız?</b> Dağınık coğrafya, ekonomik/siyasal krizler, <b>yüksek maliyet</b>; uzun süreli devlet politikası olamadı; özel sektörün kırsala yatırımı çok düşük.</div>
+  <div class="box"><h3>🏙 2 · Kentlerin İmkânlarını Geliştirme</h3>Gelenleri uyumlaştıracak <b>ekonomik, altyapı, kültür, spor</b> yatırımları; <b>yerel yönetim gelirleri</b> ve <b>istihdam</b> artırılmalı.<br><b class="bad">Engel:</b> ekonominin <b>dışa ve yabancı kuruluşlara bağımlılığı</b>, 2000'lere kadar süren <b>krizler</b> → yatırımlar yetersiz, sorunlar derinleşti.</div>
+  <div class="box"><h3>🏛 3 · Yerel Yönetimlere Daha Fazla Yetki</h3>Osmanlı'dan beri merkezin gücü paylaşmama zihniyeti → bir ili ilgilendiren karar bile <b>Ankara'dan</b>. Sorunu en iyi bilen <b>yerel yönetimlerin</b> yetki ve sorumluluğu artmalı.<br><b class="bad">Bugün:</b> yerel yönetimlerin <b>yetki ve gelirleri yetersiz</b>.</div>
+ </div>
+</div>
+
+<div class="card" style="--c:#7e22ce">
+ <h2><span class="num">8</span>2022 Adrese Dayalı Nüfus Kayıt Sistemi (ADNKS) Sonuçları</h2>
+ <div class="stat">
+  <div><b class="v">85.279.553</b>Toplam nüfus</div>
+  <div><b class="v">İstanbul</b>En kalabalık il</div>
+  <div><b class="v">Bayburt</b>En az nüfus<br>(84.241)</div>
+  <div><b class="v">3.062</b>İstanbul: en yüksek yoğunluk (kişi/km²)</div>
+  <div><b class="v">576 · 371</b>Kocaeli · İzmir (kişi/km²)</div>
+  <div><b class="v">11</b>Tunceli: en düşük yoğunluk (kişi/km²)</div>
+ </div>
+ <p style="margin-top:.8mm"><b>En kalabalık 7 kent:</b> 1. İstanbul · 2. Ankara · 3. İzmir · 4. Bursa · 5. Antalya · 6. Konya · 7. Adana</p>
+</div>
+
+<footer>Toplumsal Yapı · Ünite 2 Özet · 2/2</footer>
+</div>
+</body></html>
